@@ -8,50 +8,6 @@ The site is generated with [leafpress](https://leafpress.in) from the markdown i
 `countries/`, published to GitHub Pages by `.github/workflows/deploy.yml`, and
 has no backend.
 
-## What is here
-
-```
-index.md                     home page: the globe and the meadow
-countries/_index.md          the list of entries
-countries/norway.md          one country entry (skeleton, placeholder copy)
-leafpress.json               site config: fonts, chrome, output, base URL
-style.css                    the design system (tokens, chrome, layouts)
-static/js/catlas.js          entry point; mounts whatever the page needs
-static/js/globe.js           the globe, and the article page's dock + overlay
-static/js/search.js          country search, mounted into the top bar
-static/js/gallery.js         the fanned 4:3 gallery
-static/js/field.js           the pixel meadow, the cat, and its behaviour
-static/js/countries.js       country lookup shared by the three above
-static/js/util.js            small helpers (paths, DOM, prefers-reduced-motion)
-static/data/*.geojson        Natural Earth country boundaries for the globe
-static/data/countries.json   generated search index (do not edit by hand)
-static/vendor/globe.gl.min.js  the globe renderer (unpkg, v2.46.2)
-static/images/<slug>/        eight 4:3 images per country
-static/flags/<code>.svg      one flag per country
-scripts/build-content-index.mjs  content check + index generation
-```
-
-## Working on it locally
-
-Install the generator once:
-
-```sh
-curl -fsSL https://leafpress.in/install.sh | sh
-```
-
-Then, in this folder:
-
-```sh
-node scripts/build-content-index.mjs   # writes static/data/countries.json
-leafpress serve                        # http://localhost:3000
-```
-
-`leafpress build` writes the site to `_site/`, which is not committed.
-
-The content check prints every unfinished item, so a skeleton entry is expected
-to report its word counts. Add `--strict` to make it fail the command instead,
-which is what a finished site should do in CI.
-
 ## Adding a country
 
 1. Copy `countries/norway.md` to `countries/<slug>.md`.
