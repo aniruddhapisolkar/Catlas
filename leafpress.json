@@ -1,0 +1,48 @@
+{
+  "contractVersion": 2,
+  "site": {
+    "title": "Catlas",
+    "description": "An aesthetic atlas of the world.",
+    "author": "",
+    "footer": "",
+    "baseURL": "https://aniruddhapisolkar.github.io/Catlas",
+    "favicon": "",
+    "image": "",
+    "headExtra": ""
+  },
+  "theme": {
+    "preset": "classic",
+    "fontHeading": "JetBrains Mono",
+    "fontBody": "JetBrains Mono",
+    "fontMono": "JetBrains Mono",
+    "accent": "#1b1917",
+    "background": {
+      "light": "#ffffff",
+      "dark": "#ffffff"
+    },
+    "navStyle": "base",
+    "navActiveStyle": "base",
+    "listColumns": 1
+  },
+  "features": {
+    "graph": false,
+    "search": false,
+    "toc": false,
+    "backlinks": false,
+    "wikilinks": true,
+    "rss": false,
+    "sharing": false
+  },
+  "navigation": {
+    "everything": false,
+    "mode": "explicit",
+    "includeTags": false,
+    "items": []
+  },
+  "build": {
+    "publish": "all",
+    "outputDir": "_site",
+    "port": 3000,
+    "ignore": ["README.md", "scripts/**"]
+  }
+}

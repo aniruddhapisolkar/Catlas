@@ -1,0 +1,52 @@
+{
+  "countries": [
+    {
+      "slug": "norway",
+      "name": "Norway",
+      "title": "Norway / Norge",
+      "native": "Norge",
+      "code": "NO",
+      "aliases": [
+        "Norge",
+        "Kingdom of Norway"
+      ],
+      "description": "Skeleton entry for Norway: geography, history, and daily life.",
+      "url": "countries/norway/",
+      "flag": "static/flags/no.svg",
+      "images": [
+        {
+          "src": "static/images/norway/01.svg",
+          "alt": "Norway / Norge, image 1"
+        },
+        {
+          "src": "static/images/norway/02.svg",
+          "alt": "Norway / Norge, image 2"
+        },
+        {
+          "src": "static/images/norway/03.svg",
+          "alt": "Norway / Norge, image 3"
+        },
+        {
+          "src": "static/images/norway/04.svg",
+          "alt": "Norway / Norge, image 4"
+        },
+        {
+          "src": "static/images/norway/05.svg",
+          "alt": "Norway / Norge, image 5"
+        },
+        {
+          "src": "static/images/norway/06.svg",
+          "alt": "Norway / Norge, image 6"
+        },
+        {
+          "src": "static/images/norway/07.svg",
+          "alt": "Norway / Norge, image 7"
+        },
+        {
+          "src": "static/images/norway/08.svg",
+          "alt": "Norway / Norge, image 8"
+        }
+      ]
+    }
+  ]
+}

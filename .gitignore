@@ -1,0 +1,5 @@
+# leafpress build output
+_site/
+
+# macOS
+.DS_Store

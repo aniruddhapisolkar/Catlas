@@ -1,1 +1,117 @@
 # Catlas
+
+An interactive digital atlas of the world: a grayscale globe you can turn, one
+country at a time, and a pixel-art cat living in a meadow at the bottom of the
+page.
+
+The site is generated with [leafpress](https://leafpress.in) from the markdown in
+`countries/`, published to GitHub Pages by `.github/workflows/deploy.yml`, and
+has no backend.
+
+## What is here
+
+```
+index.md                     home page: the globe and the meadow
+countries/_index.md          the list of entries
+countries/norway.md          one country entry (skeleton, placeholder copy)
+leafpress.json               site config: fonts, chrome, output, base URL
+style.css                    the design system (tokens, chrome, layouts)
+static/js/catlas.js          entry point; mounts whatever the page needs
+static/js/globe.js           the globe, and the article page's dock + overlay
+static/js/search.js          country search, mounted into the top bar
+static/js/gallery.js         the fanned 4:3 gallery
+static/js/field.js           the pixel meadow, the cat, and its behaviour
+static/js/countries.js       country lookup shared by the three above
+static/js/util.js            small helpers (paths, DOM, prefers-reduced-motion)
+static/data/*.geojson        Natural Earth country boundaries for the globe
+static/data/countries.json   generated search index (do not edit by hand)
+static/vendor/globe.gl.min.js  the globe renderer (unpkg, v2.46.2)
+static/images/<slug>/        eight 4:3 images per country
+static/flags/<code>.svg      one flag per country
+scripts/build-content-index.mjs  content check + index generation
+```
+
+## Working on it locally
+
+Install the generator once:
+
+```sh
+curl -fsSL https://leafpress.in/install.sh | sh
+```
+
+Then, in this folder:
+
+```sh
+node scripts/build-content-index.mjs   # writes static/data/countries.json
+leafpress serve                        # http://localhost:3000
+```
+
+`leafpress build` writes the site to `_site/`, which is not committed.
+
+The content check prints every unfinished item, so a skeleton entry is expected
+to report its word counts. Add `--strict` to make it fail the command instead,
+which is what a finished site should do in CI.
+
+## Adding a country
+
+1. Copy `countries/norway.md` to `countries/<slug>.md`.
+2. Fill the frontmatter: `title`, `slug`, `country`, `native`, `code`,
+   `aliases` (English and native alternatives for the search field), `flag`,
+   and the eight `images` filenames.
+3. Put the eight 4:3 images in `static/images/<slug>/` and the flag in
+   `static/flags/<code>.svg`.
+4. Set `data-country="<slug>"` on the rail div, and keep the module tag at the
+   end of the file — that is what builds the gallery, the flag, and the compact
+   globe on a country page.
+5. Write the three sections and run the content check.
+
+The content standard the check enforces:
+
+| Part | Requirement |
+| --- | --- |
+| Images | exactly 8 |
+| Facts | People, Capital, Currency, Languages, Location |
+| Geography, Landscape & Weather | 200–400 words |
+| History & Culture | 400–500 words |
+| Daily Life, Food & Lifestyle | 400–500 words |
+| Total | 1,000–1,400 words |
+
+Country pages live at `countries/<slug>/`, one level under the site root, which
+is why their asset and script paths start with `../../`.
+
+## How the parts fit together
+
+- **One cartographic component.** `static/js/globe.js` builds the homepage
+  globe, the compact globe docked on an article page, and the full-screen
+  navigation overlay from the same polygons and the same palette. Countries are
+  matched to entries on every Natural Earth name, then on the ISO code, so
+  Norway (whose ISO code is `-99` in Natural Earth) still resolves.
+- **Markdown content.** Entries are markdown with a small HTML shell for the
+  media rail; the three written sections are plain markdown, separated by
+  horizontal rules. Frontmatter never reaches the page, so
+  `scripts/build-content-index.mjs` copies what the client needs into
+  `static/data/countries.json`.
+- **No build-time templating.** Everything above leafpress is CSS and ES
+  modules, so the site stays a folder of static files.
+
+## Deployment
+
+`.github/workflows/deploy.yml` builds the index, builds the site with leafpress,
+and deploys `_site/` to GitHub Pages on every push to `main`.
+
+Once, in the repository's **Settings → Pages**, set the source to **GitHub
+Actions**. If the repository is renamed, or the site moves to a custom domain,
+update `site.baseURL` in `leafpress.json` — the stylesheet and every generated
+link are written with that path. The asset paths inside the JavaScript modules
+are derived from `import.meta.url`, so they follow the site wherever it lives.
+
+## Assets and credits
+
+- [globe.gl](https://github.com/vasturiano/globe.gl) by Vasco Asturiano, MIT.
+- Country boundaries: [Natural Earth](https://www.naturalearthdata.com) 110m
+  admin-0 countries, public domain. The 50m set drops in without code changes if
+  more detail is ever needed.
+- JetBrains Mono is self-hosted by leafpress under the SIL Open Font License.
+- The meadow, the cat, and the bed are drawn pixel by pixel in
+  `static/js/field.js`. Images and flags in `static/` are placeholders until the
+  written entries land.
