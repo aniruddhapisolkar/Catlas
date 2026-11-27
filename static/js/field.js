@@ -9,7 +9,9 @@ import { clamp, prefersReducedMotion } from './util.js';
 const CAT = {
   o: '#3b332b',
   k: '#544b40',
+  h: '#6a5f50',
   w: '#f7f3ea',
+  s: '#e8e0d1',
   p: '#e2a49e',
   y: '#f2c451',
 };
@@ -30,45 +32,56 @@ const MEADOW = {
   stem: '#6d9a42',
 };
 
-/* 22 × 20, facing the reader */
+/* 28 × 24, sitting and facing the reader. Ears, brow, muzzle, chest and
+   paws are all separate shapes so the silhouette reads as a cat, not a
+   rounded square. */
 const SIT = [
-  '.....o..........o.....',
-  '....opo........opo....',
-  '...opkpo......opkpo...',
-  '..okkkkkkkkkkkkkkkko..',
-  '..okkkwwwwwwwwwwkkko..',
-  '..okwwwwwwwwwwwwwwko..',
-  '..okwwoowwwwwwoowwko..',
-  '..okwwoowwwwwwoowwko..',
-  '..okwwwwwwppwwwwwwko..',
-  '..okkkwwwwwwwwwwkkko..',
-  '...okkkkkkkkkkkkkko...',
-  '..okkkkkkkkkkkkkkkko..',
-  '..okkkwwwwwwwwwwkkko..',
-  '..okkkwwwwwwwwwwkkko..',
-  '..okkkwwwwwwwwwwkkko..',
-  '..okkkwwwwoowwwwkkko..',
-  '..okkkwwwwoowwwwkkko..',
-  '..okkkwwwwoowwwwkkko..',
-  '..okkkwwwwoowwwwkkko..',
-  '..okkkkkkkkkkkkkkkko..',
+  '.....oo..............oo.....',
+  '....okko............okko....',
+  '....okpko..........okpko....',
+  '...okkpkkoo......ookkpkk....',
+  '...okkkkkkkooooookkkkkkk....',
+  '..okhhkkkkkkkkkkkkkkkkhko...',
+  '..okhhkkkwwwwwwwwwwkkhhko...',
+  '..okhkkwwwwwwwwwwwwwwkhko...',
+  '..okhkwwoowwwwwwowwkkhhko...',
+  '..okhkwwoowwwwwwowwkkhhko...',
+  '..okhkkwwwwooppwwwkkkhhko...',
+  '..okhkkwwwwwwppwwwwkkhhko...',
+  '..okhkkwwwwwwoowwwwwkhkko...',
+  '...okhkkwwwwwwwwwwkkhhko....',
+  '....okhhkkkkkkkkkkhhkko.....',
+  '.....okkkkkkkkkkkkkkko......',
+  '....okhkkkkwwwwkkkkkhko.....',
+  '...okhhkkkwwwwwwkkkhhkko....',
+  '...okhkkkkwwwwwwkkkkhkko....',
+  '...okhkkkkwwwwwwkkkkhkko....',
+  '..okhhkkkkkwwwwkkkkkhhkko...',
+  '..okkkkkkkkkkkkkkkkkkkkkko..',
+  '..okkkkkkkkkkkkkkkkkkkkkko..',
+  '..oooooooooooooooooooooooo..',
 ];
 
-const SIT_BLINK = SIT.map((row, index) =>
-  index === 6 || index === 7 ? '..okwwwwwwwwwwwwwwko..' : row,
-);
+const SIT_BLINK = SIT.map((row, index) => {
+  if (index === 8 || index === 9) return '..okhkwwoowwwwwwowwkkhhko...';
+  return row;
+});
 
-/* 22 × 9, curled up in the bed */
+/* 34 × 13, curled up in the bed: ears, back, tail and tucked paws */
 const SLEEP = [
-  '......oooooooooo......',
-  '....ookkkkkkkkkkoo....',
-  '...okkkkkkkkkkkkkko...',
-  '..okkkwwwwwwwwkkkkko..',
-  '..okkkwwowwwwwkkkkko..',
-  '..okkkwwwwwwwwkkkkko..',
-  '...okkkkkkkkkkkkkko...',
-  '....ookkkkkkkkkkoo....',
-  '......oooooooooo......',
+  '...........oo......oo.............',
+  '..........okko....okko............',
+  '........ookkpkkookkpkkoo..........',
+  '......okkkkkkkkkkkkkkkkkko........',
+  '....okhhkkkkkkkkkkkkkkkkkhko......',
+  '...okhhkkkwwwwwwwwwwwwwwkkhko.....',
+  '..okhkkkwwwwwwwwwwwwwwwwwwkhko....',
+  '.okhkkwwwwwwwwsssswwwwwwwwkhkko...',
+  '.okhkkwwwwwwwsssssswwwwwwhkhkko...',
+  '.okhkkwwwwwwwoooooowwwwwwhkhkko...',
+  '..okhkkwwwwwwwwwwwwwwwwwwkkhko....',
+  '...ookhkkkkkkkkkkkkkkkkkhkko......',
+  '.....oooooookkkkkkkkooooo.........',
 ];
 
 const Z_GLYPH = ['#####', '...##', '..##.', '.##..', '#####'];
@@ -193,7 +206,7 @@ export function mountField(root) {
     box.bedCX = Math.min(w - 30, Math.max(48, Math.round(w * 0.7)));
     box.bedCY = box.grassTop + 5;
     box.minX = Math.round(w * 0.06);
-    box.maxX = Math.max(box.minX + 26, box.bedCX - 26);
+    box.maxX = Math.max(box.minX + 26, box.bedCX - SLEEP[0].length / 2 - 4);
 
     /* Assigning width or height clears the canvas, so only do it when the
        backing store actually changes — and repaint the meadow when it does. */
@@ -440,7 +453,7 @@ export function mountField(root) {
     if (roll < 0.5) {
       startWalk(box.minX + Math.random() * Math.max(1, box.maxX - box.minX), 'sit');
     } else if (roll < 0.76) {
-      startWalk(box.bedCX - 24, 'settle');
+      startWalk(box.bedCX - 12, 'settle');
     } else {
       enter('sit');
     }
@@ -508,7 +521,7 @@ export function mountField(root) {
       case 'wake':
         cat.timer -= delta;
         if (cat.timer <= 0) {
-          cat.x = clamp(box.bedCX - 26, box.minX, box.maxX);
+          cat.x = clamp(box.bedCX - 12, box.minX, box.maxX);
           enter('sit');
         }
         break;
