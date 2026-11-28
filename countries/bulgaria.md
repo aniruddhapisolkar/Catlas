@@ -72,4 +72,6 @@ Baba Marta on 1 March, when people exchange red-and-white martenitsi, is UNESCO-
 
 <script type="module" src="../../static/js/catlas.js"></script> Sofia's central market and Vitosha Boulevard are social hubs. Many families own a flat in the city and a house in the countryside. Rakia is drunk with salad before dinner, and wine with the main course. Banitsa is eaten for breakfast with yoghurt or ayran. Name days are celebrated as much as birthdays. The martenitsa is worn until the first storks or blossoms appear. Summer holidays are often spent on the Black Sea coast. Winter tourism is growing in Bansko and other mountain resorts. Football rivalries between Levski and CSKA divide Sofia. Weightlifting and rhythmic gymnastics have produced many Olympic medals. The country's Roma minority faces persistent poverty and discrimination. Villages in the north-west are among the poorest in the EU.
 
+<script type="module" src="../../static/js/catlas.js"></script> Most Bulgarians take a short lunch break and eat dinner late. Coffee is drunk strong and small, often standing at a café. The wine industry is growing, with red wines from the Thracian Plain. Christmas Eve is a meatless meal, and Christmas Day features pork. Easter eggs are dyed red and cracked in a family ritual.
+
 <script type="module" src="../../static/js/catlas.js"></script>
