@@ -42,8 +42,6 @@ images:
 <dd>North America</dd>
 </dl>
 
----
-
 ## Geography, Landscape & Weather
 
 Mexico covers 1,964,375 square kilometres, making it the third-largest country in Latin America after Brazil and Argentina. Its border with the United States runs about 3,145 kilometres from the Pacific at Tijuana to the Gulf of Mexico near Matamoros. The Río Grande marks the Texas stretch for roughly 2,000 kilometres, while the Usumacinta and Grijalva drain the wet south-east. Two ranges frame the interior: the Sierra Madre Occidental along the west and the Sierra Madre Oriental along the east. Between them lies the Altiplano, a high basin averaging roughly 1,800 metres where most people and farmland are concentrated. The Trans-Mexican Volcanic Belt crosses the country near the 19th parallel, carrying Pico de Orizaba at 5,636 metres, Popocatépetl and Iztaccíhuatl. The Isthmus of Tehuantepec, under 220 kilometres wide at its narrowest, separates the Gulf from the Pacific and funnels strong winds across the south. The Yucatán Peninsula is a flat limestone shelf with almost no surface rivers, drained instead by underground cenotes. Baja California extends some 1,250 kilometres south as a narrow desert peninsula split from the mainland by the Gulf of California.
