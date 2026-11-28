@@ -38,11 +38,10 @@
 
   --ct-nav-h: 68px;
   --ct-field-h: clamp(132px, 19vh, 176px);
-  --ct-globe-size: min(
-    74dvh, 780px, calc(100vw - 24px),
-    max(240px, calc(100dvh - var(--ct-nav-h) - var(--ct-field-h) - 32px))
-  );
-  --ct-overlay-globe: min(80dvh, 850px, 94vw, calc(94dvh - 76px));
+  /* Give the map its own near-full-height canvas. The meadow follows it
+     in the page flow instead of taking space away from the globe. */
+  --ct-globe-size: min(92dvh, 1040px, calc(100vw - 24px));
+  --ct-overlay-globe: min(90dvh, 1000px, 96vw, calc(98dvh - 76px));
   --ct-rail-w: clamp(320px, 36vw, 500px);
   --ct-gap: clamp(32px, 4.6vw, 72px);
   --ct-radius: 8px;
@@ -364,7 +363,7 @@ body:has(.ct-home) .lp-footer {
   display: grid;
   place-items: center;
   min-height: 240px;
-  padding: 8px 12px 4px;
+  padding: 8px 12px 32px;
 }
 
 .ct-globe {
@@ -901,8 +900,8 @@ body:has(.ct-rail) .lp-header {
   align-items: center;
   justify-content: center;
   gap: 10px;
-  width: min(1120px, 96vw);
-  height: min(960px, 94dvh);
+  width: min(1200px, 98vw);
+  height: min(1080px, 98dvh);
 }
 
 .ct-overlay-head {
@@ -1119,10 +1118,7 @@ body:has(.lp-not-found) .lp-main {
   :root {
     --ct-nav-h: 60px;
     --ct-field-h: clamp(118px, 17vh, 150px);
-    --ct-globe-size: min(
-      62dvh, calc(100vw - 16px),
-      max(220px, calc(100dvh - var(--ct-nav-h) - var(--ct-field-h) - 32px))
-    );
+    --ct-globe-size: min(84dvh, calc(100vw - 16px));
   }
 
   .ct-hero {
