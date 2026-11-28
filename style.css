@@ -239,7 +239,7 @@ a {
   gap: 8px;
 }
 
-.lp-theme-toggle {
+.ct-theme-toggle {
   display: inline-flex;
   align-items: center;
   gap: 7px;
@@ -258,7 +258,7 @@ a {
   transition: border-color 0.2s ease, color 0.2s ease;
 }
 
-.lp-theme-toggle:hover {
+.ct-theme-toggle:hover {
   border-color: var(--ct-focus-line);
   color: var(--ct-ink);
 }
@@ -282,7 +282,7 @@ a {
   line-height: 1;
 }
 
-.lp-theme-toggle .lp-nav-tool-label {
+.ct-theme-toggle .lp-nav-tool-label {
   display: inline;
 }
 
@@ -1221,13 +1221,13 @@ body:has(.lp-not-found) .lp-main {
 }
 
 @media (max-width: 640px) {
-  .lp-theme-toggle {
+  .ct-theme-toggle {
     width: 34px;
     justify-content: center;
     padding: 0;
   }
 
-  .lp-theme-toggle .lp-nav-tool-label {
+  .ct-theme-toggle .lp-nav-tool-label {
     display: none;
   }
 
