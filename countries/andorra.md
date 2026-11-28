@@ -78,4 +78,6 @@ Skiing, hiking and mountain biking dominate leisure, and rugby and football have
 
 <script type="module" src="../../static/js/catlas.js"></script> The country's mountain huts provide simple meals for walkers.
 
+<script type="module" src="../../static/js/catlas.js"></script> Mountain huts offer simple meals to walkers in summer.
+
 <script type="module" src="../../static/js/catlas.js"></script>
