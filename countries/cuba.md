@@ -4,8 +4,17 @@ slug: cuba
 description: "An unfinished Catlas entry for Cuba."
 country: "Cuba"
 code: CU
-aliases: []
-images: []
+aliases: ["Republic of Cuba"]
+flag: "cu.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="cuba" data-gallery></div>

@@ -4,8 +4,17 @@ slug: sao-tome-and-principe
 description: "An unfinished Catlas entry for São Tomé and Principe."
 country: "São Tomé and Principe"
 code: ST
-aliases: ["Sao Tome and Principe"]
-images: []
+aliases: ["Sao Tome and Principe", "Democratic Republic of São Tomé and Principe"]
+flag: "st.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="sao-tome-and-principe" data-gallery></div>

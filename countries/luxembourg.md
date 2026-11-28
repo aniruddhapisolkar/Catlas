@@ -4,8 +4,17 @@ slug: luxembourg
 description: "An unfinished Catlas entry for Luxembourg."
 country: "Luxembourg"
 code: LU
-aliases: []
-images: []
+aliases: ["Grand Duchy of Luxembourg"]
+flag: "lu.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="luxembourg" data-gallery></div>

@@ -4,8 +4,17 @@ slug: india
 description: "An unfinished Catlas entry for India."
 country: "India"
 code: IN
-aliases: []
-images: []
+aliases: ["Republic of India"]
+flag: "in.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="india" data-gallery></div>

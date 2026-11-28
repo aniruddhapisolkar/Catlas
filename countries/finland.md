@@ -4,8 +4,17 @@ slug: finland
 description: "An unfinished Catlas entry for Finland."
 country: "Finland"
 code: FI
-aliases: []
-images: []
+aliases: ["Republic of Finland"]
+flag: "fi.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="finland" data-gallery></div>

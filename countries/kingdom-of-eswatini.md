@@ -5,7 +5,16 @@ description: "An unfinished Catlas entry for Kingdom of eSwatini."
 country: "Kingdom of eSwatini"
 code: SZ
 aliases: ["eSwatini"]
-images: []
+flag: "sz.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="kingdom-of-eswatini" data-gallery></div>

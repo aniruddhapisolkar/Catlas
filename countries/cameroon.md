@@ -4,8 +4,17 @@ slug: cameroon
 description: "An unfinished Catlas entry for Cameroon."
 country: "Cameroon"
 code: CM
-aliases: []
-images: []
+aliases: ["Republic of Cameroon"]
+flag: "cm.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="cameroon" data-gallery></div>

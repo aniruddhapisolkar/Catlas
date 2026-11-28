@@ -4,8 +4,17 @@ slug: slovenia
 description: "An unfinished Catlas entry for Slovenia."
 country: "Slovenia"
 code: SI
-aliases: []
-images: []
+aliases: ["Republic of Slovenia"]
+flag: "si.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="slovenia" data-gallery></div>

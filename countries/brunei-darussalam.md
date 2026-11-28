@@ -4,8 +4,17 @@ slug: brunei-darussalam
 description: "An unfinished Catlas entry for Brunei Darussalam."
 country: "Brunei Darussalam"
 code: BN
-aliases: ["Brunei"]
-images: []
+aliases: ["Brunei", "Negara Brunei Darussalam"]
+flag: "bn.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="brunei-darussalam" data-gallery></div>

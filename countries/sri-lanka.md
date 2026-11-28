@@ -4,8 +4,17 @@ slug: sri-lanka
 description: "An unfinished Catlas entry for Sri Lanka."
 country: "Sri Lanka"
 code: LK
-aliases: []
-images: []
+aliases: ["Democratic Socialist Republic of Sri Lanka"]
+flag: "lk.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="sri-lanka" data-gallery></div>

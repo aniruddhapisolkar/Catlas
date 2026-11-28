@@ -4,8 +4,17 @@ slug: thailand
 description: "An unfinished Catlas entry for Thailand."
 country: "Thailand"
 code: TH
-aliases: []
-images: []
+aliases: ["Kingdom of Thailand"]
+flag: "th.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="thailand" data-gallery></div>

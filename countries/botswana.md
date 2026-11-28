@@ -4,8 +4,17 @@ slug: botswana
 description: "An unfinished Catlas entry for Botswana."
 country: "Botswana"
 code: BW
-aliases: []
-images: []
+aliases: ["Republic of Botswana"]
+flag: "bw.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="botswana" data-gallery></div>

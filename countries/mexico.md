@@ -4,8 +4,17 @@ slug: mexico
 description: "An unfinished Catlas entry for Mexico."
 country: "Mexico"
 code: MX
-aliases: []
-images: []
+aliases: ["United Mexican States"]
+flag: "mx.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="mexico" data-gallery></div>

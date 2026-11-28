@@ -4,8 +4,17 @@ slug: samoa
 description: "An unfinished Catlas entry for Samoa."
 country: "Samoa"
 code: WS
-aliases: []
-images: []
+aliases: ["Independent State of Samoa"]
+flag: "ws.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="samoa" data-gallery></div>

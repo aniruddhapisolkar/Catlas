@@ -4,8 +4,17 @@ slug: lao-pdr
 description: "An unfinished Catlas entry for Lao PDR."
 country: "Lao PDR"
 code: LA
-aliases: ["Laos"]
-images: []
+aliases: ["Laos", "Lao People's Democratic Republic"]
+flag: "la.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="lao-pdr" data-gallery></div>

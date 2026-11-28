@@ -4,8 +4,17 @@ slug: netherlands
 description: "An unfinished Catlas entry for Netherlands."
 country: "Netherlands"
 code: NL
-aliases: []
-images: []
+aliases: ["Kingdom of the Netherlands"]
+flag: "nl.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="netherlands" data-gallery></div>

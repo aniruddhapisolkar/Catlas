@@ -4,8 +4,17 @@ slug: poland
 description: "An unfinished Catlas entry for Poland."
 country: "Poland"
 code: PL
-aliases: []
-images: []
+aliases: ["Republic of Poland"]
+flag: "pl.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="poland" data-gallery></div>

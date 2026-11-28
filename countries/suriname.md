@@ -4,8 +4,17 @@ slug: suriname
 description: "An unfinished Catlas entry for Suriname."
 country: "Suriname"
 code: SR
-aliases: []
-images: []
+aliases: ["Republic of Suriname"]
+flag: "sr.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="suriname" data-gallery></div>

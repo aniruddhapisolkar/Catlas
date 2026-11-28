@@ -5,7 +5,16 @@ description: "An unfinished Catlas entry for Central African Republic."
 country: "Central African Republic"
 code: CF
 aliases: ["Central African Rep."]
-images: []
+flag: "cf.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="central-african-republic" data-gallery></div>

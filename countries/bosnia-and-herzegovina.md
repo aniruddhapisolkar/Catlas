@@ -5,7 +5,16 @@ description: "An unfinished Catlas entry for Bosnia and Herzegovina."
 country: "Bosnia and Herzegovina"
 code: BA
 aliases: ["Bosnia and Herz."]
-images: []
+flag: "ba.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="bosnia-and-herzegovina" data-gallery></div>

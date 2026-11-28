@@ -4,8 +4,17 @@ slug: turkey
 description: "An unfinished Catlas entry for Turkey."
 country: "Turkey"
 code: TR
-aliases: []
-images: []
+aliases: ["Republic of Turkey"]
+flag: "tr.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="turkey" data-gallery></div>

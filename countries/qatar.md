@@ -4,8 +4,17 @@ slug: qatar
 description: "An unfinished Catlas entry for Qatar."
 country: "Qatar"
 code: QA
-aliases: []
-images: []
+aliases: ["State of Qatar"]
+flag: "qa.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="qatar" data-gallery></div>

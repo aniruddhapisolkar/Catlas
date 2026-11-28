@@ -13,7 +13,7 @@ has no backend.
 ```
 index.md                     home page: the globe and the meadow
 countries/_index.md          the list of entries
-countries/norway.md          one country entry (skeleton, placeholder copy)
+countries/<slug>.md          one skeleton entry per sovereign state (197)
 leafpress.json               site config: fonts, chrome, output, base URL
 style.css                    the design system (tokens, chrome, layouts)
 static/js/catlas.js          entry point; mounts whatever the page needs
@@ -30,6 +30,8 @@ static/vendor/globe.gl.min.js  the globe renderer (unpkg, v2.46.2)
 static/images/<slug>/        eight 4:3 images per country
 static/flags/<code>.svg      one flag per country
 scripts/build-content-index.mjs  content check + index generation
+scripts/generate-country-stubs.mjs  creates missing entries from norway.md
+scripts/add-country-assets.mjs   adds flags and the eight placeholder images
 ```
 
 ## Working on it locally
@@ -52,19 +54,34 @@ leafpress serve                        # http://localhost:3000
 `leafpress build` writes the site to `_site/`, which is not committed.
 
 The content check prints every unfinished item, so a skeleton entry is expected
-to report its word counts. Add `--strict` to make it fail the command instead,
-## Adding a country
+to report its word counts. Add `--strict` to make it fail the command instead.
 
-1. Copy `countries/norway.md` to `countries/<slug>.md`.
-2. Fill the frontmatter: `title`, `slug`, `country`, `native`, `code`,
+## Filling in a country
+
+Every sovereign state already has an entry: `scripts/generate-country-stubs.mjs`
+copied `countries/norway.md`, kept its template and instructions, and left the
+facts and sections blank. Each entry is in the search field and on the globe as
+soon as it is in `static/data/countries.json`, so nothing else needs wiring.
+
+To add a country that is missing, or to restore a deleted skeleton:
+
+```sh
+node scripts/generate-country-stubs.mjs   # keeps articles that already exist
+node scripts/add-country-assets.mjs       # flag + eight placeholder images
+node scripts/build-content-index.mjs
+```
+
+Then, in the entry:
+
+1. Fill the frontmatter: `title`, `slug`, `country`, `native`, `code`,
    `aliases` (English and native alternatives for the search field), `flag`,
    and the eight `images` filenames.
-3. Put the eight 4:3 images in `static/images/<slug>/` and the flag in
-   `static/flags/<code>.svg`.
-4. Set `data-country="<slug>"` on the rail div, and keep the module tag at the
+2. Replace the eight placeholders in `static/images/<slug>/` with 4:3 images,
+   and the flag in `static/flags/<code>.svg` if needed.
+3. Keep `data-country="<slug>"` on the rail div, and keep the module tag at the
    end of the file — that is what builds the gallery, the flag, and the compact
    globe on a country page.
-5. Write the three sections and run the content check.
+4. Write the three sections and run the content check.
 
 The content standard the check enforces:
 
@@ -132,10 +149,12 @@ are derived from `import.meta.url`, so they follow the site wherever it lives.
 - Country boundaries: [Natural Earth](https://www.naturalearthdata.com) 50m
   admin-0 countries, public domain. Every sovereign state is present; the
   smallest are reached by zooming in, with a close-up selection margin.
+- Flags: [Flagcdn](https://flagcdn.com), based on the vector files on Wikimedia
+  Commons; downscaled per-country copies live in `static/flags/`.
 - JetBrains Mono is self-hosted by leafpress under the SIL Open Font License.
 - The meadow, the cat, and the bed are drawn pixel by pixel in
-  `static/js/field.js`. Images and flags in `static/` are placeholders until the
-  written entries land.
+  `static/js/field.js`. The numbered images in `static/images/` are placeholders
+  until the written entries land.
 
 ## The cat
 

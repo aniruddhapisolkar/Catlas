@@ -4,8 +4,17 @@ slug: costa-rica
 description: "An unfinished Catlas entry for Costa Rica."
 country: "Costa Rica"
 code: CR
-aliases: []
-images: []
+aliases: ["Republic of Costa Rica"]
+flag: "cr.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="costa-rica" data-gallery></div>

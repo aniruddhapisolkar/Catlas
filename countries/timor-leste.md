@@ -4,8 +4,17 @@ slug: timor-leste
 description: "An unfinished Catlas entry for Timor-Leste."
 country: "Timor-Leste"
 code: TL
-aliases: ["East Timor"]
-images: []
+aliases: ["East Timor", "Democratic Republic of Timor-Leste"]
+flag: "tl.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="timor-leste" data-gallery></div>

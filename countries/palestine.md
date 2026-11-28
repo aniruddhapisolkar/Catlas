@@ -4,8 +4,17 @@ slug: palestine
 description: "An unfinished Catlas entry for Palestine."
 country: "Palestine"
 code: PS
-aliases: ["Palestine (West Bank and Gaza)"]
-images: []
+aliases: ["Palestine (West Bank and Gaza)", "West Bank and Gaza"]
+flag: "ps.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="palestine" data-gallery></div>

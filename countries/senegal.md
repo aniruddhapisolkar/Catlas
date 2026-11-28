@@ -4,8 +4,17 @@ slug: senegal
 description: "An unfinished Catlas entry for Senegal."
 country: "Senegal"
 code: SN
-aliases: []
-images: []
+aliases: ["Republic of Senegal"]
+flag: "sn.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="senegal" data-gallery></div>

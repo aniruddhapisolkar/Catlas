@@ -4,8 +4,17 @@ slug: nigeria
 description: "An unfinished Catlas entry for Nigeria."
 country: "Nigeria"
 code: NG
-aliases: []
-images: []
+aliases: ["Federal Republic of Nigeria"]
+flag: "ng.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="nigeria" data-gallery></div>

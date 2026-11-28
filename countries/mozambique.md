@@ -4,8 +4,17 @@ slug: mozambique
 description: "An unfinished Catlas entry for Mozambique."
 country: "Mozambique"
 code: MZ
-aliases: []
-images: []
+aliases: ["Republic of Mozambique"]
+flag: "mz.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="mozambique" data-gallery></div>

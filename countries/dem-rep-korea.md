@@ -4,8 +4,17 @@ slug: dem-rep-korea
 description: "An unfinished Catlas entry for Dem. Rep. Korea."
 country: "Dem. Rep. Korea"
 code: KP
-aliases: ["North Korea"]
-images: []
+aliases: ["North Korea", "Democratic People's Republic of Korea"]
+flag: "kp.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="dem-rep-korea" data-gallery></div>

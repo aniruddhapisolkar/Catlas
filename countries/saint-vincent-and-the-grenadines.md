@@ -5,7 +5,16 @@ description: "An unfinished Catlas entry for Saint Vincent and the Grenadines."
 country: "Saint Vincent and the Grenadines"
 code: VC
 aliases: ["St. Vin. and Gren.", "St. Vincent and the Grenadines"]
-images: []
+flag: "vc.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="saint-vincent-and-the-grenadines" data-gallery></div>

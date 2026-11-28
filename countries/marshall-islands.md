@@ -4,8 +4,17 @@ slug: marshall-islands
 description: "An unfinished Catlas entry for Marshall Islands."
 country: "Marshall Islands"
 code: MH
-aliases: ["Marshall Is."]
-images: []
+aliases: ["Marshall Is.", "Republic of the Marshall Islands"]
+flag: "mh.svg"
+images:
+  - 01.svg
+  - 02.svg
+  - 03.svg
+  - 04.svg
+  - 05.svg
+  - 06.svg
+  - 07.svg
+  - 08.svg
 ---
 
 <div class="ct-rail" data-country="marshall-islands" data-gallery></div>
