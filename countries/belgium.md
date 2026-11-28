@@ -74,4 +74,6 @@ Carnival of Binche is UNESCO-listed, the Ommegang fills Brussels in summer, and 
 
 <script type="module" src="../../static/js/catlas.js"></script> Cycling is especially popular in Flanders, where club rides and races are common.
 
+<script type="module" src="../../static/js/catlas.js"></script> The country's compact size means most places are within a short train ride.
+
 <script type="module" src="../../static/js/catlas.js"></script>
