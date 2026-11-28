@@ -76,4 +76,6 @@ Skiing, hiking and mountain biking dominate leisure, and rugby and football have
 
 <script type="module" src="../../static/js/catlas.js"></script> Ski season runs from December to April. Summer brings walkers and cyclists. Restaurants serve mountain stews and grilled meats. Many residents cross the border for work, shopping or healthcare.
 
+<script type="module" src="../../static/js/catlas.js"></script> The country's mountain huts provide simple meals for walkers.
+
 <script type="module" src="../../static/js/catlas.js"></script>
