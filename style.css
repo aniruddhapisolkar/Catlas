@@ -40,8 +40,9 @@
   --ct-field-h: clamp(132px, 19vh, 176px);
   /* Give the map its own near-full-height canvas. The meadow follows it
      in the page flow instead of taking space away from the globe. */
-  --ct-globe-size: min(92dvh, 1040px, calc(100vw - 24px));
-  --ct-overlay-globe: min(90dvh, 1000px, 96vw, calc(98dvh - 76px));
+  --ct-caption-width: 148px;
+  --ct-globe-size: min(92dvh, 1040px, calc(100vw - 24px - var(--ct-caption-width)));
+  --ct-overlay-globe: min(90dvh, 1000px, calc(min(1200px, 98vw) - var(--ct-caption-width)), calc(98dvh - 76px));
   --ct-rail-w: clamp(320px, 36vw, 500px);
   --ct-gap: clamp(32px, 4.6vw, 72px);
   --ct-radius: 8px;
@@ -361,6 +362,7 @@ body:has(.ct-home) .lp-footer {
   position: relative;
   flex: 1 1 auto;
   display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--ct-globe-size) minmax(var(--ct-caption-width), 1fr);
   place-items: center;
   min-height: 240px;
   padding: 8px 12px 32px;
@@ -368,6 +370,8 @@ body:has(.ct-home) .lp-footer {
 
 .ct-globe {
   position: relative;
+  grid-column: 2;
+  grid-row: 1;
   width: var(--ct-globe-size);
   height: var(--ct-globe-size);
   cursor: grab;
@@ -484,16 +488,20 @@ body:has(.ct-home) .lp-footer {
   );
 }
 
-.ct-globe-caption {
-  position: absolute;
-  left: 50%;
-  bottom: clamp(6px, 2vh, 18px);
-  transform: translateX(-50%);
-  width: max-content;
-  max-width: 90%;
+.ct-hero > .ct-globe-caption,
+.ct-overlay-caption {
+  grid-column: 3;
+  justify-self: start;
+  align-self: center;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 240px;
+  padding-inline: 16px 4px;
   margin: 0;
-  text-align: center;
+  text-align: left;
+  overflow-wrap: anywhere;
   font-size: 11px;
+  line-height: 1.55;
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--ct-ink-soft);
@@ -502,11 +510,23 @@ body:has(.ct-home) .lp-footer {
   pointer-events: none;
 }
 
-.ct-globe-caption.is-visible {
+.ct-globe-caption {
+  grid-row: 1;
+}
+
+.ct-hero > .ct-noscript {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.ct-globe-caption.is-visible,
+.ct-overlay-caption.is-visible {
   opacity: 1;
 }
 
 .ct-globe-caption-note {
+  display: block;
+  margin-top: 4px;
   color: var(--ct-ink-mute);
   letter-spacing: 0.12em;
 }
@@ -895,16 +915,18 @@ body:has(.ct-rail) .lp-header {
 }
 
 .ct-overlay-inner {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--ct-overlay-globe) minmax(var(--ct-caption-width), 1fr);
+  align-content: center;
+  justify-items: center;
+  gap: 10px 0;
   width: min(1200px, 98vw);
   height: min(1080px, 98dvh);
 }
 
 .ct-overlay-head {
+  grid-column: 2;
+  grid-row: 1;
   display: flex;
   align-items: center;
   justify-content: flex-end;
@@ -943,7 +965,8 @@ body:has(.ct-rail) .lp-header {
 
 .ct-overlay-globe {
   position: relative;
-  flex: none;
+  grid-column: 2;
+  grid-row: 2;
   width: var(--ct-overlay-globe);
   height: var(--ct-overlay-globe);
   cursor: grab;
@@ -955,18 +978,7 @@ body:has(.ct-rail) .lp-header {
 }
 
 .ct-overlay-caption {
-  margin: 0;
-  font-size: 11px;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--ct-ink-soft);
-  opacity: 0;
-  transition: opacity 0.2s ease;
-  height: 1.2em;
-}
-
-.ct-overlay-caption.is-visible {
-  opacity: 1;
+  grid-row: 2;
 }
 
 /* 08 — Section index ------------------------------------------------------ */
@@ -1119,10 +1131,47 @@ body:has(.lp-not-found) .lp-main {
     --ct-nav-h: 60px;
     --ct-field-h: clamp(118px, 17vh, 150px);
     --ct-globe-size: min(84dvh, calc(100vw - 16px));
+    --ct-overlay-globe: min(90dvh, 96vw, calc(98dvh - 96px));
   }
 
   .ct-hero {
     padding-inline: 8px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* A side column would crush the globe on a phone. Keep the caption on
+     the right, above the viewing area, rather than shrinking the canvas. */
+  .ct-hero > .ct-globe-caption,
+  .ct-overlay-caption {
+    grid-column: 1;
+    justify-self: end;
+    text-align: right;
+    padding-inline: 0 8px;
+    max-width: 100%;
+    min-height: 2.4em;
+  }
+
+  .ct-globe {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .ct-hero > .ct-noscript {
+    grid-column: 1;
+    grid-row: 3;
+  }
+
+  .ct-overlay-inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ct-overlay-head {
+    grid-column: 1;
+  }
+
+  .ct-overlay-globe {
+    grid-column: 1;
+    grid-row: 3;
   }
 
   .ct-search {
