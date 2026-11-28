@@ -1,7 +1,7 @@
 ---
 title: "Georgia"
 slug: georgia
-description: "An unfinished Catlas entry for Georgia."
+description: "A South Caucasus republic of high mountains, Black Sea coast and a long wine tradition, with a distinctive alphabet and Orthodox culture."
 country: "Georgia"
 native: "საქართველო"
 code: GE
@@ -44,30 +44,26 @@ images:
 
 ## Geography, Landscape & Weather
 
-_Placeholder — 200–400 words. Replace this block with the written entry._
+Georgia lies in the South Caucasus, with the Black Sea to the west, Russia to the north, Azerbaijan to the east, and Armenia and Turkey to the south. It covers about 69,700 square kilometres. The Greater Caucasus forms the northern wall, rising to Shkhara at about 5,200 metres, while the Lesser Caucasus runs along the south. The Likhi Range divides the humid west from the drier east. The Kolkhida Lowland lies in the west, the Kartli plain in the east, and the Mtkvari, or Kura, runs more than 1,300 kilometres toward the Caspian. The Rioni drains western Georgia to the Black Sea, and Paravani is the largest lake.
 
-The geography section opens with the country's shape on the map: where it sits, what borders it, and how the coastline runs. It goes on to describe terrain and landscape, the regional variations across the country, and the climate and seasonal weather a reader would notice across a year. Distinctive natural features — the ones the country is known for — belong here too.
-
-Write in plain, factual prose. No headings inside the section, no bullet lists, no filler.
+Western Georgia has a humid subtropical climate, with Batumi receiving about 2,500 millimetres of rain, while Tbilisi and the east are drier at around 500 millimetres. Alpine conditions prevail above roughly 2,000 metres, with permanent snow and ice above 3,400 metres. Earthquakes, landslides, avalanches and floods are recurring hazards. The wet Black Sea lowlands, where palms and tea grow, contrast with the dry eastern plains and the high stone villages of Svaneti. Over a third of the country is forest or brush, and the Caucasus holds some of Europe's richest plant diversity. The Black Sea coast is mild enough for citrus and tea, while the eastern plains endure cold winters and hot summers.
 
 ---
 
 ## History & Culture
 
-_Placeholder — 400–500 words._
+Georgia was settled in the Palaeolithic and Neolithic periods, and the Bronze Age Trialeti culture produced elaborate gold and silver work. The kingdoms of Colchis in the west and Iberia in the east traded with Greek colonies on the coast. Rome established hegemony from 66 BCE, and Christianity was adopted around 330, attributed to St Nino. Persian and Byzantine rivalry followed, and an Arab emirate was established in Tbilisi after 654. The Bagratid dynasty rose in the ninth century, and Bagrat III unified east and west in 1008.
 
-The history section covers origins and early development, the major periods and events that shaped the country, and the cultural identity and traditions that came out of them. Arts, customs, and heritage belong here, and the section closes by carrying the account into the country's contemporary form.
-
-Aim for a narrative a reader can follow from beginning to end, rather than a list of dates.
+The country's golden age came under David IV, who ruled from 1089 to 1125, and Queen Tamar, who ruled from 1184 to 1213. Mongol invasions from 1220 and Timur's campaigns at the end of the fourteenth century shattered the kingdom, which fragmented into rival principalities. Ottoman and Persian domination followed from the sixteenth century, and Russia annexed Kartli-Kakheti in 1801. A short-lived independent republic was declared in 1918, the Red Army invaded in 1921, and Georgia became a Soviet republic. Independence was declared on 9 April 1991. Civil war and the separatist conflicts in Abkhazia and South Ossetia followed independence. The Rose Revolution of 2003 reshaped politics, and a brief war with Russia in 2008 froze the territorial disputes. Georgia applied for EU membership and was granted candidate status in 2023. Georgian has its own script, and Rustaveli's "Knight in the Panther's Skin" is the national epic. Orthodox Christianity is dominant, and polyphonic singing is UNESCO-listed.
 
 ---
 
 ## Daily Life, Food & Lifestyle
 
-_Placeholder — 400–500 words._
+Georgia has about 3.7 to 3.9 million people, excluding Abkhazia and South Ossetia, and Tbilisi holds about 1.2 million. The supra, a feast led by a tamada or toastmaster, marks births, weddings, funerals and homecomings. Khachapuri cheese bread, khinkali dumplings, lobio beans, pkhali walnut patties and mtsvadi grilled meat are everyday foods. Wine has been made for at least 8,000 years, and the qvevri clay-vessel method is UNESCO-listed.
 
-The final section describes what living in the country is like: everyday routines, local cuisine and food culture, social customs, and the difference between urban and rural life. Recreation, leisure, and the relationship between people, their communities, and their surroundings belong here as well.
+Shoti bread, sulguni cheese, walnuts, coriander, pomegranate and tarragon are staple flavours. Housing ranges from Tbilisi courtyard blocks and Soviet-era flats to village houses with orchards and guest rooms. Marshrutka minibuses, the Tbilisi metro and rail links connect the country, though mountain roads are slow and seasonal. Schooling lasts eleven years, literacy is high, and Georgian is the main language of instruction.
 
-Write about the country as a place people live in, not as a place people visit.
+Football, rugby, wrestling, judo and chess are popular, and Orthodox Christmas on 7 January, Easter, Tbilisoba and the Rtveli grape harvest mark the year. Kakheti is wine country, Svaneti is known for its stone towers, Adjara has a Muslim minority, and Armenian and Azerbaijani communities add to the country's variety. The supra is as much a social institution as a meal, with set toasts and a strong code of hospitality. Winemaking is a household activity in many villages, and the harvest is a communal event. The breakaway territories of Abkhazia and South Ossetia remain outside the government's control. Tourism has grown quickly, and guesthouses have become a source of income in mountain villages.
 
 <script type="module" src="../../static/js/catlas.js"></script>
