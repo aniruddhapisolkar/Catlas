@@ -1,6 +1,7 @@
 import { el, getJSON, siteURL } from './util.js';
 import { buildCountryIndex } from './countries.js';
 import { mountSearch } from './search.js';
+import { mountThemeToggle } from './theme.js';
 import { mountGallery } from './gallery.js';
 import { createGlobe, fillCaption, mountArticleAtlas } from './globe.js';
 import { mountField } from './field.js';
@@ -17,14 +18,12 @@ async function boot() {
   const countries = Array.isArray(data.countries) ? data.countries : [];
   const index = buildCountryIndex(countries);
 
-  mountSearch(document.querySelector('.lp-nav-container'), countries);
-
-  /* leafpress keeps the theme switch inside the wordmark group. Move it to the
-     end of the nav so it sits beside search on every page, not only when the
-     small-screen menu happens to be open. */
-  const navActions = document.querySelector('.lp-nav-actions');
   const navContainer = document.querySelector('.lp-nav-container');
-  if (navActions && navContainer) navContainer.append(navActions);
+  mountSearch(navContainer, countries);
+
+  /* Our own switch: three reachable states, and it lives beside the search
+     instead of inside leafpress' small-screen menu. */
+  mountThemeToggle(navContainer);
 
   const globe = document.querySelector('[data-globe="home"]');
   if (globe) {
