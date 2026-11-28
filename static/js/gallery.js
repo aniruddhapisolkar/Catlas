@@ -4,6 +4,11 @@ import { clamp, el, prefersReducedMotion, siteURL } from './util.js';
    no card flipping, a tighter fan so neighbouring cards stay inside the rail.
    Drag or swipe, click a neighbour, or use the arrow keys. */
 
+/* Spring for the fan: soft enough that a card glides into place instead of
+   snapping, critically damped so it never bounces past. */
+const SPRING = 40;
+const DAMPING = 11.5;
+
 const FAN = {
   spread: 0.155,
   rise: 0.03,
@@ -53,6 +58,7 @@ export function mountGallery(host, images, options = {}) {
   let startPosition = 0;
   let lastX = 0;
   let suppressClickUntil = 0;
+  let shownIndex = 0;
 
   const cards = list.map((image, position_) => {
     const img = el('img', {
@@ -73,7 +79,10 @@ export function mountGallery(host, images, options = {}) {
     card.addEventListener('click', (event) => {
       event.stopPropagation();
       if (performance.now() < suppressClickUntil) return;
-      go(position_);
+      /* However far out the card that was pressed sits, step exactly one place
+         in its direction: pressing "the next card" must never skip one. */
+      if (Math.abs(position_ - position) < 0.5) return;
+      go(position_ < position ? index - 1 : index + 1);
     });
     track.append(card);
     return card;
@@ -94,16 +103,28 @@ export function mountGallery(host, images, options = {}) {
       const y = Math.pow(absolute, 1.7) * width * FAN.rise;
       const rotate = distance * FAN.tilt;
       const scale = Math.max(FAN.minScale, 1 - absolute * FAN.shrink);
+      /* Neighbours stay readable much longer and fade out further from the
+         centre, so the fan reads as a row of cards rather than a pulse. */
       const opacity =
-        absolute < 0.4 ? 1 : absolute < 2.2 ? 1 - (absolute - 0.4) * 0.24 : 0;
+        absolute < 0.55 ? 1 : absolute < 3.6 ? 1 - (absolute - 0.55) / 3.05 : 0;
       const visible = opacity > 0;
+      /* Only the cards beside the focused one take a press: a card two places
+         out looks like "the next one" but would step further. */
+      const pressable = visible && absolute < 2.5;
 
       const card = cards[i];
       card.style.transform = `translate3d(${x.toFixed(2)}px, ${y.toFixed(2)}px, 0) rotate(${rotate.toFixed(2)}deg) scale(${scale.toFixed(3)})`;
       card.style.opacity = opacity.toFixed(3);
       card.style.zIndex = String(100 - Math.round(absolute * 10));
-      card.style.pointerEvents = visible ? 'auto' : 'none';
+      card.style.pointerEvents = pressable ? 'auto' : 'none';
       card.disabled = !visible;
+    }
+    /* The number follows the fan, so it turns over while the cards travel
+       instead of jumping the moment a press lands. */
+    const shown = Math.round(position);
+    if (shown !== shownIndex) {
+      shownIndex = shown;
+      paintIndicator();
     }
   }
 
@@ -134,13 +155,11 @@ export function mountGallery(host, images, options = {}) {
 
     if (!dragging) {
       /* Fixed-size sub-steps keep the spring stable on slow frames. */
-      const spring = 150;
-      const damping = 26;
       let remaining = delta;
       while (remaining > 0) {
         const step = Math.min(remaining, 0.016);
         remaining -= step;
-        velocity += ((index - position) * spring - velocity * damping) * step;
+        velocity += ((index - position) * SPRING - velocity * DAMPING) * step;
         position += velocity * step;
       }
       if (Math.abs(index - position) < 0.001 && Math.abs(velocity) < 0.002) {
@@ -163,7 +182,6 @@ export function mountGallery(host, images, options = {}) {
     /* A programmatic move also releases a drag that never saw its pointerup. */
     dragging = false;
     index = clamp(next, 0, max);
-    paintIndicator();
     if (prefersReducedMotion()) settle();
     else wake();
   }

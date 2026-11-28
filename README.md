@@ -22,6 +22,7 @@ static/js/search.js          country search, mounted into the top bar
 static/js/gallery.js         the fanned 4:3 gallery
 static/js/field.js           the pixel meadow, the cat, and its behaviour
 static/js/countries.js       country lookup shared by the three above
+static/js/sovereign.js       the 197 sovereign states, by Natural Earth name
 static/js/util.js            small helpers (paths, DOM, prefers-reduced-motion)
 static/data/*.geojson        Natural Earth country boundaries (50m, includes microstates)
 static/data/countries.json   generated search index (do not edit by hand)
@@ -84,6 +85,19 @@ is why their asset and script paths start with `../../`.
   navigation overlay from the same polygons and the same palette. Countries are
   matched to entries on every Natural Earth name, then on the ISO code, so
   Norway (whose ISO code is `-99` in Natural Earth) still resolves.
+- **Every country, and only countries.** The 50m file carries 242 features: 197
+  sovereign states and 45 dependent or disputed territories. All of them are
+  drawn as land; `static/js/sovereign.js` decides which ones can carry a
+  locator ring, so Guam, Pitcairn and Ashmore and Cartier Is. stop marking the
+  ocean. A ring appears only while that country's outline is under nine pixels
+  wide on screen — as narrow as Monaco from orbit, as wide as Luxembourg once
+  you have zoomed in — and is hidden on the far side of the sphere and on the
+  limb, where near and far cannot be told apart.
+- **Zoom is geometric in altitude.** OrbitControls dolly scales the camera
+  distance, which near the surface turns one wheel notch into a jump from 130 km
+  to nothing; `zoomSpeed()` recomputes the control's speed from the altitude we
+  are at, so a notch is the same proportional step everywhere and the whole
+  range (a whole planet, or ~130 km up) takes about 25 of them.
 - **Markdown content.** Entries are markdown with a small HTML shell for the
   media rail; the three written sections are plain markdown, separated by
   horizontal rules. Frontmatter never reaches the page, so
@@ -107,10 +121,18 @@ are derived from `import.meta.url`, so they follow the site wherever it lives.
 
 - [globe.gl](https://github.com/vasturiano/globe.gl) by Vasco Asturiano, MIT.
 - Country boundaries: [Natural Earth](https://www.naturalearthdata.com) 50m
-  admin-0 countries, public domain, including microstates such as Monaco and
-  Vatican. Zoom reaches ~130 km above the surface; scroll, pinch, or use the
-  +/− buttons.
+  admin-0 countries, public domain. Every sovereign state is present; the
+  smallest are reached by the locator rings and by zooming.
 - JetBrains Mono is self-hosted by leafpress under the SIL Open Font License.
 - The meadow, the cat, and the bed are drawn pixel by pixel in
   `static/js/field.js`. Images and flags in `static/` are placeholders until the
   written entries land.
+
+## The cat
+
+The cat sleeps for 10–20 minutes at a time, wakes for a minute or two, sits,
+blinks, hops to another spot, and goes back to bed. That schedule is kept in
+`localStorage` (`catlas.cat.v1`) with a five-second heartbeat, so a reload or a
+walk to another entry continues the same nap; it only starts a new one when the
+tab has been gone for 90 seconds or more. Clicking a sleeping cat wakes it and
+gives it a short spell up before it goes back to sleep.

@@ -24,7 +24,7 @@ async function boot() {
     const caption = document.querySelector('[data-globe-caption]');
     createGlobe(globe, {
       countries: index,
-      pointOfView: { lat: 24, lng: 10, altitude: 1.32 },
+      pointOfView: { lat: 24, lng: 10, altitude: 1.95 },
       onHover({ feature, country }) {
         fillCaption(caption, feature, country);
       },

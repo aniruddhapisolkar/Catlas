@@ -58,30 +58,61 @@ export function findFeature(country, features, index) {
   return null;
 }
 
-export function featureCenter(feature, fallback = { lat: 20, lng: 0 }) {
-  const geometry = feature && feature.geometry;
-  if (!geometry || !geometry.coordinates) return fallback;
+/* The bounding box of a feature's largest polygon: big enough to place a label
+   on the mainland instead of in the sea between two islands, and immune to the
+   dateline (Kiribati's and Fiji's full boxes straddle 180° and centre on the
+   Gulf of Guinea). */
+function largestBox(geometry) {
+  if (!geometry || !geometry.coordinates) return null;
+  const polygons =
+    geometry.type === 'Polygon'
+      ? [geometry.coordinates]
+      : geometry.type === 'MultiPolygon'
+        ? geometry.coordinates
+        : [];
 
-  let minLat = 90;
-  let maxLat = -90;
-  let minLng = 180;
-  let maxLng = -180;
-
-  const visit = (coordinates) => {
-    if (typeof coordinates[0] === 'number') {
-      const [lng, lat] = coordinates;
+  let best = null;
+  let bestArea = -1;
+  for (const polygon of polygons) {
+    const ring = polygon && polygon[0];
+    if (!ring || ring.length < 3) continue;
+    let minLat = 90;
+    let maxLat = -90;
+    let minLng = 180;
+    let maxLng = -180;
+    for (const point of ring) {
+      const lng = point[0];
+      const lat = point[1];
       if (lat < minLat) minLat = lat;
       if (lat > maxLat) maxLat = lat;
       if (lng < minLng) minLng = lng;
       if (lng > maxLng) maxLng = lng;
-      return;
     }
-    for (const child of coordinates) if (child) visit(child);
-  };
+    const area = (maxLat - minLat) * (maxLng - minLng);
+    if (area > bestArea) {
+      bestArea = area;
+      best = { minLat, maxLat, minLng, maxLng };
+    }
+  }
+  return best;
+}
 
-  visit(geometry.coordinates);
-  if (minLat > maxLat) return fallback;
-  return { lat: (minLat + maxLat) / 2, lng: (minLng + maxLng) / 2 };
+/* Centre and rough width of a feature, in degrees of arc. `extent` is what the
+   globe measures on screen to decide whether a country is still readable. */
+export function featureBounds(feature, fallback = { lat: 20, lng: 0 }) {
+  const bounds = largestBox(feature && feature.geometry);
+  if (!bounds) return { lat: fallback.lat, lng: fallback.lng, extent: 0 };
+  const lat = (bounds.minLat + bounds.maxLat) / 2;
+  const lng = (bounds.minLng + bounds.maxLng) / 2;
+  const width =
+    (bounds.maxLng - bounds.minLng) * Math.cos((lat * Math.PI) / 180);
+  const height = bounds.maxLat - bounds.minLat;
+  return { lat, lng, extent: Math.max(width, height) };
+}
+
+export function featureCenter(feature, fallback = { lat: 20, lng: 0 }) {
+  const bounds = featureBounds(feature, fallback);
+  return { lat: bounds.lat, lng: bounds.lng };
 }
 
 export { siteURL };

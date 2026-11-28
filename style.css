@@ -429,6 +429,37 @@ body:has(.ct-home) .lp-footer {
   color: var(--ct-ink-mute);
 }
 
+/* Locator rings for countries too small to see: drawn in screen space, so they
+   stay two pixels wide at any zoom. They are decoration unless the country has
+   an entry, in which case an invisible target sits over the ring. */
+.ct-globe-marks {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.ct-globe-mark {
+  fill: none;
+  stroke: var(--ct-ink-soft);
+  stroke-width: 1;
+  opacity: 0.6;
+  transition: opacity 0.2s ease;
+}
+
+.ct-globe-mark.is-active {
+  opacity: 1;
+  stroke: var(--ct-ink);
+  fill: rgba(27, 25, 23, 0.08);
+}
+
+.ct-globe-mark-hit {
+  fill: transparent;
+  stroke: none;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
 /* globe.gl sizes the canvas bitmap in device pixels; the CSS box must be the
    container's size, or the sphere renders at bitmap scale. Absolute
    positioning also keeps the canvas from feeding back into the box size. */
@@ -443,11 +474,32 @@ body:has(.ct-home) .lp-footer {
   outline: none;
 }
 
+/* No frame anywhere: the sphere sits inside a soft edge, so zooming in past the
+   canvas turns the map into a vignette instead of a cut-off rectangle. The fade
+   only starts outside the globe's own limb, so the sphere is never dimmed. */
+.ct-globe canvas,
+.ct-overlay-globe canvas {
+  -webkit-mask-image: radial-gradient(
+    circle closest-side at 50% 50%,
+    #000 88%,
+    rgba(0, 0, 0, 0.55) 95%,
+    transparent 100%
+  );
+  mask-image: radial-gradient(
+    circle closest-side at 50% 50%,
+    #000 88%,
+    rgba(0, 0, 0, 0.55) 95%,
+    transparent 100%
+  );
+}
+
 .ct-globe-caption {
   position: absolute;
-  left: 0;
-  right: 0;
+  left: 50%;
   bottom: clamp(6px, 2vh, 18px);
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 90%;
   margin: 0;
   text-align: center;
   font-size: 11px;
@@ -738,8 +790,8 @@ body:has(.ct-rail) .lp-header {
   background: var(--ct-paper-sunk);
   box-shadow: 0 10px 30px -18px rgba(27, 25, 23, 0.22);
   transition:
-    transform 0.4s var(--ct-ease),
-    box-shadow 0.4s var(--ct-ease);
+    transform 0.55s var(--ct-ease),
+    box-shadow 0.55s var(--ct-ease);
 }
 
 .ct-gallery-frame img {

@@ -7,12 +7,14 @@ import { clamp, prefersReducedMotion } from './util.js';
    pixelated` keeps the edges hard at any resolution. */
 
 const CAT = {
-  o: '#3b332b',
-  k: '#544b40',
-  h: '#6a5f50',
-  w: '#f7f3ea',
-  s: '#e8e0d1',
-  p: '#e2a49e',
+  o: '#3a322b',
+  k: '#6d5d4b',
+  h: '#8a7a66',
+  d: '#55483a',
+  w: '#faf5ec',
+  s: '#e5dac9',
+  p: '#dda49c',
+  e: '#221d18',
   y: '#f2c451',
 };
 
@@ -32,60 +34,73 @@ const MEADOW = {
   stem: '#6d9a42',
 };
 
-/* 28 × 24, sitting and facing the reader. Ears, brow, muzzle, chest and
-   paws are all separate shapes so the silhouette reads as a cat, not a
-   rounded square. */
+/* 30 x 21, sitting and facing the reader: tall pointed ears with a pink inner
+   ear, a wide head with two eyes, a muzzle with whiskers, a white bib and two
+   front paws split down the middle. The body is wider than the head, which is
+   what stops the sprite reading as a helmet on a stick. */
 const SIT = [
-  '.....oo..............oo.....',
-  '....okko............okko....',
-  '....okpko..........okpko....',
-  '...okkpkkoo......ookkpkk....',
-  '...okkkkkkkooooookkkkkkk....',
-  '..okhhkkkkkkkkkkkkkkkkhko...',
-  '..okhhkkkwwwwwwwwwwkkhhko...',
-  '..okhkkwwwwwwwwwwwwwwkhko...',
-  '..okhkwwoowwwwwwowwkkhhko...',
-  '..okhkwwoowwwwwwowwkkhhko...',
-  '..okhkkwwwwooppwwwkkkhhko...',
-  '..okhkkwwwwwwppwwwwkkhhko...',
-  '..okhkkwwwwwwoowwwwwkhkko...',
-  '...okhkkwwwwwwwwwwkkhhko....',
-  '....okhhkkkkkkkkkkhhkko.....',
-  '.....okkkkkkkkkkkkkkko......',
-  '....okhkkkkwwwwkkkkkhko.....',
-  '...okhhkkkwwwwwwkkkhhkko....',
-  '...okhkkkkwwwwwwkkkkhkko....',
-  '...okhkkkkwwwwwwkkkkhkko....',
-  '..okhhkkkkkwwwwkkkkkhhkko...',
-  '..okkkkkkkkkkkkkkkkkkkkkko..',
-  '..okkkkkkkkkkkkkkkkkkkkkko..',
-  '..oooooooooooooooooooooooo..',
+  '............o....o............',
+  '...........opo..opo...........',
+  '...........pphoohpp...........',
+  '..........opphhhhppo..........',
+  '..........ohhhhhhhhho.........',
+  '.........okkkkkkkkkkko........',
+  '.........okkkkkkkkkkko........',
+  '.........okwekkkkkewko........',
+  '.........okeekkkkkeeko........',
+  '.........okeekkkkkeeko........',
+  '.........sskwwppwwkss.........',
+  '...........swwoowwks..........',
+  '............owwwwwo...........',
+  '...........okkkkkkko..........',
+  '..........okkkwwwkkko.........',
+  '..........okkwwwwwkko.........',
+  '.........okkwwwwwwwkko........',
+  '.........oddwwwwwwwddo........',
+  '........owwwwwwowwwwwwo.......',
+  '........owwwwwwowwwwwwo.......',
+  '........oosooooooooosoo.......',
 ];
 
-const SIT_BLINK = SIT.map((row, index) => {
-  if (index === 8 || index === 9) return '..okhkwwoowwwwwwowwkkhhko...';
-  return row;
-});
+/* The same cat, asleep: the eyes close into a line and the head settles a
+   little lower. Keeping one sprite means the cat never turns into another
+   animal when it naps. */
+function closeEyes(rows) {
+  return rows.map((row, y) => {
+    if (y < 7 || y > 9) return row;
+    const line = row.split('');
+    for (const x of [10, 11, 12, 13, 17, 18, 19, 20]) {
+      if (line[x] && line[x] !== 'o') line[x] = 'k';
+    }
+    if (y === 8) for (const x of [11, 12, 18, 19]) line[x] = 'e';
+    return line.join('');
+  });
+}
 
-/* 34 × 13, curled up in the bed: ears, back, tail and tucked paws */
-const SLEEP = [
-  '...........oo......oo.............',
-  '..........okko....okko............',
-  '........ookkpkkookkpkkoo..........',
-  '......okkkkkkkkkkkkkkkkkko........',
-  '....okhhkkkkkkkkkkkkkkkkkhko......',
-  '...okhhkkkwwwwwwwwwwwwwwkkhko.....',
-  '..okhkkkwwwwwwwwwwwwwwwwwwkhko....',
-  '.okhkkwwwwwwwwsssswwwwwwwwkhkko...',
-  '.okhkkwwwwwwwsssssswwwwwwhkhkko...',
-  '.okhkkwwwwwwwoooooowwwwwwhkhkko...',
-  '..okhkkwwwwwwwwwwwwwwwwwwkkhko....',
-  '...ookhkkkkkkkkkkkkkkkkkhkko......',
-  '.....oooooookkkkkkkkooooo.........',
-];
+const SIT_BLINK = closeEyes(SIT);
 
 const Z_GLYPH = ['#####', '...##', '..##.', '.##..', '#####'];
 const SPARK_GLYPH = ['.#.', '###', '.#.'];
+
+/* The nap outlives the page: the schedule lives in localStorage, so a reload
+   or a walk to another country entry continues the same sleep instead of
+   starting a new one. Only a real departure — no heartbeat for this long —
+   resets it. */
+const STORE_KEY = 'catlas.cat.v1';
+const SLEEP_MIN = 10 * 60 * 1000;
+const SLEEP_MAX = 20 * 60 * 1000;
+const AWAKE_MIN = 45 * 1000;
+const AWAKE_MAX = 150 * 1000;
+const LEAVE_MS = 90 * 1000;
+const HEARTBEAT_MS = 5 * 1000;
+
+function randomSleep() {
+  return SLEEP_MIN + Math.random() * (SLEEP_MAX - SLEEP_MIN);
+}
+
+function randomAwake() {
+  return AWAKE_MIN + Math.random() * (AWAKE_MAX - AWAKE_MIN);
+}
 
 function hash(value) {
   let x = Math.imul(value | 0, 0x27d4eb2d);
@@ -167,24 +182,82 @@ export function mountField(root) {
 
   const cat = {
     x: 0,
-    facing: 1,
-    state: 'sit',
-    timer: 2.2,
-    targetX: 0,
-    goal: 'sit',
-    blink: 0,
-    blinkIn: 3.2,
+    state: 'sleep',
     phase: 0,
+    timer: 0,
+    blink: 0,
+    blinkIn: 3.4,
+    hopFrom: 0,
+    hopTo: 0,
+    hopT: 0,
+    hopTime: 0.45,
+    goal: 'sit',
   };
+
+  const schedule = { mode: 'sleep', until: 0 };
 
   let zzz = [];
   let sparks = [];
   let zzzTimer = 0;
   let running = false;
   let last = 0;
+  let lastDraw = 0;
 
-  function bedLevel() {
-    return cat.state === 'sleep' || cat.state === 'settle' || cat.state === 'wake';
+  const inBed = () =>
+    cat.state === 'sleep' || cat.state === 'settle' || cat.state === 'wake';
+
+  /* Schedule ----------------------------------------------------------- */
+
+  function remember() {
+    try {
+      window.localStorage.setItem(
+        STORE_KEY,
+        JSON.stringify({
+          mode: schedule.mode,
+          until: schedule.until,
+          seen: Date.now(),
+        }),
+      );
+    } catch (error) {
+      /* Storage can be unavailable; the cat then simply sleeps this visit. */
+    }
+  }
+
+  function beginVisit() {
+    let saved = null;
+    try {
+      const raw = window.localStorage.getItem(STORE_KEY);
+      saved = raw ? JSON.parse(raw) : null;
+    } catch (error) {
+      saved = null;
+    }
+
+    const now = Date.now();
+    if (!saved || typeof saved.until !== 'number') {
+      schedule.mode = 'sleep';
+      schedule.until = now + randomSleep();
+    } else if (now - (saved.seen || 0) > LEAVE_MS) {
+      /* They left the site and came back: a new nap starts now. */
+      schedule.mode = 'sleep';
+      schedule.until = now + randomSleep();
+    } else if (now < saved.until) {
+      schedule.mode = saved.mode === 'awake' ? 'awake' : 'sleep';
+      schedule.until = saved.until;
+    } else {
+      /* The phase ran out while the page was closed or in the background. */
+      schedule.mode = saved.mode === 'awake' ? 'sleep' : 'awake';
+      schedule.until =
+        now + (schedule.mode === 'sleep' ? randomSleep() : randomAwake());
+    }
+    remember();
+  }
+
+  function advanceSchedule(now) {
+    if (now < schedule.until) return;
+    schedule.mode = schedule.mode === 'sleep' ? 'awake' : 'sleep';
+    schedule.until =
+      now + (schedule.mode === 'sleep' ? randomSleep() : randomAwake());
+    remember();
   }
 
   /* Layout ------------------------------------------------------------- */
@@ -203,11 +276,10 @@ export function mountField(root) {
     box.grassTop = Math.round(h * 0.5);
     box.soilTop = Math.round(h * 0.78);
     box.groundY = box.grassTop + 2;
-    box.bedCX = Math.min(w - 30, Math.max(48, Math.round(w * 0.7)));
+    box.bedCX = Math.min(w - 24, Math.max(46, Math.round(w * 0.7)));
     box.bedCY = box.grassTop + 5;
     box.minX = Math.round(w * 0.06);
-    box.maxX = Math.max(box.minX + 26, box.bedCX - SLEEP[0].length / 2 - 4);
-
+    box.maxX = Math.max(box.minX + 26, box.bedCX - SIT[0].length / 2 - 6);
     /* Assigning width or height clears the canvas, so only do it when the
        backing store actually changes — and repaint the meadow when it does. */
     let reallocated = false;
@@ -339,11 +411,11 @@ export function mountField(root) {
 
   function drawZzz() {
     for (const particle of zzz) {
-      const life = particle.life / 2.4;
+      const life = particle.life / 2.6;
       if (life >= 1) continue;
       const alpha =
         life < 0.22 ? life / 0.22 : Math.max(0, 1 - (life - 0.22) / 0.78);
-      drawGlyph(c, Z_GLYPH, particle.x, particle.y, '#6f665a', alpha * 0.85);
+      drawGlyph(c, Z_GLYPH, particle.x, particle.y, '#8c8377', alpha * 0.8);
     }
   }
 
@@ -371,17 +443,19 @@ export function mountField(root) {
     c.clearRect(0, 0, box.w, box.h);
     if (!box.w) return;
 
-    if (bedLevel()) {
-      const height = SLEEP.length;
-      const width = SLEEP[0].length;
-      const breathe = reduced ? 0 : Math.round(Math.sin(cat.phase * 1.5) * 0.5);
+    if (inBed()) {
+      const width = SIT_BLINK[0].length;
+      const height = SIT_BLINK.length;
+      const breathe = reduced ? 0 : Math.round(Math.sin(cat.phase * 1.2) * 0.6);
       drawSprite(
         c,
-        SLEEP,
+        SIT_BLINK,
         Math.round(box.bedCX - width / 2),
-        Math.round(box.bedCY - height + 2 + breathe),
+        Math.round(box.bedCY + 2 - height + breathe),
         CAT,
       );
+      /* Only now, with the cat inside the nest, does the bed's front lip go
+         over it. Drawing it while the cat stands elsewhere buried its feet. */
       drawBedFront();
       drawZzz();
       return;
@@ -390,9 +464,13 @@ export function mountField(root) {
     const rows = cat.blink > 0 || cat.state === 'pet' ? SIT_BLINK : SIT;
     const width = rows[0].length;
     const height = rows.length;
-    const hop = cat.state === 'walk' ? -Math.abs(Math.sin(cat.phase * 7)) * 2.4 : 0;
+    let lift = 0;
+    if (cat.state === 'hop' && cat.hopTime > 0) {
+      const t = clamp(cat.hopT / cat.hopTime, 0, 1);
+      lift = -Math.sin(t * Math.PI) * 3.2;
+    }
     const x = Math.round(cat.x);
-    const y = Math.round(box.groundY - height + 1 + hop);
+    const y = Math.round(box.groundY - height + 1 + lift);
 
     fillEllipse(
       c,
@@ -403,18 +481,17 @@ export function mountField(root) {
       'rgba(74, 56, 34, 0.16)',
     );
     drawSprite(c, rows, x, y, CAT);
-    drawBedFront();
 
     if (cat.state === 'pet') drawSparks(x, y, width);
   }
 
   function bounds() {
-    if (bedLevel()) {
+    if (inBed()) {
       return {
-        x: box.bedCX - SLEEP[0].length / 2,
-        y: box.bedCY - SLEEP.length + 1,
-        w: SLEEP[0].length,
-        h: SLEEP.length,
+        x: box.bedCX - SIT_BLINK[0].length / 2,
+        y: box.bedCY + 2 - SIT_BLINK.length,
+        w: SIT_BLINK[0].length,
+        h: SIT_BLINK.length,
       };
     }
     return {
@@ -427,46 +504,64 @@ export function mountField(root) {
 
   /* Behaviour ---------------------------------------------------------- */
 
-  function enter(state) {
+  function enter(state, timer = 0) {
     cat.state = state;
-    if (state === 'sit') cat.timer = 3 + Math.random() * 4.5;
-    else if (state === 'settle') cat.timer = 0.7;
-    else if (state === 'sleep') {
-      cat.timer = 9 + Math.random() * 8;
-      zzzTimer = 0.35;
-    } else if (state === 'wake') cat.timer = 1.7;
-    else if (state === 'pet') cat.timer = 1.5;
+    cat.timer = timer;
   }
 
-  function startWalk(target, goal) {
-    cat.targetX = clamp(target, box.minX, box.maxX);
-    cat.goal = goal;
-    cat.state = 'walk';
-  }
-
-  function next() {
-    const roll = Math.random();
-    if (reduced) {
-      enter(roll > 0.55 ? 'sleep' : 'sit');
+  function hopTo(target, goal) {
+    const from = cat.x;
+    const to = clamp(target, box.minX, box.maxX);
+    if (Math.abs(to - from) < 2.5) {
+      if (goal === 'settle') enter('settle', 1.1);
+      else enter('sit', 2.5 + Math.random() * 5);
       return;
     }
-    if (roll < 0.5) {
-      startWalk(box.minX + Math.random() * Math.max(1, box.maxX - box.minX), 'sit');
-    } else if (roll < 0.76) {
-      startWalk(box.bedCX - 12, 'settle');
+    cat.hopFrom = from;
+    cat.hopTo = to;
+    cat.hopT = 0;
+    cat.goal = goal;
+    cat.hopTime = clamp(0.3 + Math.abs(to - from) * 0.012, 0.3, 0.62);
+    enter('hop');
+  }
+
+  function bedX() {
+    return clamp(box.bedCX, box.minX, box.maxX);
+  }
+
+  function goToBed() {
+    const distance = bedX() - cat.x;
+    hopTo(cat.x + Math.max(-46, Math.min(46, distance)), 'settle');
+  }
+
+  function awakeSpot() {
+    const span = Math.max(1, box.maxX - box.minX);
+    return box.minX + Math.random() * span;
+  }
+
+  /* While the cat is up it mostly sits; now and then it hops somewhere else. */
+  function awakeStep() {
+    const roll = Math.random();
+    if (reduced || roll < 0.45) {
+      enter('sit', 4 + Math.random() * 7);
+    } else if (roll < 0.88) {
+      hopTo(awakeSpot(), 'sit');
     } else {
-      enter('sit');
+      hopTo(cat.x + (Math.random() - 0.5) * 24, 'sit');
     }
   }
 
   function pet() {
-    if (cat.state === 'sleep' || cat.state === 'settle') {
-      enter('wake');
+    if (inBed()) {
+      /* Stroking a sleeping cat wakes it: a short spell up, then a new nap. */
+      enter('wake', 0.7);
+      schedule.mode = 'awake';
+      schedule.until = Date.now() + randomAwake();
+      remember();
       return;
     }
-    if (cat.state === 'pet') return;
-    cat.state = 'pet';
-    cat.timer = 1.5;
+    if (cat.state === 'pet' || cat.state === 'hop') return;
+    enter('pet', 1.4);
     sparks = [0, 1, 2].map((slot) => ({ slot, life: slot * 0.18 }));
     zzz = [];
   }
@@ -474,7 +569,7 @@ export function mountField(root) {
   function update(delta) {
     cat.phase += delta;
 
-    if (cat.state === 'sit' || cat.state === 'walk') {
+    if (cat.state === 'sit' || cat.state === 'hop') {
       cat.blinkIn -= delta;
       if (cat.blinkIn <= 0) {
         cat.blink = 0.12;
@@ -484,60 +579,75 @@ export function mountField(root) {
     if (cat.blink > 0) cat.blink = Math.max(0, cat.blink - delta);
 
     switch (cat.state) {
-      case 'sit':
-        cat.timer -= delta;
-        if (cat.timer <= 0) next();
-        break;
-      case 'walk': {
-        const remaining = cat.targetX - cat.x;
-        if (Math.abs(remaining) < 0.7) {
-          cat.x = cat.targetX;
-          enter(cat.goal);
-        } else {
-          cat.facing = remaining > 0 ? 1 : -1;
-          cat.x += Math.sign(remaining) * Math.min(Math.abs(remaining), 15 * delta);
-        }
-        break;
-      }
-      case 'settle':
-        cat.timer -= delta;
-        if (cat.timer <= 0) enter('sleep');
-        break;
       case 'sleep':
-        cat.timer -= delta;
         if (!reduced) {
           zzzTimer -= delta;
           if (zzzTimer <= 0) {
             zzz.push({
-              x: Math.round(box.bedCX + 3),
-              y: Math.round(box.bedCY - 10),
+              x: Math.round(box.bedCX + 16),
+              y: Math.round(box.bedCY - 9),
               life: 0,
             });
-            zzzTimer = 0.8 + Math.random() * 0.5;
+            zzzTimer = 0.9 + Math.random() * 0.7;
           }
         }
-        if (cat.timer <= 0) enter('wake');
         break;
       case 'wake':
         cat.timer -= delta;
         if (cat.timer <= 0) {
-          cat.x = clamp(box.bedCX - 12, box.minX, box.maxX);
-          enter('sit');
+          hopTo(Math.min(awakeSpot(), bedX() - 26), 'sit');
         }
         break;
+      case 'settle':
+        cat.timer -= delta;
+        if (cat.timer <= 0) {
+          cat.x = bedX();
+          enter('sleep');
+          zzzTimer = 0.3;
+        }
+        break;
+      case 'sit':
+        cat.timer -= delta;
+        if (cat.timer <= 0) awakeStep();
+        break;
+      case 'hop': {
+        cat.hopT += delta;
+        const t = clamp(cat.hopT / cat.hopTime, 0, 1);
+        const eased = t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+        cat.x = cat.hopFrom + (cat.hopTo - cat.hopFrom) * eased;
+        if (t >= 1) {
+          cat.x = cat.hopTo;
+          if (cat.goal === 'settle') {
+            if (Math.abs(bedX() - cat.x) > 3) goToBed();
+            else enter('settle', 1.1);
+          } else {
+            enter('sit', 2.5 + Math.random() * 5);
+          }
+        }
+        break;
+      }
       case 'pet':
         cat.timer -= delta;
-        if (cat.timer <= 0) enter('sit');
+        if (cat.timer <= 0) enter('sit', 3 + Math.random() * 4);
         break;
       default:
         break;
     }
 
+    /* The schedule is the authority: it is what survives a reload. */
+    const now = Date.now();
+    advanceSchedule(now);
+    if (schedule.mode === 'sleep') {
+      if (!inBed()) goToBed();
+    } else if (cat.state === 'sleep') {
+      enter('wake', 1.4);
+    }
+
     for (const particle of zzz) {
       particle.life += delta;
-      particle.y -= delta * 2.6;
+      particle.y -= delta * 2.4;
     }
-    zzz = zzz.filter((particle) => particle.life < 2.4);
+    zzz = zzz.filter((particle) => particle.life < 2.6);
     for (const sparkle of sparks) sparkle.life += delta;
     sparks = sparks.filter((sparkle) => sparkle.life < 1.05);
   }
@@ -580,19 +690,22 @@ export function mountField(root) {
 
   function loop(now) {
     if (!running) return;
+    window.requestAnimationFrame(loop);
     if (!last) last = now;
     const delta = Math.min(0.05, (now - last) / 1000 || 0.016);
     last = now;
     update(delta);
+    /* A sleeping cat barely moves; there is no reason to repaint at 60 fps. */
+    if (inBed() && !reduced && now - lastDraw < 70) return;
+    lastDraw = now;
     drawCat();
-    requestAnimationFrame(loop);
   }
 
   function start() {
     if (running || document.hidden) return;
     running = true;
     last = 0;
-    requestAnimationFrame(loop);
+    window.requestAnimationFrame(loop);
   }
 
   function stop() {
@@ -600,9 +713,18 @@ export function mountField(root) {
   }
 
   document.addEventListener('visibilitychange', () => {
-    if (document.hidden) stop();
-    else start();
+    if (document.hidden) {
+      remember();
+      stop();
+    } else {
+      start();
+    }
   });
+
+  window.addEventListener('pagehide', remember);
+  window.setInterval(() => {
+    if (!document.hidden) remember();
+  }, HEARTBEAT_MS);
 
   if (typeof ResizeObserver === 'function') {
     new ResizeObserver(layout).observe(root);
@@ -610,8 +732,9 @@ export function mountField(root) {
     window.addEventListener('resize', layout);
   }
 
+  beginVisit();
   layout();
   start();
 
-  return { start, stop, pet };
+  return { start, stop, pet, schedule };
 }
