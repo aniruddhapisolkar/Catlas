@@ -72,4 +72,6 @@ Football, rugby, wrestling, judo and chess are popular, and Orthodox Christmas o
 
 <script type="module" src="../../static/js/catlas.js"></script>
 
+<script type="module" src="../../static/js/catlas.js"></script> Many families keep a small vineyard or a plot outside the city. Tbilisi's sulphur baths and old balconies are part of daily urban life. The cuisine varies by region, from Adjarian khachapuri to Svan salt.
+
 <script type="module" src="../../static/js/catlas.js"></script>
