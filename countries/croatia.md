@@ -76,4 +76,6 @@ The Sinjska alka, klapa festivals, the Rijeka carnival and Advent in Zagreb mark
 
 <script type="module" src="../../static/js/catlas.js"></script> Many households keep a garden or a small vineyard. The coast's population swells in summer and shrinks in winter.
 
+<script type="module" src="../../static/js/catlas.js"></script> The interior and the coast also differ in their festival calendars.
+
 <script type="module" src="../../static/js/catlas.js"></script>
