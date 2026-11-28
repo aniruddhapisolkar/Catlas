@@ -1,0 +1,152 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import vm from 'node:vm';
+import { LAND_ALTITUDE, LAND_RESOLUTION, buildSurface, collectPolygonParts, countryPicker, pickGlobe, tuneDepth } from '../static/js/globe-mesh.js';
+import { mountField } from '../static/js/field.js';
+
+// Exercise the exact tessellator shipped to browsers, without requiring a
+// WebGL driver. These symbols are version-pinned to globe.gl 2.46.2; a vendor
+// upgrade must revalidate both the batching adapter and triangle clearance.
+const vendor = readFileSync(new URL('../static/vendor/globe.gl.min.js', import.meta.url), 'utf8');
+assert.ok(vendor.includes('return f3});'), 'update the test adapter for the new globe.gl version');
+globalThis.window = globalThis;
+globalThis.self = globalThis;
+globalThis.requestAnimationFrame = () => 0;
+globalThis.cancelAnimationFrame = () => {};
+const module = { exports: {} };
+vm.runInThisContext('(function(module,exports){' + vendor.replace(
+  'return f3});',
+  'return {PolygonGeometry:Ly,OutlineGeometry:d_,Mesh:zi,LineSegments:ps,MeshBasicMaterial:Ni,LineBasicMaterial:ns,PerspectiveCamera:vo,getCoords:UY,toGeoCoords:BY};});',
+) + '})')(module, module.exports);
+const three = module.exports;
+const { features } = JSON.parse(readFileSync(new URL('../static/data/countries-50m.geojson', import.meta.url)));
+const parts = [];
+let longestEdge = 0;
+for (const feature of features) {
+  const polygons = feature.geometry.type === 'Polygon'
+    ? [feature.geometry.coordinates] : feature.geometry.coordinates;
+  for (const coordinates of polygons) {
+    const cap = new three.Mesh(new three.PolygonGeometry(
+      coordinates, 0, 100, false, true, false, LAND_RESOLUTION,
+    ), [new three.MeshBasicMaterial()]);
+    const line = new three.LineSegments(new three.OutlineGeometry(
+      { type: 'Polygon', coordinates }, 100, LAND_RESOLUTION,
+    ), new three.LineBasicMaterial());
+    const node = { __globeObjType: 'polygon', __data: { data: feature }, children: [cap, line] };
+    parts.push({ feature, cap, line, node });
+    const { array } = cap.geometry.attributes.position;
+    const index = cap.geometry.index.array;
+    for (let i = 0; i < index.length; i += 3) {
+      for (let k = 0; k < 3; k++) {
+        const a = index[i + k] * 3, b = index[i + (k + 1) % 3] * 3;
+        longestEdge = Math.max(longestEdge, Math.hypot(
+          array[a] - array[b], array[a + 1] - array[b + 1], array[a + 2] - array[b + 2],
+        ));
+      }
+    }
+  }
+}
+// For any convex combination of three radius-R vertices, squared radius is
+// at least R² - (max edge length)²/3. This bounds every triangle, not just
+// the vertices, so land cannot intersect the ocean from any camera angle.
+const clearance = Math.sqrt(100 ** 2 - longestEdge ** 2 / 3) * (1 + LAND_ALTITUDE);
+assert.ok(clearance > 100, 'cap triangles must stay entirely above the ocean');
+const collected = await collectPolygonParts({
+  scene: () => ({ traverse: fn => parts.forEach(p => fn(p.node)) }),
+}, features);
+assert.equal(collected.length, parts.length);
+const style = { land: '#d8d4cb', landHover: '#8d867a', border: '#ffffff', borderHover: '#6c665c' };
+const surface = buildSurface(collected, style, null);
+assert.equal(surface.objects.length, 2);
+const cap = surface.objects[0].geometry;
+const before = cap.attributes.position.array.slice();
+const originalColors = cap.attributes.color.array.slice();
+surface.highlight(features[0]);
+assert.notDeepEqual(cap.attributes.color.array, originalColors);
+assert.deepEqual(cap.attributes.position.array, before);
+surface.highlight(null);
+assert.deepEqual(cap.attributes.color.array, originalColors);
+console.log(`Globe: ${parts.length} polygon parts → two batches; minimum radius ≥ ${clearance.toFixed(4)} (ocean 100).`);
+
+const pick = countryPicker(features);
+for (const [lat, lng, expected] of [
+  [59.91, 10.75, 'Norway'], [48.86, 2.35, 'France'], [51.5, -0.12, 'United Kingdom'],
+  [-33.9, 151.2, 'Australia'], [-15.79, -47.88, 'Brazil'], [35.68, 139.69, 'Japan'],
+  [0, -140, undefined],
+]) {
+  assert.equal(pick(lat, lng)?.properties.NAME, expected);
+}
+const camera = new three.PerspectiveCamera(50, 1, 0.1, 1100);
+const world = { camera: () => camera, getGlobeRadius: () => 100, toGeoCoords: three.toGeoCoords };
+for (const altitude of [0.02, 1.95, 8]) {
+  const expected = { lat: 59.91, lng: 10.75 };
+  camera.position.copy(three.getCoords(expected.lat, expected.lng, altitude));
+  camera.lookAt(0, 0, 0);
+  tuneDepth(camera, 100);
+  assert.ok(camera.near < camera.position.length() - 100 * (1 + LAND_ALTITUDE));
+  assert.ok(camera.far > camera.position.length() + 100 * (1 + LAND_ALTITUDE));
+  const hit = pickGlobe(world, 300, 300, 600, 600);
+  assert.ok(Math.abs(hit.lat - expected.lat) < 0.0001 && Math.abs(hit.lng - expected.lng) < 0.0001);
+  assert.equal(pick(hit.lat, hit.lng)?.properties.NAME, 'Norway');
+}
+console.log('Country picking: land, ocean and all zoom extremes passed.');
+
+// Run the mascot's actual state machine with a deterministic clock. A fake
+// canvas is enough to exercise layout, drawing and pointer-independent state.
+let clock = 0;
+let id = 0;
+const callbacks = new Map();
+const storage = new Map();
+globalThis.performance = { now: () => clock };
+Date.now = () => 1_800_000_000_000 + clock;
+Math.random = () => 0.5;
+const ctx = { clearRect() {}, fillRect() {} };
+const element = () => ({
+  width: 300, height: 150, append() {}, setAttribute() {}, addEventListener() {},
+  getContext: () => ctx, getBoundingClientRect: () => ({ width: 960, height: 168 }),
+});
+globalThis.document = { hidden: false, createElement: element, addEventListener() {} };
+globalThis.window = {
+  localStorage: { getItem: key => storage.get(key), setItem: (key, value) => storage.set(key, value) },
+  matchMedia: () => ({ matches: false }), addEventListener() {}, setInterval() {},
+  setTimeout(fn, delay) { callbacks.set(++id, { fn, at: clock + delay }); return id; },
+  clearTimeout(id) { callbacks.delete(id); },
+};
+function advance(ms) {
+  const end = clock + ms;
+  while (callbacks.size) {
+    const [key, task] = [...callbacks].sort((a, b) => a[1].at - b[1].at)[0];
+    if (task.at > end) break;
+    clock = task.at;
+    callbacks.delete(key);
+    task.fn();
+  }
+  clock = end;
+}
+const cat = mountField(element());
+assert.equal(cat.getState().state, 'sleep');
+const bed = cat.getState().x;
+cat.pet();
+assert.equal(cat.getState().state, 'wake');
+advance(1600);
+assert.equal(cat.getState().state, 'walk');
+assert.ok(cat.getState().x < bed);
+advance(3500);
+assert.equal(cat.getState().state, 'sit');
+cat.pet();
+assert.equal(cat.getState().state, 'pet');
+advance(1600);
+assert.equal(cat.getState().state, 'sit');
+cat.schedule.until = Date.now();
+advance(160);
+const returning = cat.getState();
+assert.equal(returning.state, 'walk');
+assert.equal(returning.goal, 'settle');
+advance(800);
+assert.ok(cat.getState().x > returning.x && cat.getState().walkT > returning.walkT);
+advance(5000);
+assert.equal(cat.getState().state, 'sleep');
+assert.equal(cat.getState().x, bed);
+cat.stop();
+assert.equal(callbacks.size, 0);
+console.log('Cat: sleep → wake → walk → sit → pet → uninterrupted walk home → sleep passed.');

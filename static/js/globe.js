@@ -8,6 +8,10 @@ import {
 } from './countries.js';
 import { SOVEREIGN } from './sovereign.js';
 import { mountSearch } from './search.js';
+import {
+  LAND_ALTITUDE, LAND_RESOLUTION, buildSurface, collectPolygonParts,
+  countryPicker, pickGlobe, tuneDepth,
+} from './globe-mesh.js';
 
 /* One cartographic component for the homepage, the compact globe on an article
    page, and the navigation overlay: all three call createGlobe(). */
@@ -93,21 +97,6 @@ function zoomSpeed(altitude) {
   return Math.min(2.4, Math.max(0.05, Math.log(ratio) / Math.log(0.95)));
 }
 
-/* Is the marker on the hemisphere facing the camera? A point on the far side
-   projects inside the disc just like a near one — lifting it off the surface
-   moves both outward — so ask the globe which country actually lies under that
-   pixel and compare. Repeating the raycast every frame is wasted work, so call
-   it a few times a second and keep the answer in between. */
-function facesViewer(world, lat, lng, x, y) {
-  if (typeof world.toGlobeCoords !== 'function') return true;
-  const under = world.toGlobeCoords(x, y);
-  if (!under) return false;
-  let dLng = under.lng - lng;
-  while (dLng > 180) dLng -= 360;
-  while (dLng < -180) dLng += 360;
-  return Math.abs(under.lat - lat) < 3 && Math.abs(dLng) < 3;
-}
-
 /* Locator rings for countries that are too small to see: a hollow circle drawn
    in screen space, so it stays two pixels wide whether it marks Monaco from
    orbit or from 130 km up. Each one disappears once its country's real outline
@@ -137,6 +126,7 @@ function mountMarks(host, world, features, countries, handlers) {
     const circle = document.createElementNS(SVG_NS, 'circle');
     circle.setAttribute('class', 'ct-globe-mark');
     circle.setAttribute('r', String(MARK_RADIUS));
+    circle.style.display = 'none';
     svg.append(circle);
 
     const node = { marker, country, circle, hit: null, shown: false };
@@ -147,6 +137,7 @@ function mountMarks(host, world, features, countries, handlers) {
       const hit = document.createElementNS(SVG_NS, 'circle');
       hit.setAttribute('class', 'ct-globe-mark-hit');
       hit.setAttribute('r', '8');
+      hit.style.display = 'none';
       hit.addEventListener('pointerenter', () => {
         circle.classList.add('is-active');
         if (handlers.onHover) {
@@ -165,10 +156,11 @@ function mountMarks(host, world, features, countries, handlers) {
     return node;
   });
 
-  let lastKey = '';
-  let dirty = true;
   let frame = 0;
-  let facedAt = 0;
+  const radius = world.getGlobeRadius() * (1 + LAND_ALTITUDE);
+  const positions = new Map(nodes.map(node => [
+    node, world.getCoords(node.marker.lat, node.marker.lng, LAND_ALTITUDE),
+  ]));
 
   function place(node, point) {
     node.circle.setAttribute('cx', point.x.toFixed(1));
@@ -179,62 +171,40 @@ function mountMarks(host, world, features, countries, handlers) {
     }
   }
 
-  function update(force) {
+  function update() {
+    frame = 0;
     const rect = host.getBoundingClientRect();
     if (!rect.width || !rect.height) return;
     svg.setAttribute('width', String(Math.round(rect.width)));
     svg.setAttribute('height', String(Math.round(rect.height)));
 
-    const now = performance.now();
-    const reface = force || now - facedAt > 150;
-    if (reface) facedAt = now;
-
-    const cx = rect.width / 2;
-    const cy = rect.height / 2;
-    /* Projected radius of the sphere: the point 90° along the meridian from the
-       centre of the view lands on the limb. Near and far sides meet there, so a
-       marker on the very edge cannot be told apart and is left out. */
-    let limb = 0;
-    try {
-      const view = world.pointOfView();
-      const away = view.lat > 0 ? view.lat - 90 : view.lat + 90;
-      const edge = world.getScreenCoords(away, view.lng, 0);
-      limb = Math.hypot(edge.x - cx, edge.y - cy);
-    } catch (error) {
-      limb = 0;
-    }
+    const camera = world.camera();
+    camera.updateMatrixWorld();
+    const eye = camera.position;
+    const horizon = radius * radius;
+    const facingThreshold = horizon + (eye.length() * radius - horizon) * 0.04;
 
     for (const node of nodes) {
       const { lat, lng, extent } = node.marker;
+      const position = positions.get(node);
+      // A surface point is visible exactly when its normal faces the eye.
+      // No per-marker raycasts, and no stale visibility during a drag.
+      let show = eye.dot(position) > facingThreshold;
       let point;
-      try {
-        point = world.getScreenCoords(lat, lng, 0);
-      } catch (error) {
-        return;
-      }
-      let show =
-        point.x > -8 &&
-        point.x < rect.width + 8 &&
-        point.y > -8 &&
-        point.y < rect.height + 8;
-
-      if (show && limb) {
-        show = Math.hypot(point.x - cx, point.y - cy) < limb * 0.96;
+      if (show) {
+        point = world.getScreenCoords(lat, lng, LAND_ALTITUDE);
+        show = point.x > -8 && point.x < rect.width + 8 &&
+          point.y > -8 && point.y < rect.height + 8;
       }
 
       if (show) {
-        const reference = world.getScreenCoords(lat + 1, lng, 0);
+        const reference = world.getScreenCoords(lat + 1, lng, LAND_ALTITUDE);
         const perDegree = Math.hypot(
           reference.x - point.x,
           reference.y - point.y,
         );
         show = extent * perDegree < MARK_SIZE;
       }
-
-      if (show && reface) {
-        node.facing = facesViewer(world, lat, lng, point.x, point.y);
-      }
-      show = show && node.facing !== false;
 
       if (show) place(node, point);
       if (show === node.shown) continue;
@@ -244,33 +214,17 @@ function mountMarks(host, world, features, countries, handlers) {
     }
   }
 
-  /* The globe renders its own frames; follow the camera rather than running a
-     full pass when nothing has moved. */
-  function tick() {
-    frame = window.requestAnimationFrame(tick);
-    const camera = world.camera();
-    if (!camera || !camera.position) return;
-    const position = camera.position;
-    const key = [
-      position.x.toFixed(2),
-      position.y.toFixed(2),
-      position.z.toFixed(2),
-    ].join();
-    if (key === lastKey && !dirty) return;
-    lastKey = key;
-    const force = dirty;
-    dirty = false;
-    update(force);
+  function invalidate() {
+    if (!frame) frame = window.requestAnimationFrame(update);
   }
 
-  dirty = true;
-  frame = window.requestAnimationFrame(tick);
+  world.controls().addEventListener('change', invalidate);
+  invalidate();
 
   return {
-    invalidate() {
-      dirty = true;
-    },
+    invalidate,
     stop() {
+      world.controls().removeEventListener('change', invalidate);
       if (frame) window.cancelAnimationFrame(frame);
       frame = 0;
     },
@@ -291,19 +245,40 @@ export async function createGlobe(host, options = {}) {
 
   const [Globe, geography] = await Promise.all([loadLibrary(), loadGeography()]);
   const features = Array.isArray(geography.features) ? geography.features : [];
-  const world = Globe()(host);
+  const world = Globe({ rendererConfig: { antialias: true, alpha: true } })(host);
+  world.renderer().setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
+  const initialRect = host.getBoundingClientRect();
+  if (initialRect.width && initialRect.height) {
+    world.width(Math.round(initialRect.width)).height(Math.round(initialRect.height));
+  }
   const base = highlight ? findFeature(highlight, features, countries) : null;
   let active = base;
 
+  let surface = null;
+  let dragging = false;
   function paint() {
+    if (surface) {
+      surface.highlight(active);
+      return;
+    }
     world
       .polygonCapColor((feature) =>
         feature === active ? STYLE.landHover : STYLE.land,
       )
       .polygonStrokeColor((feature) =>
         feature === active ? STYLE.borderHover : STYLE.border,
-      )
-      .polygonAltitude((feature) => (feature === active ? 0.005 : 0.001));
+      );
+  }
+
+  function hover(feature) {
+    const next = feature || base;
+    if (active === next) return false;
+    active = next;
+    paint();
+    const country = feature ? matchCountry(feature, countries) : null;
+    host.classList.toggle('is-country', Boolean(country));
+    if (onHover) onHover({ feature: feature || null, country });
+    return true;
   }
 
   /* Buttons use their own target so rapid presses still compound: the
@@ -318,8 +293,7 @@ export async function createGlobe(host, options = {}) {
   /* Zoom is shown as a multiple of the view the page opens at, so the number
      grows as you go in instead of counting the altitude down. */
   let zoomBase = Math.max(MIN_ALTITUDE, pointOfView.altitude ?? 1.3);
-  let focusLat = pointOfView.lat ?? 22;
-  let focusLng = pointOfView.lng ?? 8;
+  let buttonTweenUntil = 0;
 
   function updateZoomUI(level) {
     if (!zoomReadout) return;
@@ -333,8 +307,11 @@ export async function createGlobe(host, options = {}) {
     /* Hold the latitude and longitude still while the altitude changes: the
        pointOfView getter reports an in-flight tween, so reading it back would
        let the globe drift a little further with every press. */
+    const { lat, lng } = world.pointOfView();
+    buttonTweenUntil = performance.now() + 550;
+    wake();
     world.pointOfView(
-      { lat: focusLat, lng: focusLng, altitude: targetAltitude },
+      { lat, lng, altitude: targetAltitude },
       420,
     );
     updateZoomUI(targetAltitude);
@@ -345,24 +322,26 @@ export async function createGlobe(host, options = {}) {
     .showAtmosphere(false)
     .showGraticules(false)
     .polygonsData(features)
-    .polygonCapCurvatureResolution(4)
-    .polygonsTransitionDuration(180)
-    .polygonSideColor(() => 'rgba(0, 0, 0, 0)')
+    // A cap at 0.001 intersected the ocean between vertices. Fixed clearance
+    // and finer tessellation keep every triangle above the sphere.
+    .polygonCapCurvatureResolution(LAND_RESOLUTION)
+    .polygonAltitude(LAND_ALTITUDE)
+    .polygonsTransitionDuration(0)
+    .polygonSideColor(null)
     .onPolygonHover((feature) => {
-      if (!interactive) return;
-      active = feature || base;
-      paint();
-      const country = feature ? matchCountry(feature, countries) : null;
-      host.classList.toggle('is-country', Boolean(country));
-      if (onHover) onHover({ feature: feature || null, country });
+      if (interactive && !dragging && !surface) hover(feature);
     })
     .onPolygonClick((feature) => {
-      if (!interactive || !onSelect) return;
+      if (!interactive || !onSelect || surface) return;
       const country = matchCountry(feature, countries);
       if (country) onSelect(country);
     })
     .onZoom(({ altitude }) => {
+      if (performance.now() >= buttonTweenUntil && Number.isFinite(altitude)) {
+        targetAltitude = altitude;
+      }
       updateZoomUI(altitude ?? targetAltitude);
+      tuneDepth(world.camera(), world.getGlobeRadius());
       /* globe.gl retunes its controls on every change; keep our speed. */
       const c = world.controls();
       if (c) {
@@ -393,8 +372,7 @@ export async function createGlobe(host, options = {}) {
   /* OrbitControls reads distance, the globe speaks altitude: derive the radius
      once so the camera limits and the readout agree. */
   const camera = world.camera();
-  const startDistance = camera && camera.position ? camera.position.length() : 0;
-  const radius = startDistance ? startDistance / (1 + initialAltitude) : 100;
+  const radius = world.getGlobeRadius();
 
   const controls = world.controls();
   if (controls) {
@@ -402,7 +380,7 @@ export async function createGlobe(host, options = {}) {
     controls.enablePan = false;
     controls.autoRotate = false;
     controls.zoomSpeed = zoomSpeed(initialAltitude);
-    controls.rotateSpeed = 0.55;
+    controls.rotateSpeed = 0.55 * initialAltitude;
     /* Zoom stays centred: with zoom-to-cursor the globe drifts off the middle
        of its frame every time a button pushes the camera. */
     if ('zoomToCursor' in controls) controls.zoomToCursor = false;
@@ -414,6 +392,120 @@ export async function createGlobe(host, options = {}) {
     controls.maxDistance = radius * (1 + MAX_ALTITUDE);
     controls.minPolarAngle = 0.28;
     controls.maxPolarAngle = Math.PI - 0.28;
+  }
+
+  // Use a tight depth range for the actual globe, rather than a distant sky
+  // sphere. This also increases depth-buffer precision at extreme zoom.
+  tuneDepth(camera, radius);
+
+  let visible = true;
+  let ready = false;
+  let paused = false;
+  let idleTimer = 0;
+  function pause() {
+    window.clearTimeout(idleTimer);
+    if (!paused) {
+      world.pauseAnimation();
+      paused = true;
+    }
+  }
+  function wake() {
+    if (!visible || document.hidden) return;
+    if (paused) {
+      paused = false;
+      world.resumeAnimation();
+    }
+    window.clearTimeout(idleTimer);
+    if (ready) idleTimer = window.setTimeout(pause, 900);
+  }
+  function setVisible(value) {
+    visible = value;
+    if (value) wake();
+    else pause();
+  }
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) pause();
+    else wake();
+  });
+  controls?.addEventListener('change', wake);
+  controls?.addEventListener('start', () => {
+    buttonTweenUntil = 0;
+    targetAltitude = world.pointOfView().altitude;
+    wake();
+  });
+
+  // Capture the tessellated caps once, then replace thousands of separate
+  // render objects with two indexed meshes. Keep the library's static
+  // polygons as a fallback if its internal geometry layout ever changes.
+  world.enablePointerInteraction(false);
+  const parts = await collectPolygonParts(world, features);
+  if (parts) {
+    try {
+      surface = buildSurface(parts, STYLE, active);
+    } catch (error) {
+      console.warn('[catlas] globe batching unavailable', error);
+    }
+  }
+  if (surface) {
+    for (const part of parts) part.node.visible = false;
+    world.scene().add(...surface.objects);
+    world.polygonsData([]);
+  } else {
+    world.enablePointerInteraction(interactive);
+    if (interactive) host.addEventListener('pointermove', wake);
+  }
+  ready = true;
+  wake();
+
+  if (surface && interactive) {
+    const canvas = world.renderer().domElement;
+    const pick = countryPicker(features);
+    function featureAt(event) {
+      const rect = canvas.getBoundingClientRect();
+      if (!rect.width || !rect.height) return null;
+      const position = pickGlobe(world, event.clientX - rect.left,
+        event.clientY - rect.top, rect.width, rect.height);
+      return position ? pick(position.lat, position.lng) : null;
+    }
+    let down = null;
+    let moved = false;
+    let pending = null;
+    let hoverFrame = 0;
+    canvas.addEventListener('pointerdown', event => {
+      if (down) moved = true;
+      else {
+        down = { x: event.clientX, y: event.clientY };
+        moved = false;
+      }
+      hover(null);
+      wake();
+    });
+    canvas.addEventListener('pointermove', event => {
+      if (down) {
+        if (Math.hypot(event.clientX - down.x, event.clientY - down.y) > 5) moved = true;
+        return;
+      }
+      if (event.pointerType === 'touch') return;
+      pending = event;
+      if (!hoverFrame) hoverFrame = window.requestAnimationFrame(() => {
+        hoverFrame = 0;
+        if (!dragging && pending) {
+          if (hover(featureAt(pending))) wake();
+        }
+      });
+    });
+    canvas.addEventListener('pointerleave', () => {
+      pending = null;
+      hover(null);
+      wake();
+    });
+    window.addEventListener('pointerup', () => { down = null; });
+    window.addEventListener('pointercancel', () => { down = null; moved = true; });
+    canvas.addEventListener('click', event => {
+      if (moved || !onSelect) return;
+      const country = matchCountry(featureAt(event), countries);
+      if (country) onSelect(country);
+    });
   }
 
   if (interactive) {
@@ -451,10 +543,8 @@ export async function createGlobe(host, options = {}) {
   const marks = interactive
     ? mountMarks(host, world, features, countries, {
         onHover: (payload) => {
-          active = payload.feature || base;
-          paint();
-          host.classList.toggle('is-country', Boolean(payload.country));
-          if (onHover) onHover(payload);
+          hover(payload.feature);
+          wake();
         },
         onSelect,
       })
@@ -464,6 +554,7 @@ export async function createGlobe(host, options = {}) {
     const rect = host.getBoundingClientRect();
     if (!rect.width || !rect.height) return;
     world.width(Math.round(rect.width)).height(Math.round(rect.height));
+    wake();
     if (marks) marks.invalidate();
   }
 
@@ -474,19 +565,29 @@ export async function createGlobe(host, options = {}) {
     window.addEventListener('resize', resize);
   }
 
-  host.addEventListener('pointerdown', () => host.classList.add('is-dragging'));
-  window.addEventListener('pointerup', () =>
-    host.classList.remove('is-dragging'),
-  );
+  host.addEventListener('pointerdown', () => {
+    dragging = true;
+    host.classList.add('is-dragging');
+    wake();
+  });
+  const release = () => {
+    dragging = false;
+    host.classList.remove('is-dragging');
+  };
+  window.addEventListener('pointerup', release);
+  window.addEventListener('pointercancel', release);
+  host.addEventListener('wheel', wake, { passive: true });
 
   return {
     world,
     resize,
+    setVisible,
     setPointOfView(next, duration = 700) {
       const altitude = Math.max(
         MIN_ALTITUDE,
         Math.min(MAX_ALTITUDE, next.altitude ?? 1.3),
       );
+      wake();
       world.pointOfView({ ...next, altitude }, duration);
     },
   };
@@ -517,11 +618,15 @@ export async function mountArticleAtlas(country, countries) {
     console.warn('[catlas] geography unavailable', error);
   }
 
+  let dockAtlas = null;
   createGlobe(dockGlobe, {
     countries,
     interactive: false,
     highlight: country,
     pointOfView: { ...center, altitude: 1.42 },
+  }).then(atlas => {
+    dockAtlas = atlas;
+    dockAtlas?.setVisible(!isOpen);
   }).catch((error) => console.warn('[catlas] globe unavailable', error));
 
   /* A press that does not move opens the overlay; a drag rotates the globe. */
@@ -551,6 +656,7 @@ export async function mountArticleAtlas(country, countries) {
   let overlay = null;
   let caption = null;
   let globeHost = null;
+  let overlayAtlas = null;
   let isOpen = false;
   let returnFocus = null;
 
@@ -609,6 +715,9 @@ export async function mountArticleAtlas(country, countries) {
       onSelect(selected) {
         window.location.assign(siteURL(selected.url));
       },
+    }).then(atlas => {
+      overlayAtlas = atlas;
+      overlayAtlas?.setVisible(isOpen);
     }).catch((error) => console.warn('[catlas] globe unavailable', error));
   }
 
@@ -617,6 +726,8 @@ export async function mountArticleAtlas(country, countries) {
     returnFocus = document.activeElement;
     isOpen = true;
     overlay.dataset.open = 'true';
+    dockAtlas?.setVisible(false);
+    overlayAtlas?.setVisible(true);
     document.body.style.overflow = 'hidden';
     const input = overlay.querySelector('.ct-search-input');
     if (input) window.setTimeout(() => input.focus(), 140);
@@ -626,6 +737,8 @@ export async function mountArticleAtlas(country, countries) {
     if (!overlay || !isOpen) return;
     isOpen = false;
     overlay.dataset.open = 'false';
+    overlayAtlas?.setVisible(false);
+    dockAtlas?.setVisible(true);
     document.body.style.overflow = '';
     caption.textContent = '';
     caption.classList.remove('is-visible');

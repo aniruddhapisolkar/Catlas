@@ -44,6 +44,7 @@ Then, in this folder:
 
 ```sh
 node scripts/build-content-index.mjs   # writes static/data/countries.json
+node scripts/test-rendering.mjs        # geometry, country picking, mascot behavior
 leafpress serve                        # http://localhost:3000
 ```
 
@@ -85,6 +86,11 @@ is why their asset and script paths start with `../../`.
   navigation overlay from the same polygons and the same palette. Countries are
   matched to entries on every Natural Earth name, then on the ISO code, so
   Norway (whose ISO code is `-99` in Natural Earth) still resolves.
+- **Static surface, cheap interaction.** `static/js/globe-mesh.js` batches the
+  triangulated country fills and outlines into two indexed meshes. The
+  fixed-altitude caps clear the ocean even between vertices, and highlighting
+  changes vertex colors, not geometry. Geographic hit testing replaces mesh
+  raycasts, and the renderer rests when the view is idle or hidden.
 - **Every country, and only countries.** The 50m file carries 242 features: 197
   sovereign states and 45 dependent or disputed territories. All of them are
   drawn as land; `static/js/sovereign.js` decides which ones can carry a
@@ -131,7 +137,7 @@ are derived from `import.meta.url`, so they follow the site wherever it lives.
 ## The cat
 
 The cat sleeps for 10–20 minutes at a time, wakes for a minute or two, sits,
-blinks, hops to another spot, and goes back to bed. That schedule is kept in
+blinks, walks to another spot, and walks back to bed. That schedule is kept in
 `localStorage` (`catlas.cat.v1`) with a five-second heartbeat, so a reload or a
 walk to another entry continues the same nap; it only starts a new one when the
 tab has been gone for 90 seconds or more. Clicking a sleeping cat wakes it and
