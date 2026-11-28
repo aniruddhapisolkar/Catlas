@@ -1,7 +1,7 @@
 ---
 title: "Bosnia and Herzegovina"
 slug: bosnia-and-herzegovina
-description: "An unfinished Catlas entry for Bosnia and Herzegovina."
+description: "A south-eastern European state of mountains, karst and river valleys, with a complex federal structure and a rich mix of Ottoman and Habsburg heritage."
 country: "Bosnia and Herzegovina"
 native: "Bosna i Hercegovina"
 code: BA
@@ -44,30 +44,28 @@ images:
 
 ## Geography, Landscape & Weather
 
-_Placeholder — 200–400 words. Replace this block with the written entry._
+Bosnia and Herzegovina lies in the western Balkans, bordered by Croatia to the north, west and south, Serbia to the east and Montenegro to the south-east. It covers about 51,200 square kilometres and has a short Adriatic coast of roughly 20 kilometres at Neum. The country has two historical regions: Bosnia in the north and centre, and Herzegovina in the south and south-west. The Dinaric Alps dominate, with Maglić reaching 2,386 metres, and limestone karst, caves and poljes shape the landscape.
 
-The geography section opens with the country's shape on the map: where it sits, what borders it, and how the coastline runs. It goes on to describe terrain and landscape, the regional variations across the country, and the climate and seasonal weather a reader would notice across a year. Distinctive natural features — the ones the country is known for — belong here too.
+The Sava forms the northern border, and the Bosna, Drina, Una, Vrbas and Neretva drain the country. Glacial lakes and mineral springs are scattered through the mountains, and about two-fifths of the land is forested with beech, oak and pine. The north has a continental climate, while Herzegovina has a Mediterranean one with dry summers. Earthquakes, landslides and Sava flooding, notably in 2014, are recurring hazards.
 
-Write in plain, factual prose. No headings inside the section, no bullet lists, no filler.
+The green, forested centre contrasts with the bare karst and summer drought of Herzegovina. The high plateaus are used for grazing, and the river valleys hold most of the towns and farmland. The Neretva cuts a deep gorge through Herzegovina and supports citrus and early vegetables. The Una and Vrbas are known for clear water and rafting. The Bjelašnica and Jahorina mountains hosted events at the 1984 Winter Olympics.
 
 ---
 
 ## History & Culture
 
-_Placeholder — 400–500 words._
+Illyrian peoples lived in the region before the Romans, who created the province of Dalmatia. Slavs settled in the sixth and seventh centuries, and a medieval Banate of Bosnia emerged in the twelfth century, becoming a kingdom in 1377 under Tvrtko I. The Ottoman conquest came in 1463, and Herzegovina followed in 1482; over centuries, part of the population converted to Islam. Austria-Hungary occupied the region in 1878 and annexed it in 1908. The assassination of Archduke Franz Ferdinand in Sarajevo in 1914 helped trigger the First World War.
 
-The history section covers origins and early development, the major periods and events that shaped the country, and the cultural identity and traditions that came out of them. Arts, customs, and heritage belong here, and the section closes by carrying the account into the country's contemporary form.
-
-Aim for a narrative a reader can follow from beginning to end, rather than a list of dates.
+After 1918 the territory joined the Kingdom of Serbs, Croats and Slovenes, later Yugoslavia. During the Second World War it was part of the fascist NDH, and Partisan resistance was strong. In socialist Yugoslavia, Bosnia and Herzegovina was a constituent republic and hosted the 1984 Winter Olympics. Independence was declared in 1992 after a referendum, and war followed until 1995, including the siege of Sarajevo and the Srebrenica massacre. The Dayton Accords of December 1995 created two entities, the Federation and Republika Srpska, plus the Brčko District. Bosniaks, Serbs and Croats are the three constituent peoples, and the 2013 census remains the latest. Ivo Andrić won the Nobel Prize in Literature in 1961. Sevdalinka, the traditional urban song, is UNESCO-listed, as are the medieval stećci tombstones. The rebuilt Mostar bridge, first completed in 1566, is a symbol of the country.
 
 ---
 
 ## Daily Life, Food & Lifestyle
 
-_Placeholder — 400–500 words._
+Sarajevo, Banja Luka, Mostar and Tuzla are the main cities, and Sarajevo's Baščaršija bazaar preserves the Ottoman commercial core. Housing ranges from socialist apartment blocks to private houses and diaspora-built homes, and some villages are abandoned. Family networks are close, and coffee visits are a central social ritual. Education is run by the entities, and divided curricula remain controversial.
 
-The final section describes what living in the country is like: everyday routines, local cuisine and food culture, social customs, and the difference between urban and rural life. Recreation, leisure, and the relationship between people, their communities, and their surroundings belong here as well.
+High unemployment and youth emigration shape the economy, and remittances support many households. Buses dominate public transport, Sarajevo has had a tram since 1885, and a rail link runs to the Adriatic at Ploče. Food includes ćevapi with somun, burek, dolma, sogan-dolma, ajvar and baklava. Bosanska kafa is brewed in a džezva and served with rahat lokum and sugar cubes.
 
-Write about the country as a place people live in, not as a place people visit.
+Bajram, Orthodox and Catholic Christmas, the Sarajevo Film Festival and the Mostar bridge-diving competition mark the year. Football, basketball and handball are popular. The country's Muslim, Orthodox and Catholic communities share much everyday life but remain separated in politics and schooling. Many families keep a weekend house or a plot in the countryside. Winter sports and mountain tourism are important in the Sarajevo and Jahorina areas. The country's rivers and national parks attract rafters and walkers.
 
 <script type="module" src="../../static/js/catlas.js"></script>
