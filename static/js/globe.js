@@ -25,6 +25,11 @@ const STYLE = {
   side: 'rgba(0, 0, 0, 0)',
 };
 
+/* Countries below ~0.02% of the land area are invisible as polygons at world
+   zoom (Monaco is 0.001%), so draw a small dot at their centre as well. */
+const DOT_THRESHOLD = 0.0002;
+const DOT_ALTITUDE = 0.012;
+
 let libraryPromise = null;
 let geographyPromise = null;
 
@@ -44,6 +49,30 @@ function loadLibrary() {
     });
   }
   return libraryPromise;
+}
+
+/* Rough spherical area of a GeoJSON feature as a fraction of Earth's surface. */
+function featureArea(feature) {
+  const geometry = feature && feature.geometry;
+  if (!geometry || !geometry.coordinates) return 0;
+  const polygons =
+    geometry.type === 'Polygon'
+      ? [geometry.coordinates]
+      : geometry.type === 'MultiPolygon'
+        ? geometry.coordinates
+        : [];
+  let total = 0;
+  for (const polygon of polygons) {
+    const ring = polygon[0] || [];
+    let signed = 0;
+    for (let i = 0; i < ring.length - 1; i += 1) {
+      const [x1, y1] = ring[i];
+      const [x2, y2] = ring[i + 1];
+      signed += (x2 - x1) * (2 + Math.sin(y1) + Math.sin(y2));
+    }
+    total += Math.abs(signed / 2);
+  }
+  return total / (4 * Math.PI);
 }
 
 function loadGeography() {
@@ -83,6 +112,10 @@ export async function createGlobe(host, options = {}) {
 
   const [Globe, geography] = await Promise.all([loadLibrary(), loadGeography()]);
   const features = Array.isArray(geography.features) ? geography.features : [];
+  const dots = features
+    .filter((feature) => featureArea(feature) < DOT_THRESHOLD)
+    .map((feature) => ({ feature, center: featureCenter(feature) }))
+    .filter((dot) => Number.isFinite(dot.center.lat));
   const world = Globe()(host);
   const base = highlight ? findFeature(highlight, features, countries) : null;
   let active = base;
@@ -95,7 +128,14 @@ export async function createGlobe(host, options = {}) {
       .polygonStrokeColor((feature) =>
         feature === active ? STYLE.borderHover : STYLE.border,
       )
-      .polygonAltitude((feature) => (feature === active ? 0.013 : 0.006));
+      .polygonAltitude((feature) => (feature === active ? 0.013 : 0.006))
+      .pointsData(dots)
+      .pointLat((dot) => dot.center.lat)
+      .pointLng((dot) => dot.center.lng)
+      .pointColor((dot) => (dot.feature === active ? STYLE.landHover : '#8d867a'))
+      .pointAltitude(DOT_ALTITUDE)
+      .pointRadius(0.42)
+      .pointLabel((dot) => dot.feature.properties.NAME || dot.feature.properties.ADMIN || '');
   }
 
   /* Buttons use their own target so rapid presses still compound: the
@@ -143,6 +183,19 @@ export async function createGlobe(host, options = {}) {
     .onPolygonClick((feature) => {
       if (!interactive || !onSelect) return;
       const country = matchCountry(feature, countries);
+      if (country) onSelect(country);
+    })
+    .onPointHover((dot) => {
+      if (!interactive || !dot) return;
+      active = dot.feature;
+      paint();
+      const country = matchCountry(dot.feature, countries);
+      host.classList.toggle('is-country', Boolean(country));
+      if (onHover) onHover({ feature: dot.feature, country });
+    })
+    .onPointClick((dot) => {
+      if (!interactive || !onSelect || !dot) return;
+      const country = matchCountry(dot.feature, countries);
       if (country) onSelect(country);
     })
     .onZoom(({ altitude }) => {

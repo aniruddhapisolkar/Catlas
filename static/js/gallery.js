@@ -70,7 +70,8 @@ export function mountGallery(host, images, options = {}) {
       },
       el('span', { class: 'ct-gallery-frame' }, img),
     );
-    card.addEventListener('click', () => {
+    card.addEventListener('click', (event) => {
+      event.stopPropagation();
       if (performance.now() < suppressClickUntil) return;
       go(position_);
     });
@@ -94,13 +95,15 @@ export function mountGallery(host, images, options = {}) {
       const rotate = distance * FAN.tilt;
       const scale = Math.max(FAN.minScale, 1 - absolute * FAN.shrink);
       const opacity =
-        absolute < 0.4 ? 1 : Math.max(0.16, 1 - (absolute - 0.4) * 0.34);
+        absolute < 0.4 ? 1 : absolute < 2.2 ? 1 - (absolute - 0.4) * 0.24 : 0;
+      const visible = opacity > 0;
 
       const card = cards[i];
       card.style.transform = `translate3d(${x.toFixed(2)}px, ${y.toFixed(2)}px, 0) rotate(${rotate.toFixed(2)}deg) scale(${scale.toFixed(3)})`;
       card.style.opacity = opacity.toFixed(3);
       card.style.zIndex = String(100 - Math.round(absolute * 10));
-      card.style.pointerEvents = absolute < 3.2 ? 'auto' : 'none';
+      card.style.pointerEvents = visible ? 'auto' : 'none';
+      card.disabled = !visible;
     }
   }
 
@@ -173,18 +176,16 @@ export function mountGallery(host, images, options = {}) {
     lastX = event.clientX;
     startPosition = position;
     velocity = 0;
-    try {
-      if (stage.setPointerCapture) stage.setPointerCapture(event.pointerId);
-    } catch (error) {
-      /* Pointer capture is a nicety: dragging still works without it. */
-    }
+    /* No pointer capture here: capture retargets pointerup to the stage,
+       which stops the card's click from firing. Dragging still works via the
+       window listener below. */
     wake();
   });
 
   stage.addEventListener('pointermove', (event) => {
     if (!dragging) return;
     const dx = event.clientX - startX;
-    if (Math.abs(dx) > 6) moved = true;
+    if (Math.abs(dx) > 14) moved = true;
     const raw = startPosition - dx / (width * 0.55 || 1);
     position =
       raw < 0 ? raw * 0.35 : raw > max ? max + (raw - max) * 0.35 : raw;
@@ -195,8 +196,10 @@ export function mountGallery(host, images, options = {}) {
   function endDrag() {
     if (!dragging) return;
     dragging = false;
-    if (moved) suppressClickUntil = performance.now() + 320;
-    go(Math.round(position + velocity * 0.3));
+    if (moved) {
+      suppressClickUntil = performance.now() + 320;
+      go(Math.round(position + velocity * 0.3));
+    }
   }
 
   stage.addEventListener('pointerup', endDrag);
