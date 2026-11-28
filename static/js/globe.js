@@ -31,13 +31,39 @@ const MAX_ALTITUDE = 8;
    derived from the current altitude instead (see zoomSpeed). */
 const ZOOM_STEP = 0.88;
 
-const STYLE = {
+/* Two palettes, chosen from the page theme. Land stays low-contrast in both;
+   dark mode keeps the ocean at paper colour so the sphere still reads as a
+   printed map rather than a glowing ball. */
+const LIGHT = {
   ocean: '#fbf9f4',
   land: '#d8d4cb',
   landHover: '#8d867a',
   border: '#ffffff',
   borderHover: '#6c665c',
+  emissive: '#ffffff',
+  emissiveIntensity: 0.68,
+  specular: '#ffffff',
+  shininess: 2,
 };
+
+const DARK = {
+  ocean: '#181716',
+  land: '#4d473f',
+  landHover: '#9c8f7d',
+  border: '#121110',
+  borderHover: '#d8cab4',
+  emissive: '#000000',
+  emissiveIntensity: 0,
+  specular: '#3b3630',
+  shininess: 6,
+};
+
+function palette() {
+  const theme = typeof document !== 'undefined'
+    ? document.documentElement?.dataset?.theme
+    : null;
+  return theme === 'dark' ? DARK : LIGHT;
+}
 
 let libraryPromise = null;
 let geographyPromise = null;
@@ -94,7 +120,7 @@ function zoomSpeed(altitude) {
 
 /* Invisible close-up selection margins and a restrained detail outline for
    the few states too tiny to distinguish even at regional zoom. */
-function mountTargets(host, world, features, zoomBase) {
+function mountTargets(host, world, features, zoomBase, colors) {
   if (typeof world.getScreenCoords !== 'function') return null;
 
   const markers = microstateFootprints(features);
@@ -112,8 +138,8 @@ function mountTargets(host, world, features, zoomBase) {
       path.setAttribute('fill-rule', 'evenodd');
       path.setAttribute('vector-effect', 'non-scaling-stroke');
       path.setAttribute('stroke-width', '0.75');
-      path.setAttribute('fill', STYLE.land);
-      path.setAttribute('stroke', STYLE.border);
+      path.setAttribute('fill', colors.land);
+      path.setAttribute('stroke', colors.border);
       path.style.display = 'none';
       svg.append(path);
     }
@@ -176,18 +202,29 @@ function mountTargets(host, world, features, zoomBase) {
   world.controls().addEventListener('change', invalidate);
   invalidate();
 
+  let selected = null;
+
+  function paintPaths() {
+    for (const node of nodes) {
+      if (!node.path) continue;
+      const on = node.feature === selected;
+      node.path.setAttribute('fill', on ? colors.landHover : colors.land);
+      node.path.setAttribute('stroke', on ? colors.borderHover : colors.border);
+    }
+  }
+
   return {
     invalidate,
     pick(x, y) {
       return nearestFootprint(nodes, x, y);
     },
     highlight(feature) {
-      for (const node of nodes) {
-        if (!node.path) continue;
-        const selected = feature === node.feature;
-        node.path.setAttribute('fill', selected ? STYLE.landHover : STYLE.land);
-        node.path.setAttribute('stroke', selected ? STYLE.borderHover : STYLE.border);
-      }
+      selected = feature;
+      paintPaths();
+    },
+    setStyle(next) {
+      colors = next;
+      paintPaths();
     },
     stop() {
       world.controls().removeEventListener('change', invalidate);
@@ -219,6 +256,7 @@ export async function createGlobe(host, options = {}) {
   }
   const base = highlight ? findFeature(highlight, features, countries) : null;
   let active = base;
+  let colors = palette();
 
   let surface = null;
   let targets = null;
@@ -230,10 +268,10 @@ export async function createGlobe(host, options = {}) {
     }
     world
       .polygonCapColor((feature) =>
-        feature === active ? STYLE.landHover : STYLE.land,
+        feature === active ? colors.landHover : colors.land,
       )
       .polygonStrokeColor((feature) =>
-        feature === active ? STYLE.borderHover : STYLE.border,
+        feature === active ? colors.borderHover : colors.border,
       );
   }
 
@@ -321,13 +359,17 @@ export async function createGlobe(host, options = {}) {
   paint();
 
   const material = world.globeMaterial();
-  if (material) {
-    if (material.color) material.color.set(STYLE.ocean);
-    if (material.emissive) material.emissive.set('#ffffff');
-    if ('emissiveIntensity' in material) material.emissiveIntensity = 0.68;
-    if (material.specular) material.specular.set('#ffffff');
-    if ('shininess' in material) material.shininess = 2;
+  function paintMaterial() {
+    if (!material) return;
+    if (material.color) material.color.set(colors.ocean);
+    if (material.emissive) material.emissive.set(colors.emissive);
+    if ('emissiveIntensity' in material) {
+      material.emissiveIntensity = colors.emissiveIntensity;
+    }
+    if (material.specular) material.specular.set(colors.specular);
+    if ('shininess' in material) material.shininess = colors.shininess;
   }
+  paintMaterial();
 
   /* OrbitControls reads distance, the globe speaks altitude: derive the radius
      once so the camera limits and the readout agree. */
@@ -401,7 +443,7 @@ export async function createGlobe(host, options = {}) {
   const parts = await collectPolygonParts(world, features);
   if (parts) {
     try {
-      surface = buildSurface(parts, STYLE, active);
+      surface = buildSurface(parts, colors, active);
     } catch (error) {
       console.warn('[catlas] globe batching unavailable', error);
     }
@@ -502,7 +544,9 @@ export async function createGlobe(host, options = {}) {
     updateZoomUI(targetAltitude);
   }
 
-  targets = interactive ? mountTargets(host, world, features, zoomBase) : null;
+  targets = interactive
+    ? mountTargets(host, world, features, zoomBase, colors)
+    : null;
 
   function resize() {
     const rect = host.getBoundingClientRect();
@@ -531,6 +575,18 @@ export async function createGlobe(host, options = {}) {
   window.addEventListener('pointerup', release);
   window.addEventListener('pointercancel', release);
   host.addEventListener('wheel', wake, { passive: true });
+
+  /* leafpress emits this for the nav switch and for OS-level changes while
+     the preference is "Auto". Repaint every layer, not just the polygons. */
+  function applyTheme() {
+    colors = palette();
+    paint();
+    surface?.recolor(colors);
+    targets?.setStyle(colors);
+    paintMaterial();
+    wake();
+  }
+  document.addEventListener('lp:themechange', applyTheme);
 
   return {
     world,

@@ -2,9 +2,9 @@
    Catlas — design system
    --------------------------------------------------------------------------
    leafpress loads this file after its own stylesheet, so everything here is
-   the final layer. The theme's chrome (search overlay, graph, TOC, backlinks,
-   RSS, theme toggle) is switched off in leafpress.json; what is left is a
-   wordmark and a footer, restyled below.
+   the final layer. Only the theme switch is kept from leafpress's chrome
+   (search overlay, graph, TOC, backlinks and RSS stay off); the wordmark,
+   Catlas search and footer are restyled below.
 
    Sections
      01  Tokens
@@ -24,11 +24,17 @@
   --ct-ink: #1b1917;
   --ct-ink-soft: #57504a;
   --ct-ink-mute: #9a9186;
+  --ct-ink-faint: #b9b2a7;
   --ct-line: rgba(27, 25, 23, 0.13);
   --ct-line-soft: rgba(27, 25, 23, 0.07);
   --ct-paper: #ffffff;
   --ct-paper-sunk: #f4f1eb;
   --ct-selection: #e8e3d9;
+  --ct-glass: rgba(255, 255, 255, 0.97);
+  --ct-glass-soft: rgba(255, 255, 255, 0.88);
+  --ct-shadow-rgb: 27 25 23;
+  --ct-focus-line: rgba(27, 25, 23, 0.42);
+  --ct-focus-line-strong: rgba(27, 25, 23, 0.32);
 
   --ct-font: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   --ct-font-script: "JetBrains Mono", "Hiragino Sans", "Noto Sans JP",
@@ -49,12 +55,29 @@
   --ct-ease: cubic-bezier(0.22, 0.61, 0.36, 1);
 }
 
-/* Neutralise the leafpress palette in both colour modes: Catlas is a paper
-   atlas, so a dark system preference must not tint the page. */
-:root,
+/* Night atlas: warm charcoal paper rather than pure black, so the map,
+   meadow and cards keep their paper feel after dark. */
 [data-theme="dark"] {
+  --ct-ink: #ece7df;
+  --ct-ink-soft: #b7aea2;
+  --ct-ink-mute: #8f8579;
+  --ct-ink-faint: #6f675d;
+  --ct-line: rgba(236, 231, 223, 0.16);
+  --ct-line-soft: rgba(236, 231, 223, 0.08);
+  --ct-paper: #121110;
+  --ct-paper-sunk: #1c1a17;
+  --ct-selection: #332e27;
+  --ct-glass: rgba(18, 17, 16, 0.94);
+  --ct-glass-soft: rgba(18, 17, 16, 0.86);
+  --ct-shadow-rgb: 0 0 0;
+  --ct-focus-line: rgba(236, 231, 223, 0.42);
+  --ct-focus-line-strong: rgba(236, 231, 223, 0.32);
+}
+
+/* Map the leafpress palette onto the same paper in both colour modes. */
+:root {
   color-scheme: light;
-  --lp-bg: #ffffff;
+  --lp-bg: var(--ct-paper);
   --lp-text: var(--ct-ink);
   --lp-text-muted: var(--ct-ink-mute);
   --lp-border: var(--ct-line);
@@ -67,6 +90,16 @@
   --lp-radius-sm: 2px;
   --lp-radius-md: var(--ct-radius);
   --lp-radius-lg: 10px;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --lp-bg: var(--ct-paper);
+  --lp-text: var(--ct-ink);
+  --lp-text-muted: var(--ct-ink-mute);
+  --lp-border: var(--ct-line);
+  --lp-code-bg: var(--ct-paper-sunk);
+  --lp-accent: var(--ct-ink);
 }
 
 /* 02 — Base --------------------------------------------------------------- */
@@ -144,7 +177,7 @@ a {
   height: var(--ct-nav-h);
   padding: 0;
   border: 0;
-  background: rgba(255, 255, 255, 0.97);
+  background: var(--ct-glass);
   -webkit-backdrop-filter: blur(12px);
   backdrop-filter: blur(12px);
   position: sticky;
@@ -168,6 +201,15 @@ a {
   min-width: 0;
 }
 
+/* Pages without the Catlas search (the entry list, 404) still keep the theme
+   switch on the right edge. */
+.lp-nav-container:not(:has(.ct-search)) .lp-nav-brand {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
 .lp-nav-title {
   font-family: var(--ct-font);
   font-size: 16px;
@@ -182,14 +224,66 @@ a {
   opacity: 0.62;
 }
 
-/* The theme's extra chrome: search button, tools menu, section links. */
-.lp-nav-actions,
+/* The theme's extra chrome: search button, section links and mobile menu are
+   off; the one leafpress tool Catlas keeps is the theme switch. */
 .lp-nav-links,
-.lp-nav-tools,
 .lp-search-toggle,
-.lp-nav-menu-toggle,
-.lp-theme-toggle {
+.lp-nav-menu-toggle {
   display: none !important;
+}
+
+.lp-nav-actions,
+.lp-nav-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lp-theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 34px;
+  padding: 0 10px;
+  border: 1px solid var(--ct-line);
+  border-radius: 3px;
+  background: var(--ct-paper);
+  color: var(--ct-ink-soft);
+  font-family: var(--ct-font);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  opacity: 1;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.lp-theme-toggle:hover {
+  border-color: var(--ct-focus-line);
+  color: var(--ct-ink);
+}
+
+.lp-theme-icon {
+  display: none;
+  width: 15px;
+  height: 15px;
+  flex: none;
+}
+
+[data-theme-preference="system"] .lp-theme-icon-system,
+[data-theme-preference="light"] .lp-theme-icon-light,
+[data-theme-preference="dark"] .lp-theme-icon-dark,
+:root:not([data-theme-preference]) .lp-theme-icon-system {
+  display: block;
+}
+
+.lp-nav-tool-label {
+  font-size: 10px;
+  line-height: 1;
+}
+
+.lp-theme-toggle .lp-nav-tool-label {
+  display: inline;
 }
 
 /* Country search, mounted into the nav by static/js/search.js */
@@ -197,6 +291,11 @@ a {
   position: relative;
   width: min(300px, 52vw);
   flex: none;
+}
+
+/* Keep search and the theme switch together on the right. */
+.lp-nav-container > .ct-search {
+  margin-left: auto;
 }
 
 .ct-search-field {
@@ -212,7 +311,7 @@ a {
 }
 
 .ct-search-field:focus-within {
-  border-color: rgba(27, 25, 23, 0.42);
+  border-color: var(--ct-focus-line);
 }
 
 .ct-search-icon {
@@ -269,7 +368,7 @@ a {
   background: var(--ct-paper);
   border: 1px solid var(--ct-line);
   border-radius: 3px;
-  box-shadow: 0 18px 40px -22px rgba(27, 25, 23, 0.4);
+  box-shadow: 0 18px 40px -22px rgb(var(--ct-shadow-rgb) / 0.4);
 }
 
 .ct-search-results[hidden] {
@@ -310,7 +409,7 @@ a {
   font-size: 10px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #b9b2a7;
+  color: var(--ct-ink-faint);
 }
 
 .lp-footer a {
@@ -389,7 +488,7 @@ body:has(.ct-home) .lp-footer {
   padding: 2px;
   border: 1px solid var(--ct-line);
   border-radius: 3px;
-  background: rgba(255, 255, 255, 0.88);
+  background: var(--ct-glass-soft);
 }
 
 .ct-globe-zoom-btn {
@@ -788,7 +887,7 @@ body:has(.ct-rail) .lp-header {
   overflow: hidden;
   border-radius: var(--ct-radius);
   background: var(--ct-paper-sunk);
-  box-shadow: 0 10px 30px -18px rgba(27, 25, 23, 0.22);
+  box-shadow: 0 10px 30px -18px rgb(var(--ct-shadow-rgb) / 0.22);
   transition:
     transform 0.55s var(--ct-ease),
     box-shadow 0.55s var(--ct-ease);
@@ -815,12 +914,18 @@ body:has(.ct-rail) .lp-header {
 
 .ct-gallery-card:not(.is-active) .ct-gallery-frame:hover {
   transform: translateY(-8px);
-  box-shadow: 0 16px 36px -16px rgba(27, 25, 23, 0.3);
+  box-shadow: 0 16px 36px -16px rgb(var(--ct-shadow-rgb) / 0.3);
+}
+
+/* The numbered placeholder cards are SVG; invert only those so they become
+   night prints instead of glowing white rectangles. Real raster images stay
+   untouched. */
+[data-theme="dark"] .ct-gallery-card img.is-placeholder {
+  filter: invert(1) hue-rotate(180deg) brightness(1.8);
 }
 
 .ct-gallery-empty {
-  margin: 0;
-  padding: 32px 0;
+  margin: 0;  padding: 32px 0;
   font-size: 12px;
   line-height: 1.7;
   color: var(--ct-ink-mute);
@@ -861,7 +966,7 @@ body:has(.ct-rail) .lp-header {
   border: 1px solid var(--ct-line);
   border-radius: 50%;
   background: var(--ct-paper);
-  box-shadow: 0 14px 34px -18px rgba(27, 25, 23, 0.45);
+  box-shadow: 0 14px 34px -18px rgb(var(--ct-shadow-rgb) / 0.45);
   cursor: pointer;
   overflow: hidden;
   transition:
@@ -871,7 +976,7 @@ body:has(.ct-rail) .lp-header {
 
 .ct-dock:hover {
   transform: scale(1.06);
-  box-shadow: 0 18px 40px -18px rgba(27, 25, 23, 0.5);
+  box-shadow: 0 18px 40px -18px rgb(var(--ct-shadow-rgb) / 0.5);
 }
 
 .ct-dock-globe {
@@ -890,7 +995,7 @@ body:has(.ct-rail) .lp-header {
   z-index: 200;
   display: grid;
   place-items: center;
-  background: rgba(255, 255, 255, 0.97);
+  background: var(--ct-glass);
   -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
   opacity: 0;
@@ -949,7 +1054,7 @@ body:has(.ct-rail) .lp-header {
 
 .ct-overlay-close:hover {
   color: var(--ct-ink);
-  border-color: rgba(27, 25, 23, 0.32);
+  border-color: var(--ct-focus-line-strong);
 }
 
 .ct-overlay-globe {
@@ -1116,6 +1221,16 @@ body:has(.lp-not-found) .lp-main {
 }
 
 @media (max-width: 640px) {
+  .lp-theme-toggle {
+    width: 34px;
+    justify-content: center;
+    padding: 0;
+  }
+
+  .lp-theme-toggle .lp-nav-tool-label {
+    display: none;
+  }
+
   :root {
     --ct-nav-h: 60px;
     --ct-field-h: clamp(118px, 17vh, 150px);
