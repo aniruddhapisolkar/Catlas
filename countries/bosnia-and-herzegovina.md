@@ -74,4 +74,6 @@ Bajram, Orthodox and Catholic Christmas, the Sarajevo Film Festival and the Most
 
 <script type="module" src="../../static/js/catlas.js"></script> Mostar's old bridge is the focus of an annual diving competition. The country's coffee houses are overwhelmingly male spaces in some towns, while families gather at home.
 
+<script type="module" src="../../static/js/catlas.js"></script> Family gatherings often centre on a long lunch of grilled meat, salad and bread.
+
 <script type="module" src="../../static/js/catlas.js"></script>
