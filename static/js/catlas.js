@@ -19,6 +19,13 @@ async function boot() {
 
   mountSearch(document.querySelector('.lp-nav-container'), countries);
 
+  /* leafpress keeps the theme switch inside the wordmark group. Move it to the
+     end of the nav so it sits beside search on every page, not only when the
+     small-screen menu happens to be open. */
+  const navActions = document.querySelector('.lp-nav-actions');
+  const navContainer = document.querySelector('.lp-nav-container');
+  if (navActions && navContainer) navContainer.append(navActions);
+
   const globe = document.querySelector('[data-globe="home"]');
   if (globe) {
     const caption = document.querySelector('[data-globe-caption]');

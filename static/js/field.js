@@ -6,33 +6,100 @@ import { clamp, prefersReducedMotion } from './util.js';
    "art pixels"; CSS stretches them over the strip and `image-rendering:
    pixelated` keeps the edges hard at any resolution. */
 
-const CAT = {
-  o: '#3a322b',
-  k: '#6d5d4b',
-  h: '#8a7a66',
-  d: '#55483a',
-  w: '#faf5ec',
-  s: '#e5dac9',
-  p: '#dda49c',
-  e: '#221d18',
-  y: '#f2c451',
+/* Two meadows: warm daylight, and a moonlit one with the same cat. */
+const PALETTE = {
+  light: {
+    cat: {
+      o: '#3a322b',
+      k: '#6d5d4b',
+      h: '#8a7a66',
+      d: '#55483a',
+      w: '#faf5ec',
+      s: '#e5dac9',
+      p: '#dda49c',
+      e: '#221d18',
+      y: '#f2c451',
+    },
+    meadow: {
+      grass: '#8dc25b',
+      grassDark: '#74a946',
+      grassDeep: '#5f8f39',
+      grassLight: '#a8d375',
+      blade: '#6fa340',
+      soil: '#8a5f3f',
+      soilDark: '#6f4a2f',
+      soilLight: '#9d7150',
+      stone: '#cbc5b8',
+      stoneDark: '#a29a8c',
+      petal: '#f8f5ea',
+      pollen: '#f0c451',
+      stem: '#6d9a42',
+    },
+    bed: {
+      rim: '#8b4638',
+      outer: '#b5604f',
+      inner: '#874336',
+      lip: '#c67865',
+      shine: '#dc9a88',
+      shine2: '#d99280',
+      front: '#c97867',
+      frontDark: '#a8564a',
+      paw: '#c17a6a',
+    },
+    shade: 'rgba(58, 38, 24, 0.16)',
+    zzz: '#8c8377',
+    catShadow: 'rgba(74, 56, 34, 0.16)',
+  },
+  dark: {
+    cat: {
+      o: '#1b1714',
+      k: '#7a6a55',
+      h: '#9d8b73',
+      d: '#5e5041',
+      w: '#efe6d6',
+      s: '#c9bba7',
+      p: '#d69a92',
+      e: '#141210',
+      y: '#f4c95d',
+    },
+    meadow: {
+      grass: '#3d5a34',
+      grassDark: '#324b2b',
+      grassDeep: '#243a20',
+      grassLight: '#567b46',
+      blade: '#5f8749',
+      soil: '#3a2b21',
+      soilDark: '#2c2018',
+      soilLight: '#4b392c',
+      stone: '#6b655c',
+      stoneDark: '#4d4841',
+      petal: '#e6ddcb',
+      pollen: '#e3bc5c',
+      stem: '#4f7a3c',
+    },
+    bed: {
+      rim: '#4a241f',
+      outer: '#74392f',
+      inner: '#43201b',
+      lip: '#8f4a3c',
+      shine: '#a95f4d',
+      shine2: '#9c5645',
+      front: '#8a4a3c',
+      frontDark: '#6d352c',
+      paw: '#8f5040',
+    },
+    shade: 'rgba(0, 0, 0, 0.24)',
+    zzz: '#b3a99a',
+    catShadow: 'rgba(0, 0, 0, 0.26)',
+  },
 };
 
-const MEADOW = {
-  grass: '#8dc25b',
-  grassDark: '#74a946',
-  grassDeep: '#5f8f39',
-  grassLight: '#a8d375',
-  blade: '#6fa340',
-  soil: '#8a5f3f',
-  soilDark: '#6f4a2f',
-  soilLight: '#9d7150',
-  stone: '#cbc5b8',
-  stoneDark: '#a29a8c',
-  petal: '#f8f5ea',
-  pollen: '#f0c451',
-  stem: '#6d9a42',
-};
+function palette() {
+  const theme = typeof document !== 'undefined'
+    ? document.documentElement?.dataset?.theme
+    : null;
+  return theme === 'dark' ? PALETTE.dark : PALETTE.light;
+}
 
 // One small tabby, in three recognizable poses. All frames share a 24-pixel
 // footprint, with deliberately aligned eyes, ears, paws and tail.
@@ -184,6 +251,8 @@ export function mountField(root) {
   const c = layer.getContext('2d');
   if (!g || !c) return null;
 
+  let theme = palette();
+
   const reduced = prefersReducedMotion();
   const box = {
     w: 0,
@@ -331,29 +400,29 @@ export function mountField(root) {
   /* Scenery ------------------------------------------------------------ */
 
   function drawFlower(x, y) {
-    g.fillStyle = MEADOW.stem;
+    g.fillStyle = theme.meadow.stem;
     g.fillRect(x, y - 2, 1, 3);
-    g.fillStyle = MEADOW.petal;
+    g.fillStyle = theme.meadow.petal;
     g.fillRect(x - 1, y - 4, 3, 1);
     g.fillRect(x, y - 5, 1, 3);
-    g.fillStyle = MEADOW.pollen;
+    g.fillStyle = theme.meadow.pollen;
     g.fillRect(x, y - 4, 1, 1);
   }
 
   function drawStone(x, y) {
-    fillEllipse(g, x, y, 3, 2, MEADOW.stoneDark);
-    fillEllipse(g, x, y - 1, 2, 1, MEADOW.stone);
+    fillEllipse(g, x, y, 3, 2, theme.meadow.stoneDark);
+    fillEllipse(g, x, y - 1, 2, 1, theme.meadow.stone);
   }
 
   function drawBed() {
     const cx = box.bedCX;
     const cy = box.bedCY;
-    fillEllipse(g, cx, cy + 2, 21, 7, '#8b4638');
-    fillEllipse(g, cx, cy + 1, 21, 7, '#b5604f');
-    fillEllipse(g, cx, cy, 17, 5, '#874336');
-    fillEllipse(g, cx, cy - 1, 16, 4, '#c67865');
-    fillEllipse(g, cx - 5, cy - 2, 5, 1, '#dc9a88');
-    fillEllipse(g, cx + 6, cy - 1, 3, 1, '#d99280');
+    fillEllipse(g, cx, cy + 2, 21, 7, theme.bed.rim);
+    fillEllipse(g, cx, cy + 1, 21, 7, theme.bed.outer);
+    fillEllipse(g, cx, cy, 17, 5, theme.bed.inner);
+    fillEllipse(g, cx, cy - 1, 16, 4, theme.bed.lip);
+    fillEllipse(g, cx - 5, cy - 2, 5, 1, theme.bed.shine);
+    fillEllipse(g, cx + 6, cy - 1, 3, 1, theme.bed.shine2);
   }
 
   /* The front lip of the bed is drawn over the cat, so a sleeping cat sits
@@ -364,61 +433,61 @@ export function mountField(root) {
     for (let y = 2; y <= 7; y += 1) {
       const span = Math.round(21 * Math.sqrt(Math.max(0, 1 - (y * y) / 49)));
       if (span <= 0) continue;
-      c.fillStyle = y <= 3 ? '#c97867' : '#a8564a';
+      c.fillStyle = y <= 3 ? theme.bed.front : theme.bed.frontDark;
       c.fillRect(Math.round(cx - span), Math.round(cy + y), span * 2 + 1, 1);
     }
-    fillEllipse(c, cx - 12, cy + 4, 4, 1, '#c17a6a');
+    fillEllipse(c, cx - 12, cy + 4, 4, 1, theme.bed.paw);
   }
 
   function drawGround() {
     const { w, h, grassTop, soilTop } = box;
     g.clearRect(0, 0, w, h);
 
-    g.fillStyle = MEADOW.soil;
+    g.fillStyle = theme.meadow.soil;
     g.fillRect(0, soilTop, w, h - soilTop);
 
     for (let y = soilTop; y < h; y += 1) {
       for (let x = 0; x < w; x += 1) {
         const n = hash(x * 37 + y * 911);
         if (n < 0.09) {
-          g.fillStyle = MEADOW.soilDark;
+          g.fillStyle = theme.meadow.soilDark;
           g.fillRect(x, y, 1, 1);
         } else if (n > 0.955) {
-          g.fillStyle = MEADOW.soilLight;
+          g.fillStyle = theme.meadow.soilLight;
           g.fillRect(x, y, 1, 1);
         }
       }
     }
 
     const deepFrom = Math.round((soilTop + h) / 2);
-    g.fillStyle = 'rgba(58, 38, 24, 0.16)';
+    g.fillStyle = theme.shade;
     g.fillRect(0, deepFrom, w, h - deepFrom);
 
-    g.fillStyle = MEADOW.grass;
+    g.fillStyle = theme.meadow.grass;
     g.fillRect(0, grassTop, w, soilTop - grassTop);
 
     for (let y = grassTop; y < soilTop; y += 1) {
       for (let x = 0; x < w; x += 1) {
         const n = hash(x * 17 + y * 613);
         if (n < 0.14) {
-          g.fillStyle = MEADOW.grassDark;
+          g.fillStyle = theme.meadow.grassDark;
           g.fillRect(x, y, 1, 1);
         } else if (n > 0.93) {
-          g.fillStyle = MEADOW.grassLight;
+          g.fillStyle = theme.meadow.grassLight;
           g.fillRect(x, y, 1, 1);
         }
       }
     }
 
-    g.fillStyle = MEADOW.grassLight;
+    g.fillStyle = theme.meadow.grassLight;
     g.fillRect(0, grassTop, w, 1);
-    g.fillStyle = MEADOW.grassDeep;
+    g.fillStyle = theme.meadow.grassDeep;
     g.fillRect(0, soilTop - 1, w, 1);
 
     for (let x = 0; x < w; x += 1) {
       if (hash(x * 7 + 1) > 0.7) {
         const tall = 1 + Math.floor(hash(x * 11 + 3) * 3);
-        g.fillStyle = hash(x * 5 + 9) > 0.5 ? MEADOW.blade : MEADOW.grassLight;
+        g.fillStyle = hash(x * 5 + 9) > 0.5 ? theme.meadow.blade : theme.meadow.grassLight;
         g.fillRect(x, grassTop - tall, 1, tall);
       }
     }
@@ -442,7 +511,7 @@ export function mountField(root) {
       if (life >= 1) continue;
       const alpha =
         life < 0.22 ? life / 0.22 : Math.max(0, 1 - (life - 0.22) / 0.78);
-      drawGlyph(c, Z_GLYPH, Math.round(particle.x), Math.round(particle.y), '#8c8377', alpha * 0.8);
+      drawGlyph(c, Z_GLYPH, Math.round(particle.x), Math.round(particle.y), theme.zzz, alpha * 0.8);
     }
   }
 
@@ -460,7 +529,7 @@ export function mountField(root) {
         SPARK_GLYPH,
         x + spot[0],
         y + spot[1] - Math.round(sparkle.life * 2),
-        CAT.y,
+        theme.cat.y,
         Math.max(0, alpha),
       );
     }
@@ -486,8 +555,8 @@ export function mountField(root) {
     c.clearRect(0, 0, box.w, box.h);
     if (!box.w) return;
     const { rows, x, y, w, floor } = pose();
-    if (!inBed()) fillEllipse(c, cat.x, floor + 1, 7, 1, 'rgba(74, 56, 34, 0.16)');
-    drawSprite(c, rows, x, y, CAT);
+    if (!inBed()) fillEllipse(c, cat.x, floor + 1, 7, 1, theme.catShadow);
+    drawSprite(c, rows, x, y, theme.cat);
     if (Math.abs(cat.x - box.bedCX) < 15) drawBedFront();
     if (cat.state === 'sleep') drawZzz();
     if (cat.state === 'pet') drawSparks(x, y, w);
@@ -718,6 +787,12 @@ export function mountField(root) {
   } else {
     window.addEventListener('resize', layout);
   }
+
+  document.addEventListener('lp:themechange', () => {
+    theme = palette();
+    drawGround();
+    drawCat();
+  });
 
   beginVisit();
   layout();

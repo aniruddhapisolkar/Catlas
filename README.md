@@ -132,6 +132,10 @@ is why their asset and script paths start with `../../`.
   horizontal rules. Frontmatter never reaches the page, so
   `scripts/build-content-index.mjs` copies what the client needs into
   `static/data/countries.json`.
+- **Light and dark.** The nav keeps leafpress's Auto / Light / Dark switch, so
+  the site follows the system by default and remembers an explicit choice. The
+  CSS palette, globe and meadow all read the same `data-theme` attribute; the
+  globe and mascot repaint in place when it changes.
 - **No build-time templating.** Everything above leafpress is CSS and ES
   modules, so the site stays a folder of static files.
 

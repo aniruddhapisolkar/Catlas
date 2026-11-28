@@ -67,6 +67,9 @@ export function mountGallery(host, images, options = {}) {
       loading: position_ < 3 ? 'eager' : 'lazy',
       decoding: 'async',
     });
+    /* The numbered SVGs are stand-in images; dark mode tones them down without
+       touching real artwork that replaces them later. */
+    if (/\/0[1-8]\.svg$/.test(image.src)) img.classList.add('is-placeholder');
     const card = el(
       'button',
       {

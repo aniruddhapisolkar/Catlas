@@ -84,12 +84,13 @@ function batch(parts, kind) {
 }
 
 export function buildSurface(parts, style, initial) {
+  let colors = style;
   const caps = batch(parts, 'cap');
   const lines = batch(parts, 'line');
   lines.object.renderOrder = 1;
   for (const feature of caps.ranges.keys()) {
-    caps.color(feature, feature === initial ? style.landHover : style.land);
-    lines.color(feature, feature === initial ? style.borderHover : style.border);
+    caps.color(feature, feature === initial ? colors.landHover : colors.land);
+    lines.color(feature, feature === initial ? colors.borderHover : colors.border);
   }
   // Initial upload is full; subsequent uploads contain only changed ranges.
   caps.object.geometry.attributes.color.clearUpdateRanges();
@@ -100,13 +101,21 @@ export function buildSurface(parts, style, initial) {
     highlight(feature) {
       if (feature === selected) return;
       if (selected) {
-        caps.color(selected, style.land);
-        lines.color(selected, style.border);
+        caps.color(selected, colors.land);
+        lines.color(selected, colors.border);
       }
       selected = feature;
       if (selected) {
-        caps.color(selected, style.landHover);
-        lines.color(selected, style.borderHover);
+        caps.color(selected, colors.landHover);
+        lines.color(selected, colors.borderHover);
+      }
+    },
+    /* Swap the palette without rebuilding the two batched meshes. */
+    recolor(next) {
+      colors = next;
+      for (const feature of caps.ranges.keys()) {
+        caps.color(feature, feature === selected ? colors.landHover : colors.land);
+        lines.color(feature, feature === selected ? colors.borderHover : colors.border);
       }
     },
   };
