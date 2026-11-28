@@ -3,6 +3,7 @@ title: "Botswana"
 slug: botswana
 description: "An unfinished Catlas entry for Botswana."
 country: "Botswana"
+native: "Botswana"
 code: BW
 aliases: ["Republic of Botswana"]
 flag: "bw.svg"

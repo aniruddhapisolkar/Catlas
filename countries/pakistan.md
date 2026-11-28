@@ -3,6 +3,7 @@ title: "Pakistan"
 slug: pakistan
 description: "An unfinished Catlas entry for Pakistan."
 country: "Pakistan"
+native: "پاکستان"
 code: PK
 aliases: ["Islamic Republic of Pakistan"]
 flag: "pk.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Pakistan
+# Pakistan / پاکستان
 
 </div>
 

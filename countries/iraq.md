@@ -3,6 +3,7 @@ title: "Iraq"
 slug: iraq
 description: "An unfinished Catlas entry for Iraq."
 country: "Iraq"
+native: "العراق"
 code: IQ
 aliases: ["Republic of Iraq"]
 flag: "iq.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Iraq
+# Iraq / العراق
 
 </div>
 

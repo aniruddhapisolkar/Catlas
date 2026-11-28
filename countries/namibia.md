@@ -3,6 +3,7 @@ title: "Namibia"
 slug: namibia
 description: "An unfinished Catlas entry for Namibia."
 country: "Namibia"
+native: "Namibië"
 code: NA
 aliases: ["Republic of Namibia"]
 flag: "na.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Namibia
+# Namibia / Namibië
 
 </div>
 

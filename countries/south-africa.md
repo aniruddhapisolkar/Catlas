@@ -3,6 +3,7 @@ title: "South Africa"
 slug: south-africa
 description: "An unfinished Catlas entry for South Africa."
 country: "South Africa"
+native: "South Africa"
 code: ZA
 aliases: ["Republic of South Africa"]
 flag: "za.svg"

@@ -3,6 +3,7 @@ title: "Azerbaijan"
 slug: azerbaijan
 description: "An unfinished Catlas entry for Azerbaijan."
 country: "Azerbaijan"
+native: "Azərbaycan"
 code: AZ
 aliases: ["Republic of Azerbaijan"]
 flag: "az.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Azerbaijan
+# Azerbaijan / Azərbaycan
 
 </div>
 

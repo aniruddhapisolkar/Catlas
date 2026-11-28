@@ -3,6 +3,7 @@ title: "Republic of Cabo Verde"
 slug: republic-of-cabo-verde
 description: "An unfinished Catlas entry for Republic of Cabo Verde."
 country: "Republic of Cabo Verde"
+native: "Cabo Verde"
 code: CV
 aliases: ["Cabo Verde"]
 flag: "cv.svg"

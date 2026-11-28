@@ -3,6 +3,7 @@ title: "Gabon"
 slug: gabon
 description: "An unfinished Catlas entry for Gabon."
 country: "Gabon"
+native: "Gabon"
 code: GA
 aliases: ["Gabonese Republic"]
 flag: "ga.svg"

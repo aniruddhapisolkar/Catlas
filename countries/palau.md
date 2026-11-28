@@ -3,6 +3,7 @@ title: "Palau"
 slug: palau
 description: "An unfinished Catlas entry for Palau."
 country: "Palau"
+native: "Belau"
 code: PW
 aliases: ["Republic of Palau"]
 flag: "pw.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Palau
+# Palau / Belau
 
 </div>
 

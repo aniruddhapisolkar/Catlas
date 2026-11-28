@@ -3,6 +3,7 @@ title: "Poland"
 slug: poland
 description: "An unfinished Catlas entry for Poland."
 country: "Poland"
+native: "Polska"
 code: PL
 aliases: ["Republic of Poland"]
 flag: "pl.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Poland
+# Poland / Polska
 
 </div>
 

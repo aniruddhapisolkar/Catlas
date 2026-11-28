@@ -3,6 +3,7 @@ title: "Seychelles"
 slug: seychelles
 description: "An unfinished Catlas entry for Seychelles."
 country: "Seychelles"
+native: "Sesel"
 code: SC
 aliases: ["Republic of Seychelles"]
 flag: "sc.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Seychelles
+# Seychelles / Sesel
 
 </div>
 

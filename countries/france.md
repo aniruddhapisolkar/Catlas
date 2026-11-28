@@ -3,6 +3,7 @@ title: "France"
 slug: france
 description: "An unfinished Catlas entry for France."
 country: "France"
+native: "France"
 code: FR
 aliases: ["French Republic"]
 flag: "fr.svg"

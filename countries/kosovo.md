@@ -3,6 +3,7 @@ title: "Kosovo"
 slug: kosovo
 description: "An unfinished Catlas entry for Kosovo."
 country: "Kosovo"
+native: "Kosovë"
 code: XK
 aliases: ["Republic of Kosovo"]
 flag: "xk.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Kosovo
+# Kosovo / Kosovë
 
 </div>
 

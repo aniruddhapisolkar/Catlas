@@ -3,6 +3,7 @@ title: "Venezuela"
 slug: venezuela
 description: "An unfinished Catlas entry for Venezuela."
 country: "Venezuela"
+native: "Venezuela"
 code: VE
 aliases: ["Bolivarian Republic of Venezuela"]
 flag: "ve.svg"

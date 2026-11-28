@@ -3,6 +3,7 @@ title: "Egypt"
 slug: egypt
 description: "An unfinished Catlas entry for Egypt."
 country: "Egypt"
+native: "مصر"
 code: EG
 aliases: ["Arab Republic of Egypt"]
 flag: "eg.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Egypt
+# Egypt / مصر
 
 </div>
 

@@ -3,6 +3,7 @@ title: "Guinea-Bissau"
 slug: guinea-bissau
 description: "An unfinished Catlas entry for Guinea-Bissau."
 country: "Guinea-Bissau"
+native: "Guiné-Bissau"
 code: GW
 aliases: ["Republic of Guinea-Bissau"]
 flag: "gw.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Guinea-Bissau
+# Guinea-Bissau / Guiné-Bissau
 
 </div>
 

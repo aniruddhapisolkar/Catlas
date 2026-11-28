@@ -3,6 +3,7 @@ title: "Djibouti"
 slug: djibouti
 description: "An unfinished Catlas entry for Djibouti."
 country: "Djibouti"
+native: "جيبوتي"
 code: DJ
 aliases: ["Republic of Djibouti"]
 flag: "dj.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Djibouti
+# Djibouti / جيبوتي
 
 </div>
 

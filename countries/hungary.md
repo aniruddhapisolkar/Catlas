@@ -3,6 +3,7 @@ title: "Hungary"
 slug: hungary
 description: "An unfinished Catlas entry for Hungary."
 country: "Hungary"
+native: "Magyarország"
 code: HU
 aliases: ["Republic of Hungary"]
 flag: "hu.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Hungary
+# Hungary / Magyarország
 
 </div>
 

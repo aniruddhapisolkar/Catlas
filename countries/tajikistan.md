@@ -3,6 +3,7 @@ title: "Tajikistan"
 slug: tajikistan
 description: "An unfinished Catlas entry for Tajikistan."
 country: "Tajikistan"
+native: "Тоҷикистон"
 code: TJ
 aliases: ["Republic of Tajikistan"]
 flag: "tj.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Tajikistan
+# Tajikistan / Тоҷикистон
 
 </div>
 

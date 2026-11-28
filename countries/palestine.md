@@ -3,6 +3,7 @@ title: "Palestine"
 slug: palestine
 description: "An unfinished Catlas entry for Palestine."
 country: "Palestine"
+native: "فلسطين"
 code: PS
 aliases: ["Palestine (West Bank and Gaza)", "West Bank and Gaza"]
 flag: "ps.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Palestine
+# Palestine / فلسطين
 
 </div>
 

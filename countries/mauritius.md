@@ -3,6 +3,7 @@ title: "Mauritius"
 slug: mauritius
 description: "An unfinished Catlas entry for Mauritius."
 country: "Mauritius"
+native: "Maurice"
 code: MU
 aliases: ["Republic of Mauritius"]
 flag: "mu.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Mauritius
+# Mauritius / Maurice
 
 </div>
 

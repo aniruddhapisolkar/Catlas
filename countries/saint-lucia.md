@@ -3,6 +3,7 @@ title: "Saint Lucia"
 slug: saint-lucia
 description: "An unfinished Catlas entry for Saint Lucia."
 country: "Saint Lucia"
+native: "St. Lucia"
 code: LC
 aliases: ["St. Lucia"]
 flag: "lc.svg"

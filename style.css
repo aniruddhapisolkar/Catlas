@@ -295,17 +295,6 @@ a {
   color: var(--ct-ink);
 }
 
-.ct-search-result-native {
-  font-family: var(--ct-font-script);
-  font-size: 11.5px;
-  color: var(--ct-ink-mute);
-  text-align: right;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  max-width: 45%;
-}
-
 .ct-search-empty {
   padding: 9px;
   font-size: 11.5px;

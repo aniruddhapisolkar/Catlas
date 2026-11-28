@@ -3,6 +3,7 @@ title: "Malta"
 slug: malta
 description: "An unfinished Catlas entry for Malta."
 country: "Malta"
+native: "Malta"
 code: MT
 aliases: ["Republic of Malta"]
 flag: "mt.svg"

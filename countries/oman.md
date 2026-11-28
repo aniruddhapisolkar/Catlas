@@ -3,6 +3,7 @@ title: "Oman"
 slug: oman
 description: "An unfinished Catlas entry for Oman."
 country: "Oman"
+native: "عُمان"
 code: OM
 aliases: ["Sultanate of Oman"]
 flag: "om.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Oman
+# Oman / عُمان
 
 </div>
 

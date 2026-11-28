@@ -3,6 +3,7 @@ title: "Tanzania"
 slug: tanzania
 description: "An unfinished Catlas entry for Tanzania."
 country: "Tanzania"
+native: "Tanzania"
 code: TZ
 aliases: ["United Republic of Tanzania"]
 flag: "tz.svg"

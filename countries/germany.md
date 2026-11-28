@@ -3,6 +3,7 @@ title: "Germany"
 slug: germany
 description: "An unfinished Catlas entry for Germany."
 country: "Germany"
+native: "Deutschland"
 code: DE
 aliases: ["Federal Republic of Germany"]
 flag: "de.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Germany
+# Germany / Deutschland
 
 </div>
 

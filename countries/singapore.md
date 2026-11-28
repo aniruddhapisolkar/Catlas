@@ -3,6 +3,7 @@ title: "Singapore"
 slug: singapore
 description: "An unfinished Catlas entry for Singapore."
 country: "Singapore"
+native: "Singapura"
 code: SG
 aliases: ["Republic of Singapore"]
 flag: "sg.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Singapore
+# Singapore / Singapura
 
 </div>
 

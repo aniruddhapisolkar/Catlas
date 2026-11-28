@@ -3,6 +3,7 @@ title: "Mauritania"
 slug: mauritania
 description: "An unfinished Catlas entry for Mauritania."
 country: "Mauritania"
+native: "موريتانيا"
 code: MR
 aliases: ["Islamic Republic of Mauritania"]
 flag: "mr.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Mauritania
+# Mauritania / موريتانيا
 
 </div>
 

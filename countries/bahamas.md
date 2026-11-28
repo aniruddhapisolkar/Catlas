@@ -3,6 +3,7 @@ title: "Bahamas"
 slug: bahamas
 description: "An unfinished Catlas entry for Bahamas."
 country: "Bahamas"
+native: "Bahamas"
 code: BS
 aliases: ["The Bahamas", "Commonwealth of the Bahamas"]
 flag: "bs.svg"

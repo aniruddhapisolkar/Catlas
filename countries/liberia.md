@@ -3,6 +3,7 @@ title: "Liberia"
 slug: liberia
 description: "An unfinished Catlas entry for Liberia."
 country: "Liberia"
+native: "Liberia"
 code: LR
 aliases: ["Republic of Liberia"]
 flag: "lr.svg"

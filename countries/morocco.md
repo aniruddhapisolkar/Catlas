@@ -3,6 +3,7 @@ title: "Morocco"
 slug: morocco
 description: "An unfinished Catlas entry for Morocco."
 country: "Morocco"
+native: "المغرب"
 code: MA
 aliases: ["Kingdom of Morocco"]
 flag: "ma.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Morocco
+# Morocco / المغرب
 
 </div>
 

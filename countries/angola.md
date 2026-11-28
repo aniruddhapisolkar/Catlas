@@ -3,6 +3,7 @@ title: "Angola"
 slug: angola
 description: "An unfinished Catlas entry for Angola."
 country: "Angola"
+native: "Angola"
 code: AO
 aliases: ["People's Republic of Angola"]
 flag: "ao.svg"

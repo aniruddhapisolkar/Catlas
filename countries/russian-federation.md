@@ -3,6 +3,7 @@ title: "Russian Federation"
 slug: russian-federation
 description: "An unfinished Catlas entry for Russian Federation."
 country: "Russian Federation"
+native: "Россия"
 code: RU
 aliases: ["Russia"]
 flag: "ru.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Russian Federation
+# Russian Federation / Россия
 
 </div>
 

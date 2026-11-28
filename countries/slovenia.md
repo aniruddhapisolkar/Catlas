@@ -3,6 +3,7 @@ title: "Slovenia"
 slug: slovenia
 description: "An unfinished Catlas entry for Slovenia."
 country: "Slovenia"
+native: "Slovenija"
 code: SI
 aliases: ["Republic of Slovenia"]
 flag: "si.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Slovenia
+# Slovenia / Slovenija
 
 </div>
 

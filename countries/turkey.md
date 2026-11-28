@@ -3,6 +3,7 @@ title: "Turkey"
 slug: turkey
 description: "An unfinished Catlas entry for Turkey."
 country: "Turkey"
+native: "Türkiye"
 code: TR
 aliases: ["Republic of Turkey"]
 flag: "tr.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Turkey
+# Turkey / Türkiye
 
 </div>
 

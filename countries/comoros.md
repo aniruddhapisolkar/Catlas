@@ -3,6 +3,7 @@ title: "Comoros"
 slug: comoros
 description: "An unfinished Catlas entry for Comoros."
 country: "Comoros"
+native: "جزر القمر"
 code: KM
 aliases: ["Union of the Comoros"]
 flag: "km.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Comoros
+# Comoros / جزر القمر
 
 </div>
 

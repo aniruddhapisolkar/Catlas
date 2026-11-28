@@ -3,6 +3,7 @@ title: "Kenya"
 slug: kenya
 description: "An unfinished Catlas entry for Kenya."
 country: "Kenya"
+native: "Kenya"
 code: KE
 aliases: ["Republic of Kenya"]
 flag: "ke.svg"

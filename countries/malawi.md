@@ -3,6 +3,7 @@ title: "Malawi"
 slug: malawi
 description: "An unfinished Catlas entry for Malawi."
 country: "Malawi"
+native: "Malawi"
 code: MW
 aliases: ["Republic of Malawi"]
 flag: "mw.svg"

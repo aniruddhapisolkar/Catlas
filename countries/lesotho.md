@@ -3,6 +3,7 @@ title: "Lesotho"
 slug: lesotho
 description: "An unfinished Catlas entry for Lesotho."
 country: "Lesotho"
+native: "Lesotho"
 code: LS
 aliases: ["Kingdom of Lesotho"]
 flag: "ls.svg"

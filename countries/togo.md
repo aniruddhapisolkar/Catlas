@@ -3,6 +3,7 @@ title: "Togo"
 slug: togo
 description: "An unfinished Catlas entry for Togo."
 country: "Togo"
+native: "Togo"
 code: TG
 aliases: ["Togolese Republic"]
 flag: "tg.svg"

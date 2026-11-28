@@ -125,12 +125,6 @@ export function mountSearch(host, countries, options = {}) {
           'aria-selected': 'false',
         },
         el('span', { class: 'ct-search-result-name', text: row.country.name }),
-        row.country.native && row.country.native !== row.country.name
-          ? el('span', {
-              class: 'ct-search-result-native',
-              text: row.country.native,
-            })
-          : null,
       );
       option.addEventListener('mousedown', (event) => event.preventDefault());
       option.addEventListener('click', () => choose(row.country));

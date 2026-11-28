@@ -83,6 +83,11 @@ Then, in the entry:
    globe on a country page.
 4. Write the three sections and run the content check.
 
+The article heading reads `# English / Native`, for example `# Norway / Norge`.
+The page title, the entries list, the search field and the globe keep the
+English name. When the native name is spelled the same as the English one, it
+appears once, not twice.
+
 The content standard the check enforces:
 
 | Part | Requirement |

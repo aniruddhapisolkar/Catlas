@@ -3,6 +3,7 @@ title: "Sri Lanka"
 slug: sri-lanka
 description: "An unfinished Catlas entry for Sri Lanka."
 country: "Sri Lanka"
+native: "ශ්‍රී ලංකාව"
 code: LK
 aliases: ["Democratic Socialist Republic of Sri Lanka"]
 flag: "lk.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Sri Lanka
+# Sri Lanka / ශ්‍රී ලංකාව
 
 </div>
 

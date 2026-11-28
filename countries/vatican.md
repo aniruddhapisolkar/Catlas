@@ -3,6 +3,7 @@ title: "Vatican"
 slug: vatican
 description: "An unfinished Catlas entry for Vatican."
 country: "Vatican"
+native: "Città del Vaticano"
 code: VA
 aliases: ["Vatican (Holy See)", "State of the Vatican City", "Holy See (Vatican City)"]
 flag: "va.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Vatican
+# Vatican / Città del Vaticano
 
 </div>
 

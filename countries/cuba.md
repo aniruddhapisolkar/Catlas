@@ -3,6 +3,7 @@ title: "Cuba"
 slug: cuba
 description: "An unfinished Catlas entry for Cuba."
 country: "Cuba"
+native: "Cuba"
 code: CU
 aliases: ["Republic of Cuba"]
 flag: "cu.svg"

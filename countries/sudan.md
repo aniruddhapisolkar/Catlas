@@ -3,6 +3,7 @@ title: "Sudan"
 slug: sudan
 description: "An unfinished Catlas entry for Sudan."
 country: "Sudan"
+native: "السودان"
 code: SD
 aliases: ["Republic of the Sudan"]
 flag: "sd.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Sudan
+# Sudan / السودان
 
 </div>
 

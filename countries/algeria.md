@@ -3,6 +3,7 @@ title: "Algeria"
 slug: algeria
 description: "An unfinished Catlas entry for Algeria."
 country: "Algeria"
+native: "الجزائر"
 code: DZ
 aliases: ["People's Democratic Republic of Algeria"]
 flag: "dz.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Algeria
+# Algeria / الجزائر
 
 </div>
 

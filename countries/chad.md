@@ -3,6 +3,7 @@ title: "Chad"
 slug: chad
 description: "An unfinished Catlas entry for Chad."
 country: "Chad"
+native: "تشاد"
 code: TD
 aliases: ["Republic of Chad"]
 flag: "td.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Chad
+# Chad / تشاد
 
 </div>
 

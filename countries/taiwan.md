@@ -3,6 +3,7 @@ title: "Taiwan"
 slug: taiwan
 description: "An unfinished Catlas entry for Taiwan."
 country: "Taiwan"
+native: "臺灣"
 code: TW
 aliases: []
 flag: "tw.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Taiwan
+# Taiwan / 臺灣
 
 </div>
 

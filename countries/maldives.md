@@ -3,6 +3,7 @@ title: "Maldives"
 slug: maldives
 description: "An unfinished Catlas entry for Maldives."
 country: "Maldives"
+native: "ދިވެހިރާއްޖެ"
 code: MV
 aliases: ["Republic of Maldives"]
 flag: "mv.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Maldives
+# Maldives / ދިވެހިރާއްޖެ
 
 </div>
 

@@ -3,6 +3,7 @@ title: "Latvia"
 slug: latvia
 description: "An unfinished Catlas entry for Latvia."
 country: "Latvia"
+native: "Latvija"
 code: LV
 aliases: ["Republic of Latvia"]
 flag: "lv.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Latvia
+# Latvia / Latvija
 
 </div>
 

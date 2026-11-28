@@ -3,6 +3,7 @@ title: "Mexico"
 slug: mexico
 description: "An unfinished Catlas entry for Mexico."
 country: "Mexico"
+native: "México"
 code: MX
 aliases: ["United Mexican States"]
 flag: "mx.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Mexico
+# Mexico / México
 
 </div>
 

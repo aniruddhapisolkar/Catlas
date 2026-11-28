@@ -3,6 +3,7 @@ title: "Belarus"
 slug: belarus
 description: "An unfinished Catlas entry for Belarus."
 country: "Belarus"
+native: "Беларусь"
 code: BY
 aliases: ["Republic of Belarus"]
 flag: "by.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Belarus
+# Belarus / Беларусь
 
 </div>
 

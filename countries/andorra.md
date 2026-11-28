@@ -3,6 +3,7 @@ title: "Andorra"
 slug: andorra
 description: "An unfinished Catlas entry for Andorra."
 country: "Andorra"
+native: "Andorra"
 code: AD
 aliases: ["Principality of Andorra"]
 flag: "ad.svg"

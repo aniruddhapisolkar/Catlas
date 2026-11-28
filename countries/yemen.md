@@ -3,6 +3,7 @@ title: "Yemen"
 slug: yemen
 description: "An unfinished Catlas entry for Yemen."
 country: "Yemen"
+native: "اليمن"
 code: YE
 aliases: ["Republic of Yemen"]
 flag: "ye.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Yemen
+# Yemen / اليمن
 
 </div>
 

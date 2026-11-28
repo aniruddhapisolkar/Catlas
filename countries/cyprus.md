@@ -3,6 +3,7 @@ title: "Cyprus"
 slug: cyprus
 description: "An unfinished Catlas entry for Cyprus."
 country: "Cyprus"
+native: "Κύπρος"
 code: CY
 aliases: ["Republic of Cyprus"]
 flag: "cy.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Cyprus
+# Cyprus / Κύπρος
 
 </div>
 

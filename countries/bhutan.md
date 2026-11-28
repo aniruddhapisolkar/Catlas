@@ -3,6 +3,7 @@ title: "Bhutan"
 slug: bhutan
 description: "An unfinished Catlas entry for Bhutan."
 country: "Bhutan"
+native: "འབྲུག"
 code: BT
 aliases: ["Kingdom of Bhutan"]
 flag: "bt.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Bhutan
+# Bhutan / འབྲུག
 
 </div>
 

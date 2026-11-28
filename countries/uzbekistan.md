@@ -3,6 +3,7 @@ title: "Uzbekistan"
 slug: uzbekistan
 description: "An unfinished Catlas entry for Uzbekistan."
 country: "Uzbekistan"
+native: "Oʻzbekiston"
 code: UZ
 aliases: ["Republic of Uzbekistan"]
 flag: "uz.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Uzbekistan
+# Uzbekistan / Oʻzbekiston
 
 </div>
 

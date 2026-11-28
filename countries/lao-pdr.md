@@ -3,6 +3,7 @@ title: "Lao PDR"
 slug: lao-pdr
 description: "An unfinished Catlas entry for Lao PDR."
 country: "Lao PDR"
+native: "ລາວ"
 code: LA
 aliases: ["Laos", "Lao People's Democratic Republic"]
 flag: "la.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Lao PDR
+# Lao PDR / ລາວ
 
 </div>
 

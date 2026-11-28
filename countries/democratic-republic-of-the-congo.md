@@ -3,6 +3,7 @@ title: "Democratic Republic of the Congo"
 slug: democratic-republic-of-the-congo
 description: "An unfinished Catlas entry for Democratic Republic of the Congo."
 country: "Democratic Republic of the Congo"
+native: "République démocratique du Congo"
 code: CD
 aliases: ["Dem. Rep. Congo"]
 flag: "cd.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Democratic Republic of the Congo
+# Democratic Republic of the Congo / République démocratique du Congo
 
 </div>
 

@@ -3,6 +3,7 @@ title: "Sweden"
 slug: sweden
 description: "An unfinished Catlas entry for Sweden."
 country: "Sweden"
+native: "Sverige"
 code: SE
 aliases: ["Kingdom of Sweden"]
 flag: "se.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Sweden
+# Sweden / Sverige
 
 </div>
 

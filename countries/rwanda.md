@@ -3,6 +3,7 @@ title: "Rwanda"
 slug: rwanda
 description: "An unfinished Catlas entry for Rwanda."
 country: "Rwanda"
+native: "U Rwanda"
 code: RW
 aliases: ["Republic of Rwanda"]
 flag: "rw.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Rwanda
+# Rwanda / U Rwanda
 
 </div>
 

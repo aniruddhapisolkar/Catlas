@@ -3,6 +3,7 @@ title: "Nepal"
 slug: nepal
 description: "An unfinished Catlas entry for Nepal."
 country: "Nepal"
+native: "नेपाल"
 code: NP
 aliases: []
 flag: "np.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Nepal
+# Nepal / नेपाल
 
 </div>
 

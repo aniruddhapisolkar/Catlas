@@ -3,6 +3,7 @@ title: "Spain"
 slug: spain
 description: "An unfinished Catlas entry for Spain."
 country: "Spain"
+native: "España"
 code: ES
 aliases: ["Kingdom of Spain"]
 flag: "es.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Spain
+# Spain / España
 
 </div>
 

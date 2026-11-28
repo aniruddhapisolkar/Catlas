@@ -3,6 +3,7 @@ title: "Costa Rica"
 slug: costa-rica
 description: "An unfinished Catlas entry for Costa Rica."
 country: "Costa Rica"
+native: "Costa Rica"
 code: CR
 aliases: ["Republic of Costa Rica"]
 flag: "cr.svg"

@@ -3,6 +3,7 @@ title: "Georgia"
 slug: georgia
 description: "An unfinished Catlas entry for Georgia."
 country: "Georgia"
+native: "საქართველო"
 code: GE
 aliases: []
 flag: "ge.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Georgia
+# Georgia / საქართველო
 
 </div>
 

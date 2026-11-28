@@ -3,6 +3,7 @@ title: "China"
 slug: china
 description: "An unfinished Catlas entry for China."
 country: "China"
+native: "中国"
 code: CN
 aliases: ["People's Republic of China"]
 flag: "cn.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# China
+# China / 中国
 
 </div>
 

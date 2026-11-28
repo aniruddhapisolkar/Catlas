@@ -3,6 +3,7 @@ title: "Qatar"
 slug: qatar
 description: "An unfinished Catlas entry for Qatar."
 country: "Qatar"
+native: "قطر"
 code: QA
 aliases: ["State of Qatar"]
 flag: "qa.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Qatar
+# Qatar / قطر
 
 </div>
 

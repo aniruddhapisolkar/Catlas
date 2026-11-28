@@ -3,6 +3,7 @@ title: "Marshall Islands"
 slug: marshall-islands
 description: "An unfinished Catlas entry for Marshall Islands."
 country: "Marshall Islands"
+native: "M̧ajeļ"
 code: MH
 aliases: ["Marshall Is.", "Republic of the Marshall Islands"]
 flag: "mh.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Marshall Islands
+# Marshall Islands / M̧ajeļ
 
 </div>
 

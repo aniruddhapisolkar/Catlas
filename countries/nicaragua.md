@@ -3,6 +3,7 @@ title: "Nicaragua"
 slug: nicaragua
 description: "An unfinished Catlas entry for Nicaragua."
 country: "Nicaragua"
+native: "Nicaragua"
 code: NI
 aliases: ["Republic of Nicaragua"]
 flag: "ni.svg"

@@ -3,6 +3,7 @@ title: "Austria"
 slug: austria
 description: "An unfinished Catlas entry for Austria."
 country: "Austria"
+native: "Österreich"
 code: AT
 aliases: ["Republic of Austria"]
 flag: "at.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Austria
+# Austria / Österreich
 
 </div>
 

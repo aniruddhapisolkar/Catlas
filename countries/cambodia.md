@@ -3,6 +3,7 @@ title: "Cambodia"
 slug: cambodia
 description: "An unfinished Catlas entry for Cambodia."
 country: "Cambodia"
+native: "កម្ពុជា"
 code: KH
 aliases: ["Kingdom of Cambodia"]
 flag: "kh.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Cambodia
+# Cambodia / កម្ពុជា
 
 </div>
 

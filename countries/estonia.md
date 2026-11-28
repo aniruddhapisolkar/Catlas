@@ -3,6 +3,7 @@ title: "Estonia"
 slug: estonia
 description: "An unfinished Catlas entry for Estonia."
 country: "Estonia"
+native: "Eesti"
 code: EE
 aliases: ["Republic of Estonia"]
 flag: "ee.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Estonia
+# Estonia / Eesti
 
 </div>
 

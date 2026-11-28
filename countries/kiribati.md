@@ -3,6 +3,7 @@ title: "Kiribati"
 slug: kiribati
 description: "An unfinished Catlas entry for Kiribati."
 country: "Kiribati"
+native: "Kiribati"
 code: KI
 aliases: ["Republic of Kiribati"]
 flag: "ki.svg"

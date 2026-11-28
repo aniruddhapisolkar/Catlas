@@ -3,6 +3,7 @@ title: "Samoa"
 slug: samoa
 description: "An unfinished Catlas entry for Samoa."
 country: "Samoa"
+native: "Sāmoa"
 code: WS
 aliases: ["Independent State of Samoa"]
 flag: "ws.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Samoa
+# Samoa / Sāmoa
 
 </div>
 

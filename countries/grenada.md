@@ -3,6 +3,7 @@ title: "Grenada"
 slug: grenada
 description: "An unfinished Catlas entry for Grenada."
 country: "Grenada"
+native: "Grenada"
 code: GD
 aliases: []
 flag: "gd.svg"

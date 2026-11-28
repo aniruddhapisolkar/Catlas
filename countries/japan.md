@@ -3,6 +3,7 @@ title: "Japan"
 slug: japan
 description: "An unfinished Catlas entry for Japan."
 country: "Japan"
+native: "日本"
 code: JP
 aliases: []
 flag: "jp.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Japan
+# Japan / 日本
 
 </div>
 

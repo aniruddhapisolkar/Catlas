@@ -3,6 +3,7 @@ title: "Switzerland"
 slug: switzerland
 description: "An unfinished Catlas entry for Switzerland."
 country: "Switzerland"
+native: "Schweiz"
 code: CH
 aliases: ["Swiss Confederation"]
 flag: "ch.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Switzerland
+# Switzerland / Schweiz
 
 </div>
 

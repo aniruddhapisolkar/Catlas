@@ -3,6 +3,7 @@ title: "Turkmenistan"
 slug: turkmenistan
 description: "An unfinished Catlas entry for Turkmenistan."
 country: "Turkmenistan"
+native: "Türkmenistan"
 code: TM
 aliases: []
 flag: "tm.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Turkmenistan
+# Turkmenistan / Türkmenistan
 
 </div>
 

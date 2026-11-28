@@ -3,6 +3,7 @@ title: "Nauru"
 slug: nauru
 description: "An unfinished Catlas entry for Nauru."
 country: "Nauru"
+native: "Naoero"
 code: NR
 aliases: ["Republic of Nauru"]
 flag: "nr.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Nauru
+# Nauru / Naoero
 
 </div>
 

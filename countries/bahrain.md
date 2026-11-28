@@ -3,6 +3,7 @@ title: "Bahrain"
 slug: bahrain
 description: "An unfinished Catlas entry for Bahrain."
 country: "Bahrain"
+native: "البحرين"
 code: BH
 aliases: ["Kingdom of Bahrain"]
 flag: "bh.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Bahrain
+# Bahrain / البحرين
 
 </div>
 

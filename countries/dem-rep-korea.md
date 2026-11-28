@@ -3,6 +3,7 @@ title: "Dem. Rep. Korea"
 slug: dem-rep-korea
 description: "An unfinished Catlas entry for Dem. Rep. Korea."
 country: "Dem. Rep. Korea"
+native: "조선민주주의인민공화국"
 code: KP
 aliases: ["North Korea", "Democratic People's Republic of Korea"]
 flag: "kp.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Dem. Rep. Korea
+# Dem. Rep. Korea / 조선민주주의인민공화국
 
 </div>
 

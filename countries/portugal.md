@@ -3,6 +3,7 @@ title: "Portugal"
 slug: portugal
 description: "An unfinished Catlas entry for Portugal."
 country: "Portugal"
+native: "Portugal"
 code: PT
 aliases: ["Portuguese Republic"]
 flag: "pt.svg"

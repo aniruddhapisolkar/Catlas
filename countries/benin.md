@@ -3,6 +3,7 @@ title: "Benin"
 slug: benin
 description: "An unfinished Catlas entry for Benin."
 country: "Benin"
+native: "Bénin"
 code: BJ
 aliases: ["Republic of Benin"]
 flag: "bj.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Benin
+# Benin / Bénin
 
 </div>
 

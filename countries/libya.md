@@ -3,6 +3,7 @@ title: "Libya"
 slug: libya
 description: "An unfinished Catlas entry for Libya."
 country: "Libya"
+native: "ليبيا"
 code: LY
 aliases: []
 flag: "ly.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Libya
+# Libya / ليبيا
 
 </div>
 

@@ -3,6 +3,7 @@ title: "North Macedonia"
 slug: north-macedonia
 description: "An unfinished Catlas entry for North Macedonia."
 country: "North Macedonia"
+native: "Северна Македонија"
 code: MK
 aliases: ["Republic of North Macedonia"]
 flag: "mk.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# North Macedonia
+# North Macedonia / Северна Македонија
 
 </div>
 

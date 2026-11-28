@@ -3,6 +3,7 @@ title: "Italy"
 slug: italy
 description: "An unfinished Catlas entry for Italy."
 country: "Italy"
+native: "Italia"
 code: IT
 aliases: ["Italian Republic"]
 flag: "it.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Italy
+# Italy / Italia
 
 </div>
 

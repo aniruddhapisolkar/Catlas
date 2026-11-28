@@ -3,6 +3,7 @@ title: "Armenia"
 slug: armenia
 description: "An unfinished Catlas entry for Armenia."
 country: "Armenia"
+native: "Հայաստան"
 code: AM
 aliases: ["Republic of Armenia"]
 flag: "am.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Armenia
+# Armenia / Հայաստան
 
 </div>
 

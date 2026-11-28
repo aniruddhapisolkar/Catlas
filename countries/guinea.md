@@ -3,6 +3,7 @@ title: "Guinea"
 slug: guinea
 description: "An unfinished Catlas entry for Guinea."
 country: "Guinea"
+native: "Guinée"
 code: GN
 aliases: ["Republic of Guinea"]
 flag: "gn.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Guinea
+# Guinea / Guinée
 
 </div>
 

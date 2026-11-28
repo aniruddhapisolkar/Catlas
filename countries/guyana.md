@@ -3,6 +3,7 @@ title: "Guyana"
 slug: guyana
 description: "An unfinished Catlas entry for Guyana."
 country: "Guyana"
+native: "Guyana"
 code: GY
 aliases: ["Co-operative Republic of Guyana"]
 flag: "gy.svg"
