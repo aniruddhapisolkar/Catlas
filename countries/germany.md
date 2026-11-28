@@ -72,4 +72,6 @@ Christmas markets and Glühwein mark December, Carnival is celebrated in the Rhi
 
 <script type="module" src="../../static/js/catlas.js"></script> Turkish, Polish and other immigrant communities have shaped food and urban life since the 1960s. Garden allotments and weekend walks in the woods are common leisure pursuits.
 
+<script type="module" src="../../static/js/catlas.js"></script> In many cities, allotment gardens are passed down through families and remain in high demand.
+
 <script type="module" src="../../static/js/catlas.js"></script>
