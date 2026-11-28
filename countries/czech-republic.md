@@ -1,7 +1,7 @@
 ---
 title: "Czech Republic"
 slug: czech-republic
-description: "An unfinished Catlas entry for Czech Republic."
+description: "A landlocked central European republic of the Bohemian basin and Moravian lowlands, with a strong industrial base and a deep beer and music tradition."
 country: "Czech Republic"
 native: "Česko"
 code: CZ
@@ -44,30 +44,28 @@ images:
 
 ## Geography, Landscape & Weather
 
-_Placeholder — 200–400 words. Replace this block with the written entry._
+The Czech Republic is landlocked in central Europe, bordered by Germany, Poland, Slovakia and Austria, and covers about 78,900 square kilometres. The Bohemian Massif rings the western half, with the Šumava, Krušné hory, Krkonoše and Jeseníky ranges. Sněžka, at 1,603 metres, is the highest point, and Moravia in the east is lower and more open. The Vltava, Labe, Morava and Odra drain the country, and artificial fishponds dot South Bohemia.
 
-The geography section opens with the country's shape on the map: where it sits, what borders it, and how the coastline runs. It goes on to describe terrain and landscape, the regional variations across the country, and the climate and seasonal weather a reader would notice across a year. Distinctive natural features — the ones the country is known for — belong here too.
+The climate is transitional between oceanic and continental, with January temperatures near freezing, July around 19°C and 500 to 700 millimetres of rain. About a third of the country is forested with spruce, beech and oak, and lynx and returning wolves live in the border ranges. Floods, drought and rare tornadoes are the main hazards.
 
-Write in plain, factual prose. No headings inside the section, no bullet lists, no filler.
+Bohemia and Moravia have distinct histories and accents, and Prague dominates the urban system. The industrial Ostrava region contrasts with the spa towns of the west and the vineyards of the south. The Elbe rises in the Krkonoše and flows through Germany to the North Sea. The Moravian karst is a limestone region of caves and gorges. South Bohemia's fishponds were built in the medieval and early modern periods.
 
 ---
 
 ## History & Culture
 
-_Placeholder — 400–500 words._
+Celtic Boii gave Bohemia its name, and Germanic tribes and then Slavs settled the region. Great Moravia flourished in the ninth century, and Cyril and Methodius arrived in 863. The Přemyslid dukes built the Kingdom of Bohemia, recognised in 1198, and Charles IV ruled from 1346 to 1378, founding Charles University in 1348 and making Prague a imperial capital. Jan Hus was burned in 1415, and the Hussite Wars followed from 1419 to 1434.
 
-The history section covers origins and early development, the major periods and events that shaped the country, and the cultural identity and traditions that came out of them. Arts, customs, and heritage belong here, and the section closes by carrying the account into the country's contemporary form.
-
-Aim for a narrative a reader can follow from beginning to end, rather than a list of dates.
+The Habsburgs took the throne in 1526. The Defenestration of Prague in 1618 began the Thirty Years' War, and the Battle of White Mountain in 1620 ended Bohemian independence. Czechoslovakia was proclaimed in 1918 under Tomáš Masaryk. The Munich Agreement of 1938 ceded the Sudetenland, and Germany occupied the rest in 1939. After liberation in 1945, the Sudeten Germans were expelled. The communist coup of 1948 brought four decades of one-party rule. The Prague Spring of 1968 was crushed by Soviet-led forces, and Charter 77 later demanded civil rights. The Velvet Revolution of 1989 ended communist rule, and Václav Havel became president. The country split peacefully from Slovakia in 1993. It joined NATO in 1999 and the EU in 2004.
 
 ---
 
 ## Daily Life, Food & Lifestyle
 
-_Placeholder — 400–500 words._
+Prague, Brno, Ostrava and Plzeň are the main cities, and panel housing estates ring many of them. Homeownership is high, and many families keep a chata, a weekend cottage in the countryside. Schooling is compulsory for nine years, with gymnázia and vocational schools, and Charles University is the oldest in central Europe.
 
-The final section describes what living in the country is like: everyday routines, local cuisine and food culture, social customs, and the difference between urban and rural life. Recreation, leisure, and the relationship between people, their communities, and their surroundings belong here as well.
+The economy is strong in automotive and engineering, with low unemployment and a growing IT sector. The rail network is dense, Prague has a metro and trams, and cycling is growing. Food includes svíčková, vepřo knedlo zelo, guláš, řízek and smažený sýr, and beer is the national drink.
 
-Write about the country as a place people live in, not as a place people visit.
+Christmas carp, Easter pomlázka and wine harvest festivals mark the year. Ice hockey and football dominate, with tennis and skiing popular. The country has long led the world in beer consumption per capita. The village square and the local pub remain social centres in the countryside. Prague's historic centre is a UNESCO site and a major tourist destination. The country's glass and crystal industry has a long export tradition. Many families own a cottage and spend weekends gardening or hiking.
 
 <script type="module" src="../../static/js/catlas.js"></script>
