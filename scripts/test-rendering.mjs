@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
 import { LAND_ALTITUDE, LAND_RESOLUTION, buildSurface, collectPolygonParts, countryPicker, pickGlobe, tuneDepth } from '../static/js/globe-mesh.js';
 import { mountField } from '../static/js/field.js';
-import { MIN_SURFACE_SIZE, microstateFootprints, projectFootprint, footprintTransform, clusterDiameter, nearestFootprint } from '../static/js/microstates.js';
+import { microstateFootprints, projectFootprint, canAssist, nearestFootprint } from '../static/js/microstates.js';
 
 // Exercise the exact tessellator shipped to browsers, without requiring a
 // WebGL driver. These symbols are version-pinned to globe.gl 2.46.2; a vendor
@@ -96,45 +96,42 @@ const footprints = microstateFootprints(features);
 const findFootprint = name => footprints.find(p => p.feature.properties.NAME === name);
 const vatican = findFootprint('Vatican');
 const sanMarino = findFootprint('San Marino');
-assert.ok(vatican.path.startsWith('M') && vatican.path.endsWith('Z'));
-assert.ok(!findFootprint('Guam'), 'dependent territories must not be exaggerated');
+assert.ok(vatican.extent > 0);
+assert.ok(!findFootprint('Guam'), 'dependent territories must not get assisted targets');
 assert.equal(pick(vatican.lat, vatican.lng), vatican.feature);
 function screenProjection(lat, lng) {
   const v = camera.position.clone().copy(three.getCoords(lat, lng, LAND_ALTITUDE)).project(camera);
   return { x: (v.x + 1) * 300, y: (1 - v.y) * 300 };
 }
-for (const altitude of [1.72, 0.02]) {
+let previousSize = 0;
+for (const altitude of [1.72, 0.4, 0.1, 0.02]) {
   camera.position.copy(three.getCoords(vatican.lat, vatican.lng, altitude));
   camera.lookAt(0, 0, 0);
   tuneDepth(camera, 100);
   camera.updateMatrixWorld();
   const point = projectFootprint(vatican, screenProjection);
-  assert.ok(point.size < MIN_SURFACE_SIZE, 'Vatican needs exaggeration even when zoomed in');
-  const transform = footprintTransform(point, MIN_SURFACE_SIZE);
-  const [a, b, c, d, x, y] = transform.slice(7, -1).split(' ').map(Number);
-  const width = vatican.width / vatican.extent;
-  const height = vatican.height / vatican.extent;
-  assert.ok(Math.abs(Math.max(Math.abs(a) * width + Math.abs(c) * height,
-    Math.abs(b) * width + Math.abs(d) * height) - MIN_SURFACE_SIZE) < 0.0001);
-  assert.ok(Math.abs(x - 300) < 0.001 && Math.abs(y - 300) < 0.001);
-  const target = { ...point, feature: vatican.feature, shown: true };
-  assert.equal(nearestFootprint([target], x + 8, y), vatican.feature);
-  assert.equal(nearestFootprint([target], x + 12, y), null);
-  assert.equal(clusterDiameter(target, [target]), MIN_SURFACE_SIZE);
+  assert.ok(point.size > previousSize, 'the actual silhouette must grow as the camera zooms in');
+  previousSize = point.size;
+  assert.ok(Math.abs(point.x - 300) < 0.001 && Math.abs(point.y - 300) < 0.001);
+  const enabled = canAssist(point.size, altitude);
+  assert.equal(enabled, altitude === 0.02, 'Vatican must only receive assistance at close zoom');
+  const target = { ...point, feature: vatican.feature, enabled };
+  assert.equal(nearestFootprint([target], point.x + 4, point.y), enabled ? vatican.feature : null);
+  assert.equal(nearestFootprint([target], point.x + 12, point.y), null);
+  if (enabled) assert.ok(canAssist(point.size / 2, altitude), 'Vatican should remain reachable on a small screen');
 }
-camera.position.copy(three.getCoords(vatican.lat, vatican.lng, 1.72));
-camera.lookAt(0, 0, 0);
-camera.updateMatrixWorld();
-const nearby = [vatican, sanMarino].map(marker => ({
-  ...projectFootprint(marker, screenProjection), feature: marker.feature, shown: true,
-}));
+assert.equal(canAssist(8, 1.72), false, 'no artificial targets at world view');
+assert.equal(canAssist(16, 0.02), false, 'readable polygons need no assistance');
+const nearby = [
+  { feature: vatican.feature, x: 300, y: 300, size: 4, enabled: true },
+  { feature: sanMarino.feature, x: 305, y: 300, size: 4, enabled: true },
+];
 for (const point of nearby) {
   assert.equal(nearestFootprint(nearby, point.x, point.y), point.feature);
-  assert.ok(clusterDiameter(point, nearby) < MIN_SURFACE_SIZE);
 }
-nearby[0].shown = false;
+nearby[0].enabled = false;
 assert.notEqual(nearestFootprint(nearby, nearby[0].x, nearby[0].y), vatican.feature);
-console.log('Microstates: enlarged Vatican silhouette, expanded target, close-neighbor selection and hidden targets passed.');
+console.log('Microstates: natural growth, zoom-gated hit assistance and close-neighbor selection passed.');
 
 // Run the mascot's actual state machine with a deterministic clock. A fake
 // canvas is enough to exercise layout, drawing and pointer-independent state.

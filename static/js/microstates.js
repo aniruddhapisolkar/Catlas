@@ -1,14 +1,14 @@
 import { largestPolygon } from './countries.js';
 import { SOVEREIGN } from './sovereign.js';
 
-export const MIN_SURFACE_SIZE = 16;
-const MIN_CLUSTER_SIZE = 9;
-const MIN_HIT_RADIUS = 11;
+const MIN_READABLE_SIZE = 2.5;
+const MAX_ASSIST_SIZE = 16;
+export const MAX_ASSIST_ALTITUDE = 0.4;
+const MIN_HIT_RADIUS = 6;
 const MAX_EXTENT = 14;
 
-/* Use the actual outline of the largest land component, not a generic dot.
-   Normalize it in local geographic coordinates so it can be projected and
-   enlarged around the nation's real position without changing the GeoJSON. */
+/* Measure the actual largest land component. Nothing in this module draws
+   or rescales land: the measurements are only for close-up hit testing. */
 export function microstateFootprints(features) {
   const footprints = [];
   for (const feature of features) {
@@ -22,18 +22,14 @@ export function microstateFootprints(features) {
     const height = box.maxLat - box.minLat;
     const extent = Math.max(width, height);
     if (!(extent > 0 && extent < MAX_EXTENT)) continue;
-    const path = box.rings.map(ring => ring.map(([x, y], i) =>
-      `${i ? 'L' : 'M'}${((x - lng) * cosLat / extent).toFixed(4)},${((lat - y) / extent).toFixed(4)}`
-    ).join('') + 'Z').join('');
-    footprints.push({ feature, lat, lng, cosLat, extent, width, height, path });
+    footprints.push({ feature, lat, lng, cosLat, extent, width, height });
   }
   return footprints;
 }
 
-/* Approximate the local projection as an affine transform. That keeps the
-   silhouette aligned with the globe using only three projected points. */
+/* Approximate the true on-screen extent using three projected points. */
 export function projectFootprint(marker, project) {
-  const { lat, lng, extent, cosLat, width, height } = marker;
+  const { lat, lng, cosLat, width, height } = marker;
   const point = project(lat, lng);
   const step = 0.04;
   const east = project(lat, lng + step / cosLat);
@@ -46,34 +42,24 @@ export function projectFootprint(marker, project) {
     Math.abs(a) * width + Math.abs(c) * height,
     Math.abs(b) * width + Math.abs(d) * height,
   );
-  return { x: point.x, y: point.y, a, b, c, d, size, extent };
+  return { x: point.x, y: point.y, size };
 }
 
-export function footprintTransform(point, diameter) {
-  const scale = Math.max(1, diameter / point.size) * point.extent;
-  const { a, b, c, d, x, y } = point;
-  return `matrix(${a * scale} ${b * scale} ${c * scale} ${d * scale} ${x} ${y})`;
-}
-
-/* Nearby small states must remain individually reachable, even when their
-   minimum-size footprints would overlap. Reduce visual size in clusters and
-   partition the overlapping hit areas by distance to the real centre. */
-export function clusterDiameter(point, others) {
-  let separation = Infinity;
-  for (const other of others) {
-    if (other === point) continue;
-    separation = Math.min(separation, Math.hypot(point.x - other.x, point.y - other.y));
-  }
-  return Math.max(MIN_CLUSTER_SIZE, Math.min(MIN_SURFACE_SIZE, separation * 0.85));
+/* No artificial targets at world zoom or for subpixel countries. Once the
+   real outline is readable, give it a small, invisible selection margin. */
+export function canAssist(size, altitude) {
+  return altitude <= MAX_ASSIST_ALTITUDE &&
+    size >= MIN_READABLE_SIZE && size < MAX_ASSIST_SIZE;
 }
 
 export function nearestFootprint(points, x, y) {
   let best = null;
   let distance = Infinity;
   for (const point of points) {
-    if (!point.shown) continue;
+    if (!point.enabled) continue;
     const d = Math.hypot(x - point.x, y - point.y);
-    if (d <= MIN_HIT_RADIUS && d < distance) {
+    const radius = Math.max(MIN_HIT_RADIUS, point.size / 2 + 2);
+    if (d <= radius && d < distance) {
       best = point.feature;
       distance = d;
     }

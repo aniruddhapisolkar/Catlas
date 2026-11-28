@@ -3,8 +3,7 @@
  * The 50m admin-0 file carries 242 features: 197 sovereign states and 45
  * dependent or disputed territories (Guam, Pitcairn, Ashmore and Cartier Is.,
  * Siachen Glacier, Antarctica…). Every feature is drawn as land, but only the
- * states below get an enlarged small-country footprint, so the ocean stops looking scattered with
- * islands that are not countries.
+ * states below get a close-up selection margin for small countries.
  */
 export const SOVEREIGN = new Set([
   'Afghanistan', 'Albania', 'Algeria', 'Andorra', 'Angola',

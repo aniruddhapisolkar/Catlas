@@ -94,13 +94,10 @@ is why their asset and script paths start with `../../`.
 - **Every country, and only countries.** The 50m file carries 242 features: 197
   sovereign states and 45 dependent or disputed territories. All of them are
   drawn as land; `static/js/sovereign.js` decides which ones can carry a
-  visibly enlarged outline, so Guam, Pitcairn and Ashmore and Cartier Is.
-  do not become exaggerated islands. Countries smaller than 16 screen pixels
-  get an enlarged, filled silhouette of their largest land component at their
-  real location, with a 22-pixel hit target. Closely spaced microstates use
-  nearest-centre selection; the unmodified geographic outline takes over when
-  zoomed in enough. Exaggerated footprints are hidden behind the globe and near
-  its limb.
+  close-up selection margin. Every country keeps its true geographic outline
+  at every zoom. Small, readable states receive an invisible hit margin only
+  at regional zoom; subpixel states and the world view get no artificial
+  targets. Closely spaced microstates use nearest-centre selection.
 - **Zoom is geometric in altitude.** OrbitControls dolly scales the camera
   distance, which near the surface turns one wheel notch into a jump from 130 km
   to nothing; `zoomSpeed()` recomputes the control's speed from the altitude we
@@ -130,7 +127,7 @@ are derived from `import.meta.url`, so they follow the site wherever it lives.
 - [globe.gl](https://github.com/vasturiano/globe.gl) by Vasco Asturiano, MIT.
 - Country boundaries: [Natural Earth](https://www.naturalearthdata.com) 50m
   admin-0 countries, public domain. Every sovereign state is present; the
-  smallest are reached by the enlarged interactive footprints and by zooming.
+  smallest are reached by zooming in, with a close-up selection margin.
 - JetBrains Mono is self-hosted by leafpress under the SIL Open Font License.
 - The meadow, the cat, and the bed are drawn pixel by pixel in
   `static/js/field.js`. Images and flags in `static/` are placeholders until the
