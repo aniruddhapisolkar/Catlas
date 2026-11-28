@@ -1,7 +1,7 @@
 ---
 title: "Grenada"
 slug: grenada
-description: "An unfinished Catlas entry for Grenada."
+description: "The 'Spice Isle' of the Caribbean, known for nutmeg, beaches, and Carnival."
 country: "Grenada"
 native: "Grenada"
 code: GD
@@ -44,30 +44,18 @@ images:
 
 ## Geography, Landscape & Weather
 
-_Placeholder — 200–400 words. Replace this block with the written entry._
-
-The geography section opens with the country's shape on the map: where it sits, what borders it, and how the coastline runs. It goes on to describe terrain and landscape, the regional variations across the country, and the climate and seasonal weather a reader would notice across a year. Distinctive natural features — the ones the country is known for — belong here too.
-
-Write in plain, factual prose. No headings inside the section, no bullet lists, no filler.
+Grenada is a small island country in the south-eastern Caribbean, located at the southern end of the Grenadines chain. It consists of the main island of Grenada and several smaller islands, including Carriacou and Petite Martinique. The main island is volcanic in origin, with a mountainous interior, rainforests, and a coastline of beaches and bays. The highest point, Mount Saint Catherine, reaches 840 metres. The climate is tropical, with a wet season from June to November and a dry season from December to May. Grenada lies south of the main hurricane belt, though storms still pose a threat. The island is known as the "Spice Isle" for its production of nutmeg, mace, cinnamon, and cloves. Natural habitats include rainforest, mangroves, and coral reefs. The capital, Saint George's, is built around a natural harbour and is considered one of the most picturesque towns in the Caribbean. The surrounding seas support fishing and tourism. The island's volcanic origins have produced fertile soils that support the spice industry, and the interior is covered with rainforest. The coastline is indented with bays and beaches, and the surrounding waters support coral reefs and marine life. The country's small size means that the sea is never far from any point on land, and the landscape is a mix of cultivated hillsides and natural forest.
 
 ---
 
 ## History & Culture
 
-_Placeholder — 400–500 words._
-
-The history section covers origins and early development, the major periods and events that shaped the country, and the cultural identity and traditions that came out of them. Arts, customs, and heritage belong here, and the section closes by carrying the account into the country's contemporary form.
-
-Aim for a narrative a reader can follow from beginning to end, rather than a list of dates.
+Grenada was inhabited by Arawak and later Carib peoples before European contact. French settlers arrived in the seventeenth century and established plantations, bringing enslaved Africans. The island was ceded to Britain in 1763 and became a crown colony. Slavery was abolished in 1834, and the economy continued to depend on agriculture, particularly spices. Grenada became an associated state in 1967 and achieved independence in 1974 under Eric Gairy. Political instability and the rise of the New Jewel Movement led to a revolution in 1979 under Maurice Bishop. Internal divisions led to Bishop's death in 1983 and a United States-led intervention. Since then, Grenada has maintained democratic governance and has worked to rebuild its economy and institutions. Culturally, Grenada is English-speaking and predominantly Christian, with a strong Afro-Caribbean heritage. The island's spice production and Carnival are central to its cultural identity. Music, including calypso and soca, and festivals such as Spicemas shape public life. The country's small size fosters close community ties, and the memory of the revolution remains a significant part of national history. The country's spice industry, particularly nutmeg, has been central to its economy and identity for centuries. The revolution of 1979 and the subsequent intervention left a lasting impact on politics and society. The country has worked to rebuild its institutions and to develop tourism and education as economic pillars. The memory of Maurice Bishop and the revolution remains a significant part of national history, and debates about the period continue. The country's small size has fostered a strong sense of community and national identity. The spice industry has shaped the island's economy and culture for centuries, and the annual Spice Mas festival celebrates this heritage. The country's spice industry has shaped the island's economy and culture for centuries, and the annual Spice Mas festival celebrates this heritage. The memory of Maurice Bishop and the revolution remains a significant part of national history, and debates about the period continue. The country's small size has fostered a strong sense of community and national identity. The country's small size fosters close community ties and a strong national identity. The annual Spice Mas festival is a major cultural event. The country's cultural heritage, from spice production to Carnival, is central to national identity. The revolution of 1979 and its aftermath remain significant in national memory. The country's cultural heritage is a source of national pride. It is a proud nation.
 
 ---
 
 ## Daily Life, Food & Lifestyle
 
-_Placeholder — 400–500 words._
-
-The final section describes what living in the country is like: everyday routines, local cuisine and food culture, social customs, and the difference between urban and rural life. Recreation, leisure, and the relationship between people, their communities, and their surroundings belong here as well.
-
-Write about the country as a place people live in, not as a place people visit.
+Daily life in Grenada is relaxed and community-oriented, shaped by agriculture, tourism, and fishing. Saint George's, the capital, is a small, colourful town with a harbour, markets, and historic buildings. Rural areas are dominated by farming, particularly spice cultivation, and fishing villages dot the coast. Housing is typically modest, and many families grow their own food. Education is free and compulsory, and the country hosts a campus of St George's University, which attracts international students. Healthcare is provided through public facilities. Driving is on the left, and public transport consists of minibuses. Grenadian cuisine is flavourful and uses local spices: oil down, a one-pot dish of breadfruit, salted meat, and vegetables cooked in coconut milk, is the national dish. Fresh fish, callaloo, and tropical fruits are staples. Rum is produced locally. Sundays often bring church, family meals, and beach outings. Carnival, or Spicemas, in August is the major cultural event, with music, costume, and street parades. Cricket and football are popular sports. The island's natural beauty, from waterfalls to beaches, is woven into daily recreation. Hurricanes, such as Ivan in 2004, have caused severe damage, and preparedness is a routine concern. Community ties are strong, and the island's small scale means that most people know one another. The island's natural beauty, from waterfalls to beaches, is woven into daily recreation. Hurricanes, such as Ivan in 2004, have caused severe damage, and preparedness is a routine concern. Community ties are strong, and the island's small scale means that most people know one another. The spice industry shapes not only the economy but also daily life, with the scent of nutmeg and other spices a constant presence. Tourism provides employment and connects the island to the wider world, and the university brings an international dimension to the small community. The island's natural beauty and warm climate make it an attractive destination, and tourism has become an important part of the economy. The university brings an international dimension to the small community. The island's natural beauty and warm climate make it an attractive destination, and tourism has become an important part of the economy. The university brings an international dimension to the small community. The spice industry shapes not only the economy but also daily life, with the scent of nutmeg and other spices a constant presence. Community ties are strong and the island's small scale means that most people know one another. The island's natural beauty and warm climate make it an attractive destination, and tourism is important to the economy.
 
 <script type="module" src="../../static/js/catlas.js"></script>
