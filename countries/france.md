@@ -1,7 +1,7 @@
 ---
 title: "France"
 slug: france
-description: "An unfinished Catlas entry for France."
+description: "A western European republic of Atlantic, Mediterranean and continental landscapes, with a strong central state and a celebrated food culture."
 country: "France"
 native: "France"
 code: FR
@@ -44,30 +44,26 @@ images:
 
 ## Geography, Landscape & Weather
 
-_Placeholder — 200–400 words. Replace this block with the written entry._
+France occupies a broad stretch of western Europe, from the English Channel and the Atlantic to the Mediterranean, with Belgium, Luxembourg, Germany, Switzerland, Italy, Monaco, Spain and Andorra along its land borders. The mainland is often described as a hexagon, and Corsica lies in the Mediterranean; overseas departments add a much larger territory. The Alps, the Pyrenees, the Jura, the Vosges and the Massif Central frame the lowlands, with Mont Blanc reaching 4,808 metres. The Seine, Loire, Rhône, Garonne and Rhine drain the country, and the Paris and Aquitaine basins hold much of the best farmland.
 
-The geography section opens with the country's shape on the map: where it sits, what borders it, and how the coastline runs. It goes on to describe terrain and landscape, the regional variations across the country, and the climate and seasonal weather a reader would notice across a year. Distinctive natural features — the ones the country is known for — belong here too.
-
-Write in plain, factual prose. No headings inside the section, no bullet lists, no filler.
+Three climates meet: oceanic in the west, continental in the east and Mediterranean in the south, with mountain zones above them. Forests cover about a third of the land, and Mediterranean maquis, Alpine meadows and Pyrenean valleys support distinct ecosystems. River floods, Atlantic storms, heatwaves, avalanches and southern wildfires are recurring hazards. The dense Paris region contrasts with the sparsely populated "empty diagonal" running from the Ardennes to the Pyrenees, and the canal and river network links the main industrial and agricultural regions. The Rhône corridor connects the Mediterranean to the north, and the Rhine forms part of the eastern border. Corsica's mountains and maquis give the island a separate geography within the republic. The overseas departments, from Guadeloupe to Réunion, extend French territory into three oceans.
 
 ---
 
 ## History & Culture
 
-_Placeholder — 400–500 words._
+Palaeolithic cave art, notably at Lascaux, dates back some 17,000 years, and Neolithic megaliths stand in Brittany. Celtic Gauls dominated before Julius Caesar conquered Gaul in 58–51 BCE, and a Gallo-Roman society followed. Clovis and the Franks took power in the late fifth century, Charlemagne was crowned emperor in 800, and the Treaty of Verdun divided the Carolingian empire in 843. The Capetian monarchy began in 987, and the Hundred Years' War ran from 1337 to 1453. The Renaissance, the Wars of Religion and the reign of Louis XIV from 1643 to 1715 shaped the absolutist state.
 
-The history section covers origins and early development, the major periods and events that shaped the country, and the cultural identity and traditions that came out of them. Arts, customs, and heritage belong here, and the section closes by carrying the account into the country's contemporary form.
-
-Aim for a narrative a reader can follow from beginning to end, rather than a list of dates.
+The Revolution began in 1789, the First Republic was proclaimed in 1792, and Napoleon ruled as emperor from 1804 until his defeat in 1815. The Third Republic lasted from 1870 to 1940, and a 1905 law separated church and state. The country suffered heavily in the First World War, was defeated and occupied in 1940, and was liberated in 1944. The Fifth Republic was founded in 1958 under Charles de Gaulle, and decolonisation, notably in Algeria in 1962, reshaped the nation. France was a founding member of the EEC in 1957 and adopted the euro in 2002. French is the official language, and the Catholic heritage coexists with a strong tradition of laïcité. Hugo, Proust and Camus are central writers, and Impressionism and Gothic cathedrals shaped European art. The country's overseas territories and the legacy of empire remain part of its politics and culture. Regional languages such as Breton, Occitan and Corsican survive, though French dominates public life.
 
 ---
 
 ## Daily Life, Food & Lifestyle
 
-_Placeholder — 400–500 words._
+France has about 68 million people, and roughly 80 per cent live in urban areas; Paris has about 2.1 million residents and its metropolitan area about 12 million. Meals are structured: a light breakfast, lunch around one o'clock and dinner around eight, with bread at every meal. The gastronomic meal was inscribed by UNESCO in 2010, and regional cuisines and wine remain central to identity. School canteens serve multi-course lunches, and the statutory working week is 35 hours, though actual hours vary.
 
-The final section describes what living in the country is like: everyday routines, local cuisine and food culture, social customs, and the difference between urban and rural life. Recreation, leisure, and the relationship between people, their communities, and their surroundings belong here as well.
+Housing is dominated by apartments in the cities and stone farmhouses in the countryside, with a large social housing sector. The TGV high-speed rail network, metro systems and buses connect the country, and cycling schemes have expanded in the cities. Football and rugby draw large crowds, the Tour de France dominates July, and tennis has a wide following.
 
-Write about the country as a place people live in, not as a place people visit.
+The 14 July national day, the Fête de la Musique on 21 June, Christmas and Easter mark the calendar, along with local wine and harvest fairs. Brittany has crêpes and cider, Alsace choucroute, Provence olive oil and herbs, and Normandy butter and cheese. Long summer holidays and an August slowdown remain part of the rhythm of work and family life. The 35-hour week is a statutory reference point rather than a universal cap on hours actually worked. More than 300 cheeses are produced, and the number is a common point of regional pride. Rural France is ageing, and many village shops and schools have closed. Paris and the large cities attract young people, while some regions lose population. The overseas departments have their own food, music and political identities.
 
 <script type="module" src="../../static/js/catlas.js"></script>
