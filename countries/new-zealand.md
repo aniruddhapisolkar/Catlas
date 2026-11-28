@@ -3,6 +3,7 @@ title: "New Zealand"
 slug: new-zealand
 description: "An unfinished Catlas entry for New Zealand."
 country: "New Zealand"
+native: "Aotearoa"
 code: NZ
 aliases: []
 flag: "nz.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# New Zealand
+# New Zealand / Aotearoa
 
 </div>
 

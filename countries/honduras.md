@@ -3,6 +3,7 @@ title: "Honduras"
 slug: honduras
 description: "An unfinished Catlas entry for Honduras."
 country: "Honduras"
+native: "Honduras"
 code: HN
 aliases: ["Republic of Honduras"]
 flag: "hn.svg"

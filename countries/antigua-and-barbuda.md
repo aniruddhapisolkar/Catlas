@@ -3,6 +3,7 @@ title: "Antigua and Barbuda"
 slug: antigua-and-barbuda
 description: "An unfinished Catlas entry for Antigua and Barbuda."
 country: "Antigua and Barbuda"
+native: "Antigua & Barbuda"
 code: AG
 aliases: ["Antigua and Barb."]
 flag: "ag.svg"

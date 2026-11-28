@@ -3,6 +3,7 @@ title: "Australia"
 slug: australia
 description: "An unfinished Catlas entry for Australia."
 country: "Australia"
+native: "Australia"
 code: AU
 aliases: ["Commonwealth of Australia"]
 flag: "au.svg"

@@ -3,6 +3,7 @@ title: "Serbia"
 slug: serbia
 description: "An unfinished Catlas entry for Serbia."
 country: "Serbia"
+native: "Србија"
 code: RS
 aliases: ["Republic of Serbia"]
 flag: "rs.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Serbia
+# Serbia / Србија
 
 </div>
 

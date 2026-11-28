@@ -3,6 +3,7 @@ title: "Zimbabwe"
 slug: zimbabwe
 description: "An unfinished Catlas entry for Zimbabwe."
 country: "Zimbabwe"
+native: "Zimbabwe"
 code: ZW
 aliases: ["Republic of Zimbabwe"]
 flag: "zw.svg"

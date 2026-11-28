@@ -3,6 +3,7 @@ title: "Ghana"
 slug: ghana
 description: "An unfinished Catlas entry for Ghana."
 country: "Ghana"
+native: "Gaana"
 code: GH
 aliases: ["Republic of Ghana"]
 flag: "gh.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Ghana
+# Ghana / Gaana
 
 </div>
 

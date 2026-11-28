@@ -3,6 +3,7 @@ title: "Panama"
 slug: panama
 description: "An unfinished Catlas entry for Panama."
 country: "Panama"
+native: "Panamá"
 code: PA
 aliases: ["Republic of Panama"]
 flag: "pa.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Panama
+# Panama / Panamá
 
 </div>
 

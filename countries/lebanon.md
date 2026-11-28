@@ -3,6 +3,7 @@ title: "Lebanon"
 slug: lebanon
 description: "An unfinished Catlas entry for Lebanon."
 country: "Lebanon"
+native: "لبنان"
 code: LB
 aliases: ["Lebanese Republic"]
 flag: "lb.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Lebanon
+# Lebanon / لبنان
 
 </div>
 

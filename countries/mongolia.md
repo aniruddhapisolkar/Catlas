@@ -3,6 +3,7 @@ title: "Mongolia"
 slug: mongolia
 description: "An unfinished Catlas entry for Mongolia."
 country: "Mongolia"
+native: "Монгол"
 code: MN
 aliases: []
 flag: "mn.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Mongolia
+# Mongolia / Монгол
 
 </div>
 

@@ -3,6 +3,7 @@ title: "Somalia"
 slug: somalia
 description: "An unfinished Catlas entry for Somalia."
 country: "Somalia"
+native: "Soomaaliya"
 code: SO
 aliases: ["Federal Republic of Somalia"]
 flag: "so.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Somalia
+# Somalia / Soomaaliya
 
 </div>
 

@@ -3,6 +3,7 @@ title: "Fiji"
 slug: fiji
 description: "An unfinished Catlas entry for Fiji."
 country: "Fiji"
+native: "Viti"
 code: FJ
 aliases: ["Republic of Fiji"]
 flag: "fj.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Fiji
+# Fiji / Viti
 
 </div>
 

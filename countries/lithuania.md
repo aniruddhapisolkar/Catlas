@@ -3,6 +3,7 @@ title: "Lithuania"
 slug: lithuania
 description: "An unfinished Catlas entry for Lithuania."
 country: "Lithuania"
+native: "Lietuva"
 code: LT
 aliases: ["Republic of Lithuania"]
 flag: "lt.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Lithuania
+# Lithuania / Lietuva
 
 </div>
 

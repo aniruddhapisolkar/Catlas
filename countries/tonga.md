@@ -3,6 +3,7 @@ title: "Tonga"
 slug: tonga
 description: "An unfinished Catlas entry for Tonga."
 country: "Tonga"
+native: "Tonga"
 code: TO
 aliases: ["Kingdom of Tonga"]
 flag: "to.svg"

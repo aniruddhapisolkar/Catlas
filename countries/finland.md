@@ -3,6 +3,7 @@ title: "Finland"
 slug: finland
 description: "An unfinished Catlas entry for Finland."
 country: "Finland"
+native: "Suomi"
 code: FI
 aliases: ["Republic of Finland"]
 flag: "fi.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Finland
+# Finland / Suomi
 
 </div>
 

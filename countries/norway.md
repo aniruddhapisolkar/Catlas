@@ -1,9 +1,9 @@
 ---
-title: "Norway / Norge"
+title: "Norway"
 slug: norway
 description: "Skeleton entry for Norway: geography, history, and daily life."
 country: Norway
-native: Norge
+native: "Norge"
 code: NO
 aliases: [Norge, Kingdom of Norway]
 flag: no.svg

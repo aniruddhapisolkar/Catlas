@@ -3,6 +3,7 @@ title: "Malaysia"
 slug: malaysia
 description: "An unfinished Catlas entry for Malaysia."
 country: "Malaysia"
+native: "Malaysia"
 code: MY
 aliases: []
 flag: "my.svg"

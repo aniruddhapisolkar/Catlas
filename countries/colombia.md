@@ -3,6 +3,7 @@ title: "Colombia"
 slug: colombia
 description: "An unfinished Catlas entry for Colombia."
 country: "Colombia"
+native: "Colombia"
 code: CO
 aliases: ["Republic of Colombia"]
 flag: "co.svg"

@@ -3,6 +3,7 @@ title: "Denmark"
 slug: denmark
 description: "An unfinished Catlas entry for Denmark."
 country: "Denmark"
+native: "Danmark"
 code: DK
 aliases: ["Kingdom of Denmark"]
 flag: "dk.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Denmark
+# Denmark / Danmark
 
 </div>
 

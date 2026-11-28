@@ -3,6 +3,7 @@ title: "Paraguay"
 slug: paraguay
 description: "An unfinished Catlas entry for Paraguay."
 country: "Paraguay"
+native: "Paraguái"
 code: PY
 aliases: ["Republic of Paraguay"]
 flag: "py.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Paraguay
+# Paraguay / Paraguái
 
 </div>
 

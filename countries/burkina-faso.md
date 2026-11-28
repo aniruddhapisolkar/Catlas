@@ -3,6 +3,7 @@ title: "Burkina Faso"
 slug: burkina-faso
 description: "An unfinished Catlas entry for Burkina Faso."
 country: "Burkina Faso"
+native: "Burkina Faso"
 code: BF
 aliases: []
 flag: "bf.svg"

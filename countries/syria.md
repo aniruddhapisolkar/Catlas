@@ -3,6 +3,7 @@ title: "Syria"
 slug: syria
 description: "An unfinished Catlas entry for Syria."
 country: "Syria"
+native: "سوريا"
 code: SY
 aliases: ["Syrian Arab Republic"]
 flag: "sy.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Syria
+# Syria / سوريا
 
 </div>
 

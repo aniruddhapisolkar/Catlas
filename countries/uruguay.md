@@ -3,6 +3,7 @@ title: "Uruguay"
 slug: uruguay
 description: "An unfinished Catlas entry for Uruguay."
 country: "Uruguay"
+native: "Uruguay"
 code: UY
 aliases: ["Oriental Republic of Uruguay"]
 flag: "uy.svg"

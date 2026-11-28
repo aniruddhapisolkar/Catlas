@@ -3,6 +3,7 @@ title: "Central African Republic"
 slug: central-african-republic
 description: "An unfinished Catlas entry for Central African Republic."
 country: "Central African Republic"
+native: "Ködörösêse tî Bêafrîka"
 code: CF
 aliases: ["Central African Rep."]
 flag: "cf.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Central African Republic
+# Central African Republic / Ködörösêse tî Bêafrîka
 
 </div>
 

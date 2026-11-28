@@ -3,6 +3,7 @@ title: "Kuwait"
 slug: kuwait
 description: "An unfinished Catlas entry for Kuwait."
 country: "Kuwait"
+native: "الكويت"
 code: KW
 aliases: ["State of Kuwait"]
 flag: "kw.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Kuwait
+# Kuwait / الكويت
 
 </div>
 

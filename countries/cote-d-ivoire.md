@@ -3,6 +3,7 @@ title: "Côte d'Ivoire"
 slug: cote-d-ivoire
 description: "An unfinished Catlas entry for Côte d'Ivoire."
 country: "Côte d'Ivoire"
+native: "Côte d’Ivoire"
 code: CI
 aliases: ["Ivory Coast", "Republic of Ivory Coast", "Cote D'ivoire"]
 flag: "ci.svg"

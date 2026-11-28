@@ -3,6 +3,7 @@ title: "India"
 slug: india
 description: "An unfinished Catlas entry for India."
 country: "India"
+native: "भारत"
 code: IN
 aliases: ["Republic of India"]
 flag: "in.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# India
+# India / भारत
 
 </div>
 

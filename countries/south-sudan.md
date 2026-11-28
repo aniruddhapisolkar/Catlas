@@ -3,6 +3,7 @@ title: "South Sudan"
 slug: south-sudan
 description: "An unfinished Catlas entry for South Sudan."
 country: "South Sudan"
+native: "جنوب السودان"
 code: SS
 aliases: ["S. Sudan", "Republic of South Sudan"]
 flag: "ss.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# South Sudan
+# South Sudan / جنوب السودان
 
 </div>
 

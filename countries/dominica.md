@@ -3,6 +3,7 @@ title: "Dominica"
 slug: dominica
 description: "An unfinished Catlas entry for Dominica."
 country: "Dominica"
+native: "Dominica"
 code: DM
 aliases: ["Commonwealth of Dominica"]
 flag: "dm.svg"

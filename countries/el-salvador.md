@@ -3,6 +3,7 @@ title: "El Salvador"
 slug: el-salvador
 description: "An unfinished Catlas entry for El Salvador."
 country: "El Salvador"
+native: "El Salvador"
 code: SV
 aliases: ["Republic of El Salvador"]
 flag: "sv.svg"

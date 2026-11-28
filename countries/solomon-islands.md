@@ -3,6 +3,7 @@ title: "Solomon Islands"
 slug: solomon-islands
 description: "An unfinished Catlas entry for Solomon Islands."
 country: "Solomon Islands"
+native: "Solomon Islands"
 code: SB
 aliases: ["Solomon Is."]
 flag: "sb.svg"

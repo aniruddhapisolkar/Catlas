@@ -3,6 +3,7 @@ title: "Netherlands"
 slug: netherlands
 description: "An unfinished Catlas entry for Netherlands."
 country: "Netherlands"
+native: "Nederland"
 code: NL
 aliases: ["Kingdom of the Netherlands"]
 flag: "nl.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Netherlands
+# Netherlands / Nederland
 
 </div>
 

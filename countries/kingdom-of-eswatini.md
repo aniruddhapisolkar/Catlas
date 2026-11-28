@@ -3,6 +3,7 @@ title: "Kingdom of eSwatini"
 slug: kingdom-of-eswatini
 description: "An unfinished Catlas entry for Kingdom of eSwatini."
 country: "Kingdom of eSwatini"
+native: "Eswatini"
 code: SZ
 aliases: ["eSwatini"]
 flag: "sz.svg"

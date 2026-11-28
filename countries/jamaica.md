@@ -3,6 +3,7 @@ title: "Jamaica"
 slug: jamaica
 description: "An unfinished Catlas entry for Jamaica."
 country: "Jamaica"
+native: "Jamaica"
 code: JM
 aliases: []
 flag: "jm.svg"

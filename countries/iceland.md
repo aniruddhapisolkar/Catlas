@@ -3,6 +3,7 @@ title: "Iceland"
 slug: iceland
 description: "An unfinished Catlas entry for Iceland."
 country: "Iceland"
+native: "Ísland"
 code: IS
 aliases: ["Republic of Iceland"]
 flag: "is.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Iceland
+# Iceland / Ísland
 
 </div>
 

@@ -3,6 +3,7 @@ title: "Croatia"
 slug: croatia
 description: "An unfinished Catlas entry for Croatia."
 country: "Croatia"
+native: "Hrvatska"
 code: HR
 aliases: ["Republic of Croatia"]
 flag: "hr.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Croatia
+# Croatia / Hrvatska
 
 </div>
 

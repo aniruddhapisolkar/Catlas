@@ -3,6 +3,7 @@ title: "Saint Kitts and Nevis"
 slug: saint-kitts-and-nevis
 description: "An unfinished Catlas entry for Saint Kitts and Nevis."
 country: "Saint Kitts and Nevis"
+native: "St. Kitts & Nevis"
 code: KN
 aliases: ["St. Kitts and Nevis", "Federation of Saint Kitts and Nevis"]
 flag: "kn.svg"

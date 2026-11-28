@@ -3,6 +3,7 @@ title: "Mali"
 slug: mali
 description: "An unfinished Catlas entry for Mali."
 country: "Mali"
+native: "Mali"
 code: ML
 aliases: ["Republic of Mali"]
 flag: "ml.svg"

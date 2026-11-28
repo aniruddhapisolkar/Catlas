@@ -3,6 +3,7 @@ title: "United States"
 slug: united-states
 description: "An unfinished Catlas entry for United States."
 country: "United States"
+native: "United States"
 code: US
 aliases: ["United States of America"]
 flag: "us.svg"

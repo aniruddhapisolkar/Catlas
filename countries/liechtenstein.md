@@ -3,6 +3,7 @@ title: "Liechtenstein"
 slug: liechtenstein
 description: "An unfinished Catlas entry for Liechtenstein."
 country: "Liechtenstein"
+native: "Liechtenstein"
 code: LI
 aliases: ["Principality of Liechtenstein"]
 flag: "li.svg"

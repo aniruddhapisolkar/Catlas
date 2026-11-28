@@ -3,6 +3,7 @@ title: "United Kingdom"
 slug: united-kingdom
 description: "An unfinished Catlas entry for United Kingdom."
 country: "United Kingdom"
+native: "United Kingdom"
 code: GB
 aliases: ["United Kingdom of Great Britain and Northern Ireland"]
 flag: "gb.svg"

@@ -3,6 +3,7 @@ title: "San Marino"
 slug: san-marino
 description: "An unfinished Catlas entry for San Marino."
 country: "San Marino"
+native: "San Marino"
 code: SM
 aliases: ["Republic of San Marino"]
 flag: "sm.svg"

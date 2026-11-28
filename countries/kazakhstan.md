@@ -3,6 +3,7 @@ title: "Kazakhstan"
 slug: kazakhstan
 description: "An unfinished Catlas entry for Kazakhstan."
 country: "Kazakhstan"
+native: "Қазақстан"
 code: KZ
 aliases: ["Republic of Kazakhstan"]
 flag: "kz.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Kazakhstan
+# Kazakhstan / Қазақстан
 
 </div>
 

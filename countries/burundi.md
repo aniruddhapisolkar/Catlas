@@ -3,6 +3,7 @@ title: "Burundi"
 slug: burundi
 description: "An unfinished Catlas entry for Burundi."
 country: "Burundi"
+native: "Uburundi"
 code: BI
 aliases: ["Republic of Burundi"]
 flag: "bi.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Burundi
+# Burundi / Uburundi
 
 </div>
 

@@ -3,6 +3,7 @@ title: "The Gambia"
 slug: the-gambia
 description: "An unfinished Catlas entry for The Gambia."
 country: "The Gambia"
+native: "Gambia"
 code: GM
 aliases: ["Gambia", "Republic of the Gambia"]
 flag: "gm.svg"

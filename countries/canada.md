@@ -3,6 +3,7 @@ title: "Canada"
 slug: canada
 description: "An unfinished Catlas entry for Canada."
 country: "Canada"
+native: "Canada"
 code: CA
 aliases: []
 flag: "ca.svg"

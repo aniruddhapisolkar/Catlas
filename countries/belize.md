@@ -3,6 +3,7 @@ title: "Belize"
 slug: belize
 description: "An unfinished Catlas entry for Belize."
 country: "Belize"
+native: "Belize"
 code: BZ
 aliases: []
 flag: "bz.svg"

@@ -3,6 +3,7 @@ title: "Republic of Korea"
 slug: republic-of-korea
 description: "An unfinished Catlas entry for Republic of Korea."
 country: "Republic of Korea"
+native: "대한민국"
 code: KR
 aliases: ["South Korea"]
 flag: "kr.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Republic of Korea
+# Republic of Korea / 대한민국
 
 </div>
 

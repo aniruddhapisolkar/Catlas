@@ -3,6 +3,7 @@ title: "Ethiopia"
 slug: ethiopia
 description: "An unfinished Catlas entry for Ethiopia."
 country: "Ethiopia"
+native: "ኢትዮጵያ"
 code: ET
 aliases: ["Federal Democratic Republic of Ethiopia"]
 flag: "et.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Ethiopia
+# Ethiopia / ኢትዮጵያ
 
 </div>
 

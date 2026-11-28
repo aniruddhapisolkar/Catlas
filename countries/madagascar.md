@@ -3,6 +3,7 @@ title: "Madagascar"
 slug: madagascar
 description: "An unfinished Catlas entry for Madagascar."
 country: "Madagascar"
+native: "Madagasikara"
 code: MG
 aliases: ["Republic of Madagascar"]
 flag: "mg.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Madagascar
+# Madagascar / Madagasikara
 
 </div>
 

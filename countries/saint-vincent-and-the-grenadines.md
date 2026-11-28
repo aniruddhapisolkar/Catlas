@@ -3,6 +3,7 @@ title: "Saint Vincent and the Grenadines"
 slug: saint-vincent-and-the-grenadines
 description: "An unfinished Catlas entry for Saint Vincent and the Grenadines."
 country: "Saint Vincent and the Grenadines"
+native: "St. Vincent & Grenadines"
 code: VC
 aliases: ["St. Vin. and Gren.", "St. Vincent and the Grenadines"]
 flag: "vc.svg"

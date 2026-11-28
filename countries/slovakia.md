@@ -3,6 +3,7 @@ title: "Slovakia"
 slug: slovakia
 description: "An unfinished Catlas entry for Slovakia."
 country: "Slovakia"
+native: "Slovensko"
 code: SK
 aliases: ["Slovak Republic"]
 flag: "sk.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Slovakia
+# Slovakia / Slovensko
 
 </div>
 

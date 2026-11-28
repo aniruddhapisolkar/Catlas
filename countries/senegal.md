@@ -3,6 +3,7 @@ title: "Senegal"
 slug: senegal
 description: "An unfinished Catlas entry for Senegal."
 country: "Senegal"
+native: "Senegaal"
 code: SN
 aliases: ["Republic of Senegal"]
 flag: "sn.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Senegal
+# Senegal / Senegaal
 
 </div>
 

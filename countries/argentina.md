@@ -3,6 +3,7 @@ title: "Argentina"
 slug: argentina
 description: "An unfinished Catlas entry for Argentina."
 country: "Argentina"
+native: "Argentina"
 code: AR
 aliases: ["Argentine Republic"]
 flag: "ar.svg"

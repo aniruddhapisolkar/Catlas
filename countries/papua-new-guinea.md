@@ -3,6 +3,7 @@ title: "Papua New Guinea"
 slug: papua-new-guinea
 description: "An unfinished Catlas entry for Papua New Guinea."
 country: "Papua New Guinea"
+native: "Papua Niugini"
 code: PG
 aliases: ["Independent State of Papua New Guinea"]
 flag: "pg.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Papua New Guinea
+# Papua New Guinea / Papua Niugini
 
 </div>
 

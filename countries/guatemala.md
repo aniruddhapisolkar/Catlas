@@ -3,6 +3,7 @@ title: "Guatemala"
 slug: guatemala
 description: "An unfinished Catlas entry for Guatemala."
 country: "Guatemala"
+native: "Guatemala"
 code: GT
 aliases: ["Republic of Guatemala"]
 flag: "gt.svg"

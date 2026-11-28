@@ -3,6 +3,7 @@ title: "Mozambique"
 slug: mozambique
 description: "An unfinished Catlas entry for Mozambique."
 country: "Mozambique"
+native: "Moçambique"
 code: MZ
 aliases: ["Republic of Mozambique"]
 flag: "mz.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Mozambique
+# Mozambique / Moçambique
 
 </div>
 

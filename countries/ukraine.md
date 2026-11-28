@@ -3,6 +3,7 @@ title: "Ukraine"
 slug: ukraine
 description: "An unfinished Catlas entry for Ukraine."
 country: "Ukraine"
+native: "Україна"
 code: UA
 aliases: []
 flag: "ua.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Ukraine
+# Ukraine / Україна
 
 </div>
 

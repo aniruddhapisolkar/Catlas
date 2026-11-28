@@ -3,6 +3,7 @@ title: "Dominican Republic"
 slug: dominican-republic
 description: "An unfinished Catlas entry for Dominican Republic."
 country: "Dominican Republic"
+native: "República Dominicana"
 code: DO
 aliases: ["Dominican Rep."]
 flag: "do.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Dominican Republic
+# Dominican Republic / República Dominicana
 
 </div>
 

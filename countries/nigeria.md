@@ -3,6 +3,7 @@ title: "Nigeria"
 slug: nigeria
 description: "An unfinished Catlas entry for Nigeria."
 country: "Nigeria"
+native: "Nigeria"
 code: NG
 aliases: ["Federal Republic of Nigeria"]
 flag: "ng.svg"

@@ -3,6 +3,7 @@ title: "Indonesia"
 slug: indonesia
 description: "An unfinished Catlas entry for Indonesia."
 country: "Indonesia"
+native: "Indonesia"
 code: ID
 aliases: ["Republic of Indonesia"]
 flag: "id.svg"

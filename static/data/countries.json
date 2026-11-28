@@ -4,7 +4,7 @@
       "slug": "afghanistan",
       "name": "Afghanistan",
       "title": "Afghanistan",
-      "native": "",
+      "native": "افغانستان",
       "code": "AF",
       "aliases": [
         "Islamic State of Afghanistan"
@@ -51,7 +51,7 @@
       "slug": "albania",
       "name": "Albania",
       "title": "Albania",
-      "native": "",
+      "native": "Shqipëri",
       "code": "AL",
       "aliases": [
         "Republic of Albania"
@@ -98,7 +98,7 @@
       "slug": "algeria",
       "name": "Algeria",
       "title": "Algeria",
-      "native": "",
+      "native": "الجزائر",
       "code": "DZ",
       "aliases": [
         "People's Democratic Republic of Algeria"
@@ -145,7 +145,7 @@
       "slug": "andorra",
       "name": "Andorra",
       "title": "Andorra",
-      "native": "",
+      "native": "Andorra",
       "code": "AD",
       "aliases": [
         "Principality of Andorra"
@@ -192,7 +192,7 @@
       "slug": "angola",
       "name": "Angola",
       "title": "Angola",
-      "native": "",
+      "native": "Angola",
       "code": "AO",
       "aliases": [
         "People's Republic of Angola"
@@ -239,7 +239,7 @@
       "slug": "antigua-and-barbuda",
       "name": "Antigua and Barbuda",
       "title": "Antigua and Barbuda",
-      "native": "",
+      "native": "Antigua & Barbuda",
       "code": "AG",
       "aliases": [
         "Antigua and Barb."
@@ -286,7 +286,7 @@
       "slug": "argentina",
       "name": "Argentina",
       "title": "Argentina",
-      "native": "",
+      "native": "Argentina",
       "code": "AR",
       "aliases": [
         "Argentine Republic"
@@ -333,7 +333,7 @@
       "slug": "armenia",
       "name": "Armenia",
       "title": "Armenia",
-      "native": "",
+      "native": "Հայաստան",
       "code": "AM",
       "aliases": [
         "Republic of Armenia"
@@ -380,7 +380,7 @@
       "slug": "australia",
       "name": "Australia",
       "title": "Australia",
-      "native": "",
+      "native": "Australia",
       "code": "AU",
       "aliases": [
         "Commonwealth of Australia"
@@ -427,7 +427,7 @@
       "slug": "austria",
       "name": "Austria",
       "title": "Austria",
-      "native": "",
+      "native": "Österreich",
       "code": "AT",
       "aliases": [
         "Republic of Austria"
@@ -474,7 +474,7 @@
       "slug": "azerbaijan",
       "name": "Azerbaijan",
       "title": "Azerbaijan",
-      "native": "",
+      "native": "Azərbaycan",
       "code": "AZ",
       "aliases": [
         "Republic of Azerbaijan"
@@ -521,7 +521,7 @@
       "slug": "bahamas",
       "name": "Bahamas",
       "title": "Bahamas",
-      "native": "",
+      "native": "Bahamas",
       "code": "BS",
       "aliases": [
         "The Bahamas",
@@ -569,7 +569,7 @@
       "slug": "bahrain",
       "name": "Bahrain",
       "title": "Bahrain",
-      "native": "",
+      "native": "البحرين",
       "code": "BH",
       "aliases": [
         "Kingdom of Bahrain"
@@ -616,7 +616,7 @@
       "slug": "bangladesh",
       "name": "Bangladesh",
       "title": "Bangladesh",
-      "native": "",
+      "native": "বাংলাদেশ",
       "code": "BD",
       "aliases": [
         "People's Republic of Bangladesh"
@@ -663,7 +663,7 @@
       "slug": "barbados",
       "name": "Barbados",
       "title": "Barbados",
-      "native": "",
+      "native": "Barbados",
       "code": "BB",
       "aliases": [],
       "description": "An unfinished Catlas entry for Barbados.",
@@ -708,7 +708,7 @@
       "slug": "belarus",
       "name": "Belarus",
       "title": "Belarus",
-      "native": "",
+      "native": "Беларусь",
       "code": "BY",
       "aliases": [
         "Republic of Belarus"
@@ -755,7 +755,7 @@
       "slug": "belgium",
       "name": "Belgium",
       "title": "Belgium",
-      "native": "",
+      "native": "België",
       "code": "BE",
       "aliases": [
         "Kingdom of Belgium"
@@ -802,7 +802,7 @@
       "slug": "belize",
       "name": "Belize",
       "title": "Belize",
-      "native": "",
+      "native": "Belize",
       "code": "BZ",
       "aliases": [],
       "description": "An unfinished Catlas entry for Belize.",
@@ -847,7 +847,7 @@
       "slug": "benin",
       "name": "Benin",
       "title": "Benin",
-      "native": "",
+      "native": "Bénin",
       "code": "BJ",
       "aliases": [
         "Republic of Benin"
@@ -894,7 +894,7 @@
       "slug": "bhutan",
       "name": "Bhutan",
       "title": "Bhutan",
-      "native": "",
+      "native": "འབྲུག",
       "code": "BT",
       "aliases": [
         "Kingdom of Bhutan"
@@ -941,7 +941,7 @@
       "slug": "bolivia",
       "name": "Bolivia",
       "title": "Bolivia",
-      "native": "",
+      "native": "Bolivia",
       "code": "BO",
       "aliases": [
         "Plurinational State of Bolivia"
@@ -988,7 +988,7 @@
       "slug": "bosnia-and-herzegovina",
       "name": "Bosnia and Herzegovina",
       "title": "Bosnia and Herzegovina",
-      "native": "",
+      "native": "Bosna i Hercegovina",
       "code": "BA",
       "aliases": [
         "Bosnia and Herz."
@@ -1035,7 +1035,7 @@
       "slug": "botswana",
       "name": "Botswana",
       "title": "Botswana",
-      "native": "",
+      "native": "Botswana",
       "code": "BW",
       "aliases": [
         "Republic of Botswana"
@@ -1082,7 +1082,7 @@
       "slug": "brazil",
       "name": "Brazil",
       "title": "Brazil",
-      "native": "",
+      "native": "Brasil",
       "code": "BR",
       "aliases": [
         "Federative Republic of Brazil"
@@ -1129,7 +1129,7 @@
       "slug": "brunei-darussalam",
       "name": "Brunei Darussalam",
       "title": "Brunei Darussalam",
-      "native": "",
+      "native": "Brunei",
       "code": "BN",
       "aliases": [
         "Brunei",
@@ -1177,7 +1177,7 @@
       "slug": "bulgaria",
       "name": "Bulgaria",
       "title": "Bulgaria",
-      "native": "",
+      "native": "България",
       "code": "BG",
       "aliases": [
         "Republic of Bulgaria"
@@ -1224,7 +1224,7 @@
       "slug": "burkina-faso",
       "name": "Burkina Faso",
       "title": "Burkina Faso",
-      "native": "",
+      "native": "Burkina Faso",
       "code": "BF",
       "aliases": [],
       "description": "An unfinished Catlas entry for Burkina Faso.",
@@ -1269,7 +1269,7 @@
       "slug": "burundi",
       "name": "Burundi",
       "title": "Burundi",
-      "native": "",
+      "native": "Uburundi",
       "code": "BI",
       "aliases": [
         "Republic of Burundi"
@@ -1316,7 +1316,7 @@
       "slug": "cambodia",
       "name": "Cambodia",
       "title": "Cambodia",
-      "native": "",
+      "native": "កម្ពុជា",
       "code": "KH",
       "aliases": [
         "Kingdom of Cambodia"
@@ -1363,7 +1363,7 @@
       "slug": "cameroon",
       "name": "Cameroon",
       "title": "Cameroon",
-      "native": "",
+      "native": "Cameroun",
       "code": "CM",
       "aliases": [
         "Republic of Cameroon"
@@ -1410,7 +1410,7 @@
       "slug": "canada",
       "name": "Canada",
       "title": "Canada",
-      "native": "",
+      "native": "Canada",
       "code": "CA",
       "aliases": [],
       "description": "An unfinished Catlas entry for Canada.",
@@ -1455,7 +1455,7 @@
       "slug": "central-african-republic",
       "name": "Central African Republic",
       "title": "Central African Republic",
-      "native": "",
+      "native": "Ködörösêse tî Bêafrîka",
       "code": "CF",
       "aliases": [
         "Central African Rep."
@@ -1502,7 +1502,7 @@
       "slug": "chad",
       "name": "Chad",
       "title": "Chad",
-      "native": "",
+      "native": "تشاد",
       "code": "TD",
       "aliases": [
         "Republic of Chad"
@@ -1549,7 +1549,7 @@
       "slug": "chile",
       "name": "Chile",
       "title": "Chile",
-      "native": "",
+      "native": "Chile",
       "code": "CL",
       "aliases": [
         "Republic of Chile"
@@ -1596,7 +1596,7 @@
       "slug": "china",
       "name": "China",
       "title": "China",
-      "native": "",
+      "native": "中国",
       "code": "CN",
       "aliases": [
         "People's Republic of China"
@@ -1643,7 +1643,7 @@
       "slug": "colombia",
       "name": "Colombia",
       "title": "Colombia",
-      "native": "",
+      "native": "Colombia",
       "code": "CO",
       "aliases": [
         "Republic of Colombia"
@@ -1690,7 +1690,7 @@
       "slug": "comoros",
       "name": "Comoros",
       "title": "Comoros",
-      "native": "",
+      "native": "جزر القمر",
       "code": "KM",
       "aliases": [
         "Union of the Comoros"
@@ -1737,7 +1737,7 @@
       "slug": "costa-rica",
       "name": "Costa Rica",
       "title": "Costa Rica",
-      "native": "",
+      "native": "Costa Rica",
       "code": "CR",
       "aliases": [
         "Republic of Costa Rica"
@@ -1784,7 +1784,7 @@
       "slug": "cote-d-ivoire",
       "name": "Côte d'Ivoire",
       "title": "Côte d'Ivoire",
-      "native": "",
+      "native": "Côte d’Ivoire",
       "code": "CI",
       "aliases": [
         "Ivory Coast",
@@ -1833,7 +1833,7 @@
       "slug": "croatia",
       "name": "Croatia",
       "title": "Croatia",
-      "native": "",
+      "native": "Hrvatska",
       "code": "HR",
       "aliases": [
         "Republic of Croatia"
@@ -1880,7 +1880,7 @@
       "slug": "cuba",
       "name": "Cuba",
       "title": "Cuba",
-      "native": "",
+      "native": "Cuba",
       "code": "CU",
       "aliases": [
         "Republic of Cuba"
@@ -1927,7 +1927,7 @@
       "slug": "cyprus",
       "name": "Cyprus",
       "title": "Cyprus",
-      "native": "",
+      "native": "Κύπρος",
       "code": "CY",
       "aliases": [
         "Republic of Cyprus"
@@ -1974,7 +1974,7 @@
       "slug": "czech-republic",
       "name": "Czech Republic",
       "title": "Czech Republic",
-      "native": "",
+      "native": "Česko",
       "code": "CZ",
       "aliases": [
         "Czechia"
@@ -2021,7 +2021,7 @@
       "slug": "dem-rep-korea",
       "name": "Dem. Rep. Korea",
       "title": "Dem. Rep. Korea",
-      "native": "",
+      "native": "조선민주주의인민공화국",
       "code": "KP",
       "aliases": [
         "North Korea",
@@ -2069,7 +2069,7 @@
       "slug": "democratic-republic-of-the-congo",
       "name": "Democratic Republic of the Congo",
       "title": "Democratic Republic of the Congo",
-      "native": "",
+      "native": "République démocratique du Congo",
       "code": "CD",
       "aliases": [
         "Dem. Rep. Congo"
@@ -2116,7 +2116,7 @@
       "slug": "denmark",
       "name": "Denmark",
       "title": "Denmark",
-      "native": "",
+      "native": "Danmark",
       "code": "DK",
       "aliases": [
         "Kingdom of Denmark"
@@ -2163,7 +2163,7 @@
       "slug": "djibouti",
       "name": "Djibouti",
       "title": "Djibouti",
-      "native": "",
+      "native": "جيبوتي",
       "code": "DJ",
       "aliases": [
         "Republic of Djibouti"
@@ -2210,7 +2210,7 @@
       "slug": "dominica",
       "name": "Dominica",
       "title": "Dominica",
-      "native": "",
+      "native": "Dominica",
       "code": "DM",
       "aliases": [
         "Commonwealth of Dominica"
@@ -2257,7 +2257,7 @@
       "slug": "dominican-republic",
       "name": "Dominican Republic",
       "title": "Dominican Republic",
-      "native": "",
+      "native": "República Dominicana",
       "code": "DO",
       "aliases": [
         "Dominican Rep."
@@ -2304,7 +2304,7 @@
       "slug": "ecuador",
       "name": "Ecuador",
       "title": "Ecuador",
-      "native": "",
+      "native": "Ecuador",
       "code": "EC",
       "aliases": [
         "Republic of Ecuador"
@@ -2351,7 +2351,7 @@
       "slug": "egypt",
       "name": "Egypt",
       "title": "Egypt",
-      "native": "",
+      "native": "مصر",
       "code": "EG",
       "aliases": [
         "Arab Republic of Egypt"
@@ -2398,7 +2398,7 @@
       "slug": "el-salvador",
       "name": "El Salvador",
       "title": "El Salvador",
-      "native": "",
+      "native": "El Salvador",
       "code": "SV",
       "aliases": [
         "Republic of El Salvador"
@@ -2445,7 +2445,7 @@
       "slug": "equatorial-guinea",
       "name": "Equatorial Guinea",
       "title": "Equatorial Guinea",
-      "native": "",
+      "native": "Guinea Ecuatorial",
       "code": "GQ",
       "aliases": [
         "Eq. Guinea",
@@ -2493,7 +2493,7 @@
       "slug": "eritrea",
       "name": "Eritrea",
       "title": "Eritrea",
-      "native": "",
+      "native": "ኤርትራ",
       "code": "ER",
       "aliases": [
         "State of Eritrea"
@@ -2540,7 +2540,7 @@
       "slug": "estonia",
       "name": "Estonia",
       "title": "Estonia",
-      "native": "",
+      "native": "Eesti",
       "code": "EE",
       "aliases": [
         "Republic of Estonia"
@@ -2587,7 +2587,7 @@
       "slug": "ethiopia",
       "name": "Ethiopia",
       "title": "Ethiopia",
-      "native": "",
+      "native": "ኢትዮጵያ",
       "code": "ET",
       "aliases": [
         "Federal Democratic Republic of Ethiopia"
@@ -2634,7 +2634,7 @@
       "slug": "federated-states-of-micronesia",
       "name": "Federated States of Micronesia",
       "title": "Federated States of Micronesia",
-      "native": "",
+      "native": "Micronesia",
       "code": "FM",
       "aliases": [
         "Micronesia"
@@ -2681,7 +2681,7 @@
       "slug": "fiji",
       "name": "Fiji",
       "title": "Fiji",
-      "native": "",
+      "native": "Viti",
       "code": "FJ",
       "aliases": [
         "Republic of Fiji"
@@ -2728,7 +2728,7 @@
       "slug": "finland",
       "name": "Finland",
       "title": "Finland",
-      "native": "",
+      "native": "Suomi",
       "code": "FI",
       "aliases": [
         "Republic of Finland"
@@ -2775,7 +2775,7 @@
       "slug": "france",
       "name": "France",
       "title": "France",
-      "native": "",
+      "native": "France",
       "code": "FR",
       "aliases": [
         "French Republic"
@@ -2822,7 +2822,7 @@
       "slug": "gabon",
       "name": "Gabon",
       "title": "Gabon",
-      "native": "",
+      "native": "Gabon",
       "code": "GA",
       "aliases": [
         "Gabonese Republic"
@@ -2869,7 +2869,7 @@
       "slug": "georgia",
       "name": "Georgia",
       "title": "Georgia",
-      "native": "",
+      "native": "საქართველო",
       "code": "GE",
       "aliases": [],
       "description": "An unfinished Catlas entry for Georgia.",
@@ -2914,7 +2914,7 @@
       "slug": "germany",
       "name": "Germany",
       "title": "Germany",
-      "native": "",
+      "native": "Deutschland",
       "code": "DE",
       "aliases": [
         "Federal Republic of Germany"
@@ -2961,7 +2961,7 @@
       "slug": "ghana",
       "name": "Ghana",
       "title": "Ghana",
-      "native": "",
+      "native": "Gaana",
       "code": "GH",
       "aliases": [
         "Republic of Ghana"
@@ -3008,7 +3008,7 @@
       "slug": "greece",
       "name": "Greece",
       "title": "Greece",
-      "native": "",
+      "native": "Ελλάδα",
       "code": "GR",
       "aliases": [
         "Hellenic Republic"
@@ -3055,7 +3055,7 @@
       "slug": "grenada",
       "name": "Grenada",
       "title": "Grenada",
-      "native": "",
+      "native": "Grenada",
       "code": "GD",
       "aliases": [],
       "description": "An unfinished Catlas entry for Grenada.",
@@ -3100,7 +3100,7 @@
       "slug": "guatemala",
       "name": "Guatemala",
       "title": "Guatemala",
-      "native": "",
+      "native": "Guatemala",
       "code": "GT",
       "aliases": [
         "Republic of Guatemala"
@@ -3147,7 +3147,7 @@
       "slug": "guinea",
       "name": "Guinea",
       "title": "Guinea",
-      "native": "",
+      "native": "Guinée",
       "code": "GN",
       "aliases": [
         "Republic of Guinea"
@@ -3194,7 +3194,7 @@
       "slug": "guinea-bissau",
       "name": "Guinea-Bissau",
       "title": "Guinea-Bissau",
-      "native": "",
+      "native": "Guiné-Bissau",
       "code": "GW",
       "aliases": [
         "Republic of Guinea-Bissau"
@@ -3241,7 +3241,7 @@
       "slug": "guyana",
       "name": "Guyana",
       "title": "Guyana",
-      "native": "",
+      "native": "Guyana",
       "code": "GY",
       "aliases": [
         "Co-operative Republic of Guyana"
@@ -3288,7 +3288,7 @@
       "slug": "haiti",
       "name": "Haiti",
       "title": "Haiti",
-      "native": "",
+      "native": "Ayiti",
       "code": "HT",
       "aliases": [
         "Republic of Haiti"
@@ -3335,7 +3335,7 @@
       "slug": "honduras",
       "name": "Honduras",
       "title": "Honduras",
-      "native": "",
+      "native": "Honduras",
       "code": "HN",
       "aliases": [
         "Republic of Honduras"
@@ -3382,7 +3382,7 @@
       "slug": "hungary",
       "name": "Hungary",
       "title": "Hungary",
-      "native": "",
+      "native": "Magyarország",
       "code": "HU",
       "aliases": [
         "Republic of Hungary"
@@ -3429,7 +3429,7 @@
       "slug": "iceland",
       "name": "Iceland",
       "title": "Iceland",
-      "native": "",
+      "native": "Ísland",
       "code": "IS",
       "aliases": [
         "Republic of Iceland"
@@ -3476,7 +3476,7 @@
       "slug": "india",
       "name": "India",
       "title": "India",
-      "native": "",
+      "native": "भारत",
       "code": "IN",
       "aliases": [
         "Republic of India"
@@ -3523,7 +3523,7 @@
       "slug": "indonesia",
       "name": "Indonesia",
       "title": "Indonesia",
-      "native": "",
+      "native": "Indonesia",
       "code": "ID",
       "aliases": [
         "Republic of Indonesia"
@@ -3570,7 +3570,7 @@
       "slug": "iran",
       "name": "Iran",
       "title": "Iran",
-      "native": "",
+      "native": "ایران",
       "code": "IR",
       "aliases": [
         "Islamic Republic of Iran"
@@ -3617,7 +3617,7 @@
       "slug": "iraq",
       "name": "Iraq",
       "title": "Iraq",
-      "native": "",
+      "native": "العراق",
       "code": "IQ",
       "aliases": [
         "Republic of Iraq"
@@ -3664,7 +3664,7 @@
       "slug": "ireland",
       "name": "Ireland",
       "title": "Ireland",
-      "native": "",
+      "native": "Éire",
       "code": "IE",
       "aliases": [],
       "description": "An unfinished Catlas entry for Ireland.",
@@ -3709,7 +3709,7 @@
       "slug": "israel",
       "name": "Israel",
       "title": "Israel",
-      "native": "",
+      "native": "ישראל",
       "code": "IL",
       "aliases": [
         "State of Israel"
@@ -3756,7 +3756,7 @@
       "slug": "italy",
       "name": "Italy",
       "title": "Italy",
-      "native": "",
+      "native": "Italia",
       "code": "IT",
       "aliases": [
         "Italian Republic"
@@ -3803,7 +3803,7 @@
       "slug": "jamaica",
       "name": "Jamaica",
       "title": "Jamaica",
-      "native": "",
+      "native": "Jamaica",
       "code": "JM",
       "aliases": [],
       "description": "An unfinished Catlas entry for Jamaica.",
@@ -3848,7 +3848,7 @@
       "slug": "japan",
       "name": "Japan",
       "title": "Japan",
-      "native": "",
+      "native": "日本",
       "code": "JP",
       "aliases": [],
       "description": "An unfinished Catlas entry for Japan.",
@@ -3893,7 +3893,7 @@
       "slug": "jordan",
       "name": "Jordan",
       "title": "Jordan",
-      "native": "",
+      "native": "الأردن",
       "code": "JO",
       "aliases": [
         "Hashemite Kingdom of Jordan"
@@ -3940,7 +3940,7 @@
       "slug": "kazakhstan",
       "name": "Kazakhstan",
       "title": "Kazakhstan",
-      "native": "",
+      "native": "Қазақстан",
       "code": "KZ",
       "aliases": [
         "Republic of Kazakhstan"
@@ -3987,7 +3987,7 @@
       "slug": "kenya",
       "name": "Kenya",
       "title": "Kenya",
-      "native": "",
+      "native": "Kenya",
       "code": "KE",
       "aliases": [
         "Republic of Kenya"
@@ -4034,7 +4034,7 @@
       "slug": "kingdom-of-eswatini",
       "name": "Kingdom of eSwatini",
       "title": "Kingdom of eSwatini",
-      "native": "",
+      "native": "Eswatini",
       "code": "SZ",
       "aliases": [
         "eSwatini"
@@ -4081,7 +4081,7 @@
       "slug": "kiribati",
       "name": "Kiribati",
       "title": "Kiribati",
-      "native": "",
+      "native": "Kiribati",
       "code": "KI",
       "aliases": [
         "Republic of Kiribati"
@@ -4128,7 +4128,7 @@
       "slug": "kosovo",
       "name": "Kosovo",
       "title": "Kosovo",
-      "native": "",
+      "native": "Kosovë",
       "code": "XK",
       "aliases": [
         "Republic of Kosovo"
@@ -4175,7 +4175,7 @@
       "slug": "kuwait",
       "name": "Kuwait",
       "title": "Kuwait",
-      "native": "",
+      "native": "الكويت",
       "code": "KW",
       "aliases": [
         "State of Kuwait"
@@ -4222,7 +4222,7 @@
       "slug": "kyrgyzstan",
       "name": "Kyrgyzstan",
       "title": "Kyrgyzstan",
-      "native": "",
+      "native": "Кыргызстан",
       "code": "KG",
       "aliases": [
         "Kyrgyz Republic"
@@ -4269,7 +4269,7 @@
       "slug": "lao-pdr",
       "name": "Lao PDR",
       "title": "Lao PDR",
-      "native": "",
+      "native": "ລາວ",
       "code": "LA",
       "aliases": [
         "Laos",
@@ -4317,7 +4317,7 @@
       "slug": "latvia",
       "name": "Latvia",
       "title": "Latvia",
-      "native": "",
+      "native": "Latvija",
       "code": "LV",
       "aliases": [
         "Republic of Latvia"
@@ -4364,7 +4364,7 @@
       "slug": "lebanon",
       "name": "Lebanon",
       "title": "Lebanon",
-      "native": "",
+      "native": "لبنان",
       "code": "LB",
       "aliases": [
         "Lebanese Republic"
@@ -4411,7 +4411,7 @@
       "slug": "lesotho",
       "name": "Lesotho",
       "title": "Lesotho",
-      "native": "",
+      "native": "Lesotho",
       "code": "LS",
       "aliases": [
         "Kingdom of Lesotho"
@@ -4458,7 +4458,7 @@
       "slug": "liberia",
       "name": "Liberia",
       "title": "Liberia",
-      "native": "",
+      "native": "Liberia",
       "code": "LR",
       "aliases": [
         "Republic of Liberia"
@@ -4505,7 +4505,7 @@
       "slug": "libya",
       "name": "Libya",
       "title": "Libya",
-      "native": "",
+      "native": "ليبيا",
       "code": "LY",
       "aliases": [],
       "description": "An unfinished Catlas entry for Libya.",
@@ -4550,7 +4550,7 @@
       "slug": "liechtenstein",
       "name": "Liechtenstein",
       "title": "Liechtenstein",
-      "native": "",
+      "native": "Liechtenstein",
       "code": "LI",
       "aliases": [
         "Principality of Liechtenstein"
@@ -4597,7 +4597,7 @@
       "slug": "lithuania",
       "name": "Lithuania",
       "title": "Lithuania",
-      "native": "",
+      "native": "Lietuva",
       "code": "LT",
       "aliases": [
         "Republic of Lithuania"
@@ -4644,7 +4644,7 @@
       "slug": "luxembourg",
       "name": "Luxembourg",
       "title": "Luxembourg",
-      "native": "",
+      "native": "Lëtzebuerg",
       "code": "LU",
       "aliases": [
         "Grand Duchy of Luxembourg"
@@ -4691,7 +4691,7 @@
       "slug": "madagascar",
       "name": "Madagascar",
       "title": "Madagascar",
-      "native": "",
+      "native": "Madagasikara",
       "code": "MG",
       "aliases": [
         "Republic of Madagascar"
@@ -4738,7 +4738,7 @@
       "slug": "malawi",
       "name": "Malawi",
       "title": "Malawi",
-      "native": "",
+      "native": "Malawi",
       "code": "MW",
       "aliases": [
         "Republic of Malawi"
@@ -4785,7 +4785,7 @@
       "slug": "malaysia",
       "name": "Malaysia",
       "title": "Malaysia",
-      "native": "",
+      "native": "Malaysia",
       "code": "MY",
       "aliases": [],
       "description": "An unfinished Catlas entry for Malaysia.",
@@ -4830,7 +4830,7 @@
       "slug": "maldives",
       "name": "Maldives",
       "title": "Maldives",
-      "native": "",
+      "native": "ދިވެހިރާއްޖެ",
       "code": "MV",
       "aliases": [
         "Republic of Maldives"
@@ -4877,7 +4877,7 @@
       "slug": "mali",
       "name": "Mali",
       "title": "Mali",
-      "native": "",
+      "native": "Mali",
       "code": "ML",
       "aliases": [
         "Republic of Mali"
@@ -4924,7 +4924,7 @@
       "slug": "malta",
       "name": "Malta",
       "title": "Malta",
-      "native": "",
+      "native": "Malta",
       "code": "MT",
       "aliases": [
         "Republic of Malta"
@@ -4971,7 +4971,7 @@
       "slug": "marshall-islands",
       "name": "Marshall Islands",
       "title": "Marshall Islands",
-      "native": "",
+      "native": "M̧ajeļ",
       "code": "MH",
       "aliases": [
         "Marshall Is.",
@@ -5019,7 +5019,7 @@
       "slug": "mauritania",
       "name": "Mauritania",
       "title": "Mauritania",
-      "native": "",
+      "native": "موريتانيا",
       "code": "MR",
       "aliases": [
         "Islamic Republic of Mauritania"
@@ -5066,7 +5066,7 @@
       "slug": "mauritius",
       "name": "Mauritius",
       "title": "Mauritius",
-      "native": "",
+      "native": "Maurice",
       "code": "MU",
       "aliases": [
         "Republic of Mauritius"
@@ -5113,7 +5113,7 @@
       "slug": "mexico",
       "name": "Mexico",
       "title": "Mexico",
-      "native": "",
+      "native": "México",
       "code": "MX",
       "aliases": [
         "United Mexican States"
@@ -5160,7 +5160,7 @@
       "slug": "moldova",
       "name": "Moldova",
       "title": "Moldova",
-      "native": "",
+      "native": "Moldova",
       "code": "MD",
       "aliases": [
         "Republic of Moldova"
@@ -5207,7 +5207,7 @@
       "slug": "monaco",
       "name": "Monaco",
       "title": "Monaco",
-      "native": "",
+      "native": "Monaco",
       "code": "MC",
       "aliases": [
         "Principality of Monaco"
@@ -5254,7 +5254,7 @@
       "slug": "mongolia",
       "name": "Mongolia",
       "title": "Mongolia",
-      "native": "",
+      "native": "Монгол",
       "code": "MN",
       "aliases": [],
       "description": "An unfinished Catlas entry for Mongolia.",
@@ -5299,7 +5299,7 @@
       "slug": "montenegro",
       "name": "Montenegro",
       "title": "Montenegro",
-      "native": "",
+      "native": "Црна Гора",
       "code": "ME",
       "aliases": [],
       "description": "An unfinished Catlas entry for Montenegro.",
@@ -5344,7 +5344,7 @@
       "slug": "morocco",
       "name": "Morocco",
       "title": "Morocco",
-      "native": "",
+      "native": "المغرب",
       "code": "MA",
       "aliases": [
         "Kingdom of Morocco"
@@ -5391,7 +5391,7 @@
       "slug": "mozambique",
       "name": "Mozambique",
       "title": "Mozambique",
-      "native": "",
+      "native": "Moçambique",
       "code": "MZ",
       "aliases": [
         "Republic of Mozambique"
@@ -5438,7 +5438,7 @@
       "slug": "myanmar",
       "name": "Myanmar",
       "title": "Myanmar",
-      "native": "",
+      "native": "မြန်မာ",
       "code": "MM",
       "aliases": [
         "Republic of the Union of Myanmar",
@@ -5486,7 +5486,7 @@
       "slug": "namibia",
       "name": "Namibia",
       "title": "Namibia",
-      "native": "",
+      "native": "Namibië",
       "code": "NA",
       "aliases": [
         "Republic of Namibia"
@@ -5533,7 +5533,7 @@
       "slug": "nauru",
       "name": "Nauru",
       "title": "Nauru",
-      "native": "",
+      "native": "Naoero",
       "code": "NR",
       "aliases": [
         "Republic of Nauru"
@@ -5580,7 +5580,7 @@
       "slug": "nepal",
       "name": "Nepal",
       "title": "Nepal",
-      "native": "",
+      "native": "नेपाल",
       "code": "NP",
       "aliases": [],
       "description": "An unfinished Catlas entry for Nepal.",
@@ -5625,7 +5625,7 @@
       "slug": "netherlands",
       "name": "Netherlands",
       "title": "Netherlands",
-      "native": "",
+      "native": "Nederland",
       "code": "NL",
       "aliases": [
         "Kingdom of the Netherlands"
@@ -5672,7 +5672,7 @@
       "slug": "new-zealand",
       "name": "New Zealand",
       "title": "New Zealand",
-      "native": "",
+      "native": "Aotearoa",
       "code": "NZ",
       "aliases": [],
       "description": "An unfinished Catlas entry for New Zealand.",
@@ -5717,7 +5717,7 @@
       "slug": "nicaragua",
       "name": "Nicaragua",
       "title": "Nicaragua",
-      "native": "",
+      "native": "Nicaragua",
       "code": "NI",
       "aliases": [
         "Republic of Nicaragua"
@@ -5764,7 +5764,7 @@
       "slug": "niger",
       "name": "Niger",
       "title": "Niger",
-      "native": "",
+      "native": "Nijar",
       "code": "NE",
       "aliases": [
         "Republic of Niger"
@@ -5811,7 +5811,7 @@
       "slug": "nigeria",
       "name": "Nigeria",
       "title": "Nigeria",
-      "native": "",
+      "native": "Nigeria",
       "code": "NG",
       "aliases": [
         "Federal Republic of Nigeria"
@@ -5858,7 +5858,7 @@
       "slug": "north-macedonia",
       "name": "North Macedonia",
       "title": "North Macedonia",
-      "native": "",
+      "native": "Северна Македонија",
       "code": "MK",
       "aliases": [
         "Republic of North Macedonia"
@@ -5904,7 +5904,7 @@
     {
       "slug": "norway",
       "name": "Norway",
-      "title": "Norway / Norge",
+      "title": "Norway",
       "native": "Norge",
       "code": "NO",
       "aliases": [
@@ -5917,35 +5917,35 @@
       "images": [
         {
           "src": "static/images/norway/01.svg",
-          "alt": "Norway / Norge, image 1"
+          "alt": "Norway, image 1"
         },
         {
           "src": "static/images/norway/02.svg",
-          "alt": "Norway / Norge, image 2"
+          "alt": "Norway, image 2"
         },
         {
           "src": "static/images/norway/03.svg",
-          "alt": "Norway / Norge, image 3"
+          "alt": "Norway, image 3"
         },
         {
           "src": "static/images/norway/04.svg",
-          "alt": "Norway / Norge, image 4"
+          "alt": "Norway, image 4"
         },
         {
           "src": "static/images/norway/05.svg",
-          "alt": "Norway / Norge, image 5"
+          "alt": "Norway, image 5"
         },
         {
           "src": "static/images/norway/06.svg",
-          "alt": "Norway / Norge, image 6"
+          "alt": "Norway, image 6"
         },
         {
           "src": "static/images/norway/07.svg",
-          "alt": "Norway / Norge, image 7"
+          "alt": "Norway, image 7"
         },
         {
           "src": "static/images/norway/08.svg",
-          "alt": "Norway / Norge, image 8"
+          "alt": "Norway, image 8"
         }
       ]
     },
@@ -5953,7 +5953,7 @@
       "slug": "oman",
       "name": "Oman",
       "title": "Oman",
-      "native": "",
+      "native": "عُمان",
       "code": "OM",
       "aliases": [
         "Sultanate of Oman"
@@ -6000,7 +6000,7 @@
       "slug": "pakistan",
       "name": "Pakistan",
       "title": "Pakistan",
-      "native": "",
+      "native": "پاکستان",
       "code": "PK",
       "aliases": [
         "Islamic Republic of Pakistan"
@@ -6047,7 +6047,7 @@
       "slug": "palau",
       "name": "Palau",
       "title": "Palau",
-      "native": "",
+      "native": "Belau",
       "code": "PW",
       "aliases": [
         "Republic of Palau"
@@ -6094,7 +6094,7 @@
       "slug": "palestine",
       "name": "Palestine",
       "title": "Palestine",
-      "native": "",
+      "native": "فلسطين",
       "code": "PS",
       "aliases": [
         "Palestine (West Bank and Gaza)",
@@ -6142,7 +6142,7 @@
       "slug": "panama",
       "name": "Panama",
       "title": "Panama",
-      "native": "",
+      "native": "Panamá",
       "code": "PA",
       "aliases": [
         "Republic of Panama"
@@ -6189,7 +6189,7 @@
       "slug": "papua-new-guinea",
       "name": "Papua New Guinea",
       "title": "Papua New Guinea",
-      "native": "",
+      "native": "Papua Niugini",
       "code": "PG",
       "aliases": [
         "Independent State of Papua New Guinea"
@@ -6236,7 +6236,7 @@
       "slug": "paraguay",
       "name": "Paraguay",
       "title": "Paraguay",
-      "native": "",
+      "native": "Paraguái",
       "code": "PY",
       "aliases": [
         "Republic of Paraguay"
@@ -6283,7 +6283,7 @@
       "slug": "peru",
       "name": "Peru",
       "title": "Peru",
-      "native": "",
+      "native": "Perú",
       "code": "PE",
       "aliases": [
         "Republic of Peru"
@@ -6330,7 +6330,7 @@
       "slug": "philippines",
       "name": "Philippines",
       "title": "Philippines",
-      "native": "",
+      "native": "Pilipinas",
       "code": "PH",
       "aliases": [
         "Republic of the Philippines"
@@ -6377,7 +6377,7 @@
       "slug": "poland",
       "name": "Poland",
       "title": "Poland",
-      "native": "",
+      "native": "Polska",
       "code": "PL",
       "aliases": [
         "Republic of Poland"
@@ -6424,7 +6424,7 @@
       "slug": "portugal",
       "name": "Portugal",
       "title": "Portugal",
-      "native": "",
+      "native": "Portugal",
       "code": "PT",
       "aliases": [
         "Portuguese Republic"
@@ -6471,7 +6471,7 @@
       "slug": "qatar",
       "name": "Qatar",
       "title": "Qatar",
-      "native": "",
+      "native": "قطر",
       "code": "QA",
       "aliases": [
         "State of Qatar"
@@ -6518,7 +6518,7 @@
       "slug": "republic-of-cabo-verde",
       "name": "Republic of Cabo Verde",
       "title": "Republic of Cabo Verde",
-      "native": "",
+      "native": "Cabo Verde",
       "code": "CV",
       "aliases": [
         "Cabo Verde"
@@ -6565,7 +6565,7 @@
       "slug": "republic-of-korea",
       "name": "Republic of Korea",
       "title": "Republic of Korea",
-      "native": "",
+      "native": "대한민국",
       "code": "KR",
       "aliases": [
         "South Korea"
@@ -6612,7 +6612,7 @@
       "slug": "republic-of-the-congo",
       "name": "Republic of the Congo",
       "title": "Republic of the Congo",
-      "native": "",
+      "native": "République du Congo",
       "code": "CG",
       "aliases": [
         "Congo"
@@ -6659,7 +6659,7 @@
       "slug": "romania",
       "name": "Romania",
       "title": "Romania",
-      "native": "",
+      "native": "România",
       "code": "RO",
       "aliases": [],
       "description": "An unfinished Catlas entry for Romania.",
@@ -6704,7 +6704,7 @@
       "slug": "russian-federation",
       "name": "Russian Federation",
       "title": "Russian Federation",
-      "native": "",
+      "native": "Россия",
       "code": "RU",
       "aliases": [
         "Russia"
@@ -6751,7 +6751,7 @@
       "slug": "rwanda",
       "name": "Rwanda",
       "title": "Rwanda",
-      "native": "",
+      "native": "U Rwanda",
       "code": "RW",
       "aliases": [
         "Republic of Rwanda"
@@ -6798,7 +6798,7 @@
       "slug": "saint-kitts-and-nevis",
       "name": "Saint Kitts and Nevis",
       "title": "Saint Kitts and Nevis",
-      "native": "",
+      "native": "St. Kitts & Nevis",
       "code": "KN",
       "aliases": [
         "St. Kitts and Nevis",
@@ -6846,7 +6846,7 @@
       "slug": "saint-lucia",
       "name": "Saint Lucia",
       "title": "Saint Lucia",
-      "native": "",
+      "native": "St. Lucia",
       "code": "LC",
       "aliases": [
         "St. Lucia"
@@ -6893,7 +6893,7 @@
       "slug": "saint-vincent-and-the-grenadines",
       "name": "Saint Vincent and the Grenadines",
       "title": "Saint Vincent and the Grenadines",
-      "native": "",
+      "native": "St. Vincent & Grenadines",
       "code": "VC",
       "aliases": [
         "St. Vin. and Gren.",
@@ -6941,7 +6941,7 @@
       "slug": "samoa",
       "name": "Samoa",
       "title": "Samoa",
-      "native": "",
+      "native": "Sāmoa",
       "code": "WS",
       "aliases": [
         "Independent State of Samoa"
@@ -6988,7 +6988,7 @@
       "slug": "san-marino",
       "name": "San Marino",
       "title": "San Marino",
-      "native": "",
+      "native": "San Marino",
       "code": "SM",
       "aliases": [
         "Republic of San Marino"
@@ -7035,7 +7035,7 @@
       "slug": "sao-tome-and-principe",
       "name": "São Tomé and Principe",
       "title": "São Tomé and Principe",
-      "native": "",
+      "native": "São Tomé e Príncipe",
       "code": "ST",
       "aliases": [
         "Sao Tome and Principe",
@@ -7083,7 +7083,7 @@
       "slug": "saudi-arabia",
       "name": "Saudi Arabia",
       "title": "Saudi Arabia",
-      "native": "",
+      "native": "السعودية",
       "code": "SA",
       "aliases": [
         "Kingdom of Saudi Arabia"
@@ -7130,7 +7130,7 @@
       "slug": "senegal",
       "name": "Senegal",
       "title": "Senegal",
-      "native": "",
+      "native": "Senegaal",
       "code": "SN",
       "aliases": [
         "Republic of Senegal"
@@ -7177,7 +7177,7 @@
       "slug": "serbia",
       "name": "Serbia",
       "title": "Serbia",
-      "native": "",
+      "native": "Србија",
       "code": "RS",
       "aliases": [
         "Republic of Serbia"
@@ -7224,7 +7224,7 @@
       "slug": "seychelles",
       "name": "Seychelles",
       "title": "Seychelles",
-      "native": "",
+      "native": "Sesel",
       "code": "SC",
       "aliases": [
         "Republic of Seychelles"
@@ -7271,7 +7271,7 @@
       "slug": "sierra-leone",
       "name": "Sierra Leone",
       "title": "Sierra Leone",
-      "native": "",
+      "native": "Sierra Leone",
       "code": "SL",
       "aliases": [
         "Republic of Sierra Leone"
@@ -7318,7 +7318,7 @@
       "slug": "singapore",
       "name": "Singapore",
       "title": "Singapore",
-      "native": "",
+      "native": "Singapura",
       "code": "SG",
       "aliases": [
         "Republic of Singapore"
@@ -7365,7 +7365,7 @@
       "slug": "slovakia",
       "name": "Slovakia",
       "title": "Slovakia",
-      "native": "",
+      "native": "Slovensko",
       "code": "SK",
       "aliases": [
         "Slovak Republic"
@@ -7412,7 +7412,7 @@
       "slug": "slovenia",
       "name": "Slovenia",
       "title": "Slovenia",
-      "native": "",
+      "native": "Slovenija",
       "code": "SI",
       "aliases": [
         "Republic of Slovenia"
@@ -7459,7 +7459,7 @@
       "slug": "solomon-islands",
       "name": "Solomon Islands",
       "title": "Solomon Islands",
-      "native": "",
+      "native": "Solomon Islands",
       "code": "SB",
       "aliases": [
         "Solomon Is."
@@ -7506,7 +7506,7 @@
       "slug": "somalia",
       "name": "Somalia",
       "title": "Somalia",
-      "native": "",
+      "native": "Soomaaliya",
       "code": "SO",
       "aliases": [
         "Federal Republic of Somalia"
@@ -7553,7 +7553,7 @@
       "slug": "south-africa",
       "name": "South Africa",
       "title": "South Africa",
-      "native": "",
+      "native": "South Africa",
       "code": "ZA",
       "aliases": [
         "Republic of South Africa"
@@ -7600,7 +7600,7 @@
       "slug": "south-sudan",
       "name": "South Sudan",
       "title": "South Sudan",
-      "native": "",
+      "native": "جنوب السودان",
       "code": "SS",
       "aliases": [
         "S. Sudan",
@@ -7648,7 +7648,7 @@
       "slug": "spain",
       "name": "Spain",
       "title": "Spain",
-      "native": "",
+      "native": "España",
       "code": "ES",
       "aliases": [
         "Kingdom of Spain"
@@ -7695,7 +7695,7 @@
       "slug": "sri-lanka",
       "name": "Sri Lanka",
       "title": "Sri Lanka",
-      "native": "",
+      "native": "ශ්‍රී ලංකාව",
       "code": "LK",
       "aliases": [
         "Democratic Socialist Republic of Sri Lanka"
@@ -7742,7 +7742,7 @@
       "slug": "sudan",
       "name": "Sudan",
       "title": "Sudan",
-      "native": "",
+      "native": "السودان",
       "code": "SD",
       "aliases": [
         "Republic of the Sudan"
@@ -7789,7 +7789,7 @@
       "slug": "suriname",
       "name": "Suriname",
       "title": "Suriname",
-      "native": "",
+      "native": "Suriname",
       "code": "SR",
       "aliases": [
         "Republic of Suriname"
@@ -7836,7 +7836,7 @@
       "slug": "sweden",
       "name": "Sweden",
       "title": "Sweden",
-      "native": "",
+      "native": "Sverige",
       "code": "SE",
       "aliases": [
         "Kingdom of Sweden"
@@ -7883,7 +7883,7 @@
       "slug": "switzerland",
       "name": "Switzerland",
       "title": "Switzerland",
-      "native": "",
+      "native": "Schweiz",
       "code": "CH",
       "aliases": [
         "Swiss Confederation"
@@ -7930,7 +7930,7 @@
       "slug": "syria",
       "name": "Syria",
       "title": "Syria",
-      "native": "",
+      "native": "سوريا",
       "code": "SY",
       "aliases": [
         "Syrian Arab Republic"
@@ -7977,7 +7977,7 @@
       "slug": "taiwan",
       "name": "Taiwan",
       "title": "Taiwan",
-      "native": "",
+      "native": "臺灣",
       "code": "TW",
       "aliases": [],
       "description": "An unfinished Catlas entry for Taiwan.",
@@ -8022,7 +8022,7 @@
       "slug": "tajikistan",
       "name": "Tajikistan",
       "title": "Tajikistan",
-      "native": "",
+      "native": "Тоҷикистон",
       "code": "TJ",
       "aliases": [
         "Republic of Tajikistan"
@@ -8069,7 +8069,7 @@
       "slug": "tanzania",
       "name": "Tanzania",
       "title": "Tanzania",
-      "native": "",
+      "native": "Tanzania",
       "code": "TZ",
       "aliases": [
         "United Republic of Tanzania"
@@ -8116,7 +8116,7 @@
       "slug": "thailand",
       "name": "Thailand",
       "title": "Thailand",
-      "native": "",
+      "native": "ไทย",
       "code": "TH",
       "aliases": [
         "Kingdom of Thailand"
@@ -8163,7 +8163,7 @@
       "slug": "the-gambia",
       "name": "The Gambia",
       "title": "The Gambia",
-      "native": "",
+      "native": "Gambia",
       "code": "GM",
       "aliases": [
         "Gambia",
@@ -8211,7 +8211,7 @@
       "slug": "timor-leste",
       "name": "Timor-Leste",
       "title": "Timor-Leste",
-      "native": "",
+      "native": "Timor-Leste",
       "code": "TL",
       "aliases": [
         "East Timor",
@@ -8259,7 +8259,7 @@
       "slug": "togo",
       "name": "Togo",
       "title": "Togo",
-      "native": "",
+      "native": "Togo",
       "code": "TG",
       "aliases": [
         "Togolese Republic"
@@ -8306,7 +8306,7 @@
       "slug": "tonga",
       "name": "Tonga",
       "title": "Tonga",
-      "native": "",
+      "native": "Tonga",
       "code": "TO",
       "aliases": [
         "Kingdom of Tonga"
@@ -8353,7 +8353,7 @@
       "slug": "trinidad-and-tobago",
       "name": "Trinidad and Tobago",
       "title": "Trinidad and Tobago",
-      "native": "",
+      "native": "Trinidad & Tobago",
       "code": "TT",
       "aliases": [
         "Republic of Trinidad and Tobago"
@@ -8400,7 +8400,7 @@
       "slug": "tunisia",
       "name": "Tunisia",
       "title": "Tunisia",
-      "native": "",
+      "native": "تونس",
       "code": "TN",
       "aliases": [
         "Republic of Tunisia"
@@ -8447,7 +8447,7 @@
       "slug": "turkey",
       "name": "Turkey",
       "title": "Turkey",
-      "native": "",
+      "native": "Türkiye",
       "code": "TR",
       "aliases": [
         "Republic of Turkey"
@@ -8494,7 +8494,7 @@
       "slug": "turkmenistan",
       "name": "Turkmenistan",
       "title": "Turkmenistan",
-      "native": "",
+      "native": "Türkmenistan",
       "code": "TM",
       "aliases": [],
       "description": "An unfinished Catlas entry for Turkmenistan.",
@@ -8539,7 +8539,7 @@
       "slug": "tuvalu",
       "name": "Tuvalu",
       "title": "Tuvalu",
-      "native": "",
+      "native": "Tūvalu",
       "code": "TV",
       "aliases": [],
       "description": "An unfinished Catlas entry for Tuvalu.",
@@ -8584,7 +8584,7 @@
       "slug": "uganda",
       "name": "Uganda",
       "title": "Uganda",
-      "native": "",
+      "native": "Uganda",
       "code": "UG",
       "aliases": [
         "Republic of Uganda"
@@ -8631,7 +8631,7 @@
       "slug": "ukraine",
       "name": "Ukraine",
       "title": "Ukraine",
-      "native": "",
+      "native": "Україна",
       "code": "UA",
       "aliases": [],
       "description": "An unfinished Catlas entry for Ukraine.",
@@ -8676,7 +8676,7 @@
       "slug": "united-arab-emirates",
       "name": "United Arab Emirates",
       "title": "United Arab Emirates",
-      "native": "",
+      "native": "الإمارات العربية المتحدة",
       "code": "AE",
       "aliases": [],
       "description": "An unfinished Catlas entry for United Arab Emirates.",
@@ -8721,7 +8721,7 @@
       "slug": "united-kingdom",
       "name": "United Kingdom",
       "title": "United Kingdom",
-      "native": "",
+      "native": "United Kingdom",
       "code": "GB",
       "aliases": [
         "United Kingdom of Great Britain and Northern Ireland"
@@ -8768,7 +8768,7 @@
       "slug": "united-states",
       "name": "United States",
       "title": "United States",
-      "native": "",
+      "native": "United States",
       "code": "US",
       "aliases": [
         "United States of America"
@@ -8815,7 +8815,7 @@
       "slug": "uruguay",
       "name": "Uruguay",
       "title": "Uruguay",
-      "native": "",
+      "native": "Uruguay",
       "code": "UY",
       "aliases": [
         "Oriental Republic of Uruguay"
@@ -8862,7 +8862,7 @@
       "slug": "uzbekistan",
       "name": "Uzbekistan",
       "title": "Uzbekistan",
-      "native": "",
+      "native": "Oʻzbekiston",
       "code": "UZ",
       "aliases": [
         "Republic of Uzbekistan"
@@ -8909,7 +8909,7 @@
       "slug": "vanuatu",
       "name": "Vanuatu",
       "title": "Vanuatu",
-      "native": "",
+      "native": "Vanuatu",
       "code": "VU",
       "aliases": [
         "Republic of Vanuatu"
@@ -8956,7 +8956,7 @@
       "slug": "vatican",
       "name": "Vatican",
       "title": "Vatican",
-      "native": "",
+      "native": "Città del Vaticano",
       "code": "VA",
       "aliases": [
         "Vatican (Holy See)",
@@ -9005,7 +9005,7 @@
       "slug": "venezuela",
       "name": "Venezuela",
       "title": "Venezuela",
-      "native": "",
+      "native": "Venezuela",
       "code": "VE",
       "aliases": [
         "Bolivarian Republic of Venezuela"
@@ -9052,7 +9052,7 @@
       "slug": "vietnam",
       "name": "Vietnam",
       "title": "Vietnam",
-      "native": "",
+      "native": "Việt Nam",
       "code": "VN",
       "aliases": [
         "Socialist Republic of Vietnam"
@@ -9099,7 +9099,7 @@
       "slug": "yemen",
       "name": "Yemen",
       "title": "Yemen",
-      "native": "",
+      "native": "اليمن",
       "code": "YE",
       "aliases": [
         "Republic of Yemen"
@@ -9146,7 +9146,7 @@
       "slug": "zambia",
       "name": "Zambia",
       "title": "Zambia",
-      "native": "",
+      "native": "Zambia",
       "code": "ZM",
       "aliases": [
         "Republic of Zambia"
@@ -9193,7 +9193,7 @@
       "slug": "zimbabwe",
       "name": "Zimbabwe",
       "title": "Zimbabwe",
-      "native": "",
+      "native": "Zimbabwe",
       "code": "ZW",
       "aliases": [
         "Republic of Zimbabwe"

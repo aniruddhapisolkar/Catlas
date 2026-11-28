@@ -3,6 +3,7 @@ title: "Thailand"
 slug: thailand
 description: "An unfinished Catlas entry for Thailand."
 country: "Thailand"
+native: "ไทย"
 code: TH
 aliases: ["Kingdom of Thailand"]
 flag: "th.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Thailand
+# Thailand / ไทย
 
 </div>
 

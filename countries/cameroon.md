@@ -3,6 +3,7 @@ title: "Cameroon"
 slug: cameroon
 description: "An unfinished Catlas entry for Cameroon."
 country: "Cameroon"
+native: "Cameroun"
 code: CM
 aliases: ["Republic of Cameroon"]
 flag: "cm.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Cameroon
+# Cameroon / Cameroun
 
 </div>
 

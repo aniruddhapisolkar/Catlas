@@ -3,6 +3,7 @@ title: "Monaco"
 slug: monaco
 description: "An unfinished Catlas entry for Monaco."
 country: "Monaco"
+native: "Monaco"
 code: MC
 aliases: ["Principality of Monaco"]
 flag: "mc.svg"

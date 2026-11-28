@@ -3,6 +3,7 @@ title: "Haiti"
 slug: haiti
 description: "An unfinished Catlas entry for Haiti."
 country: "Haiti"
+native: "Ayiti"
 code: HT
 aliases: ["Republic of Haiti"]
 flag: "ht.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Haiti
+# Haiti / Ayiti
 
 </div>
 

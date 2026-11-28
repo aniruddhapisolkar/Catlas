@@ -3,6 +3,7 @@ title: "Eritrea"
 slug: eritrea
 description: "An unfinished Catlas entry for Eritrea."
 country: "Eritrea"
+native: "ኤርትራ"
 code: ER
 aliases: ["State of Eritrea"]
 flag: "er.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Eritrea
+# Eritrea / ኤርትራ
 
 </div>
 

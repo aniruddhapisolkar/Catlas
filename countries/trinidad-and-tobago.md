@@ -3,6 +3,7 @@ title: "Trinidad and Tobago"
 slug: trinidad-and-tobago
 description: "An unfinished Catlas entry for Trinidad and Tobago."
 country: "Trinidad and Tobago"
+native: "Trinidad & Tobago"
 code: TT
 aliases: ["Republic of Trinidad and Tobago"]
 flag: "tt.svg"

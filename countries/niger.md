@@ -3,6 +3,7 @@ title: "Niger"
 slug: niger
 description: "An unfinished Catlas entry for Niger."
 country: "Niger"
+native: "Nijar"
 code: NE
 aliases: ["Republic of Niger"]
 flag: "ne.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Niger
+# Niger / Nijar
 
 </div>
 

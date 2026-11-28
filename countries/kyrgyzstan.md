@@ -3,6 +3,7 @@ title: "Kyrgyzstan"
 slug: kyrgyzstan
 description: "An unfinished Catlas entry for Kyrgyzstan."
 country: "Kyrgyzstan"
+native: "Кыргызстан"
 code: KG
 aliases: ["Kyrgyz Republic"]
 flag: "kg.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Kyrgyzstan
+# Kyrgyzstan / Кыргызстан
 
 </div>
 

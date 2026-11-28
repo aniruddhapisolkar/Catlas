@@ -3,6 +3,7 @@ title: "Romania"
 slug: romania
 description: "An unfinished Catlas entry for Romania."
 country: "Romania"
+native: "România"
 code: RO
 aliases: []
 flag: "ro.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Romania
+# Romania / România
 
 </div>
 

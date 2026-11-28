@@ -3,6 +3,7 @@ title: "Montenegro"
 slug: montenegro
 description: "An unfinished Catlas entry for Montenegro."
 country: "Montenegro"
+native: "Црна Гора"
 code: ME
 aliases: []
 flag: "me.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Montenegro
+# Montenegro / Црна Гора
 
 </div>
 

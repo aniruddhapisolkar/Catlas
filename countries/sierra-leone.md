@@ -3,6 +3,7 @@ title: "Sierra Leone"
 slug: sierra-leone
 description: "An unfinished Catlas entry for Sierra Leone."
 country: "Sierra Leone"
+native: "Sierra Leone"
 code: SL
 aliases: ["Republic of Sierra Leone"]
 flag: "sl.svg"

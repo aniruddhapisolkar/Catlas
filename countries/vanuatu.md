@@ -3,6 +3,7 @@ title: "Vanuatu"
 slug: vanuatu
 description: "An unfinished Catlas entry for Vanuatu."
 country: "Vanuatu"
+native: "Vanuatu"
 code: VU
 aliases: ["Republic of Vanuatu"]
 flag: "vu.svg"

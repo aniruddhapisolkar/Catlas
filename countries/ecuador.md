@@ -3,6 +3,7 @@ title: "Ecuador"
 slug: ecuador
 description: "An unfinished Catlas entry for Ecuador."
 country: "Ecuador"
+native: "Ecuador"
 code: EC
 aliases: ["Republic of Ecuador"]
 flag: "ec.svg"

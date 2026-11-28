@@ -3,6 +3,7 @@ title: "Federated States of Micronesia"
 slug: federated-states-of-micronesia
 description: "An unfinished Catlas entry for Federated States of Micronesia."
 country: "Federated States of Micronesia"
+native: "Micronesia"
 code: FM
 aliases: ["Micronesia"]
 flag: "fm.svg"

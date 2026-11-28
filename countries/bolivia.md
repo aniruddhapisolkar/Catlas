@@ -3,6 +3,7 @@ title: "Bolivia"
 slug: bolivia
 description: "An unfinished Catlas entry for Bolivia."
 country: "Bolivia"
+native: "Bolivia"
 code: BO
 aliases: ["Plurinational State of Bolivia"]
 flag: "bo.svg"

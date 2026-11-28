@@ -3,6 +3,7 @@ title: "Tunisia"
 slug: tunisia
 description: "An unfinished Catlas entry for Tunisia."
 country: "Tunisia"
+native: "تونس"
 code: TN
 aliases: ["Republic of Tunisia"]
 flag: "tn.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Tunisia
+# Tunisia / تونس
 
 </div>
 

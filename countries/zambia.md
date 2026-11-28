@@ -3,6 +3,7 @@ title: "Zambia"
 slug: zambia
 description: "An unfinished Catlas entry for Zambia."
 country: "Zambia"
+native: "Zambia"
 code: ZM
 aliases: ["Republic of Zambia"]
 flag: "zm.svg"

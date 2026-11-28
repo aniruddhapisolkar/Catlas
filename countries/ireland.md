@@ -3,6 +3,7 @@ title: "Ireland"
 slug: ireland
 description: "An unfinished Catlas entry for Ireland."
 country: "Ireland"
+native: "Éire"
 code: IE
 aliases: []
 flag: "ie.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Ireland
+# Ireland / Éire
 
 </div>
 

@@ -3,6 +3,7 @@ title: "Philippines"
 slug: philippines
 description: "An unfinished Catlas entry for Philippines."
 country: "Philippines"
+native: "Pilipinas"
 code: PH
 aliases: ["Republic of the Philippines"]
 flag: "ph.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Philippines
+# Philippines / Pilipinas
 
 </div>
 

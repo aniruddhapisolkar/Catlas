@@ -3,6 +3,7 @@ title: "Bosnia and Herzegovina"
 slug: bosnia-and-herzegovina
 description: "An unfinished Catlas entry for Bosnia and Herzegovina."
 country: "Bosnia and Herzegovina"
+native: "Bosna i Hercegovina"
 code: BA
 aliases: ["Bosnia and Herz."]
 flag: "ba.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Bosnia and Herzegovina
+# Bosnia and Herzegovina / Bosna i Hercegovina
 
 </div>
 

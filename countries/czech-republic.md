@@ -3,6 +3,7 @@ title: "Czech Republic"
 slug: czech-republic
 description: "An unfinished Catlas entry for Czech Republic."
 country: "Czech Republic"
+native: "Česko"
 code: CZ
 aliases: ["Czechia"]
 flag: "cz.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Czech Republic
+# Czech Republic / Česko
 
 </div>
 

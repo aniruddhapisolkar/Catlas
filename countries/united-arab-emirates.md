@@ -3,6 +3,7 @@ title: "United Arab Emirates"
 slug: united-arab-emirates
 description: "An unfinished Catlas entry for United Arab Emirates."
 country: "United Arab Emirates"
+native: "الإمارات العربية المتحدة"
 code: AE
 aliases: []
 flag: "ae.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# United Arab Emirates
+# United Arab Emirates / الإمارات العربية المتحدة
 
 </div>
 

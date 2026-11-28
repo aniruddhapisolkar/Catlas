@@ -3,6 +3,7 @@ title: "Equatorial Guinea"
 slug: equatorial-guinea
 description: "An unfinished Catlas entry for Equatorial Guinea."
 country: "Equatorial Guinea"
+native: "Guinea Ecuatorial"
 code: GQ
 aliases: ["Eq. Guinea", "Republic of Equatorial Guinea"]
 flag: "gq.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Equatorial Guinea
+# Equatorial Guinea / Guinea Ecuatorial
 
 </div>
 

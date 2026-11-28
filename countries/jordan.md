@@ -3,6 +3,7 @@ title: "Jordan"
 slug: jordan
 description: "An unfinished Catlas entry for Jordan."
 country: "Jordan"
+native: "الأردن"
 code: JO
 aliases: ["Hashemite Kingdom of Jordan"]
 flag: "jo.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Jordan
+# Jordan / الأردن
 
 </div>
 

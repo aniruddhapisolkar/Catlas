@@ -3,6 +3,7 @@ title: "Israel"
 slug: israel
 description: "An unfinished Catlas entry for Israel."
 country: "Israel"
+native: "ישראל"
 code: IL
 aliases: ["State of Israel"]
 flag: "il.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Israel
+# Israel / ישראל
 
 </div>
 

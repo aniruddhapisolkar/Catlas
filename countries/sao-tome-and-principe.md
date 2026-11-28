@@ -3,6 +3,7 @@ title: "São Tomé and Principe"
 slug: sao-tome-and-principe
 description: "An unfinished Catlas entry for São Tomé and Principe."
 country: "São Tomé and Principe"
+native: "São Tomé e Príncipe"
 code: ST
 aliases: ["Sao Tome and Principe", "Democratic Republic of São Tomé and Principe"]
 flag: "st.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# São Tomé and Principe
+# São Tomé and Principe / São Tomé e Príncipe
 
 </div>
 

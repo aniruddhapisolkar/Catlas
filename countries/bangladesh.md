@@ -3,6 +3,7 @@ title: "Bangladesh"
 slug: bangladesh
 description: "An unfinished Catlas entry for Bangladesh."
 country: "Bangladesh"
+native: "বাংলাদেশ"
 code: BD
 aliases: ["People's Republic of Bangladesh"]
 flag: "bd.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Bangladesh
+# Bangladesh / বাংলাদেশ
 
 </div>
 

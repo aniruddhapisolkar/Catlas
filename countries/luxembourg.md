@@ -3,6 +3,7 @@ title: "Luxembourg"
 slug: luxembourg
 description: "An unfinished Catlas entry for Luxembourg."
 country: "Luxembourg"
+native: "Lëtzebuerg"
 code: LU
 aliases: ["Grand Duchy of Luxembourg"]
 flag: "lu.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Luxembourg
+# Luxembourg / Lëtzebuerg
 
 </div>
 

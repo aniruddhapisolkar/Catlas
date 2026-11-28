@@ -3,6 +3,7 @@ title: "Belgium"
 slug: belgium
 description: "An unfinished Catlas entry for Belgium."
 country: "Belgium"
+native: "België"
 code: BE
 aliases: ["Kingdom of Belgium"]
 flag: "be.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Belgium
+# Belgium / België
 
 </div>
 

@@ -3,6 +3,7 @@ title: "Moldova"
 slug: moldova
 description: "An unfinished Catlas entry for Moldova."
 country: "Moldova"
+native: "Moldova"
 code: MD
 aliases: ["Republic of Moldova"]
 flag: "md.svg"

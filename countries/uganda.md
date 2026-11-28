@@ -3,6 +3,7 @@ title: "Uganda"
 slug: uganda
 description: "An unfinished Catlas entry for Uganda."
 country: "Uganda"
+native: "Uganda"
 code: UG
 aliases: ["Republic of Uganda"]
 flag: "ug.svg"

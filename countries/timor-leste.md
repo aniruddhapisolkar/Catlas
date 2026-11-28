@@ -3,6 +3,7 @@ title: "Timor-Leste"
 slug: timor-leste
 description: "An unfinished Catlas entry for Timor-Leste."
 country: "Timor-Leste"
+native: "Timor-Leste"
 code: TL
 aliases: ["East Timor", "Democratic Republic of Timor-Leste"]
 flag: "tl.svg"

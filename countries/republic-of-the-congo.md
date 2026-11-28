@@ -3,6 +3,7 @@ title: "Republic of the Congo"
 slug: republic-of-the-congo
 description: "An unfinished Catlas entry for Republic of the Congo."
 country: "Republic of the Congo"
+native: "République du Congo"
 code: CG
 aliases: ["Congo"]
 flag: "cg.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Republic of the Congo
+# Republic of the Congo / République du Congo
 
 </div>
 

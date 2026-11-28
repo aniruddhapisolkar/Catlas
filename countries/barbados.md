@@ -3,6 +3,7 @@ title: "Barbados"
 slug: barbados
 description: "An unfinished Catlas entry for Barbados."
 country: "Barbados"
+native: "Barbados"
 code: BB
 aliases: []
 flag: "bb.svg"

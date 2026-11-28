@@ -3,6 +3,7 @@ title: "Iran"
 slug: iran
 description: "An unfinished Catlas entry for Iran."
 country: "Iran"
+native: "ایران"
 code: IR
 aliases: ["Islamic Republic of Iran"]
 flag: "ir.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Iran
+# Iran / ایران
 
 </div>
 

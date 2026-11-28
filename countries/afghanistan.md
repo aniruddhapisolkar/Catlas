@@ -3,6 +3,7 @@ title: "Afghanistan"
 slug: afghanistan
 description: "An unfinished Catlas entry for Afghanistan."
 country: "Afghanistan"
+native: "افغانستان"
 code: AF
 aliases: ["Islamic State of Afghanistan"]
 flag: "af.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Afghanistan
+# Afghanistan / افغانستان
 
 </div>
 

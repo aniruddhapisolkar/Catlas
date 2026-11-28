@@ -3,6 +3,7 @@ title: "Brazil"
 slug: brazil
 description: "An unfinished Catlas entry for Brazil."
 country: "Brazil"
+native: "Brasil"
 code: BR
 aliases: ["Federative Republic of Brazil"]
 flag: "br.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Brazil
+# Brazil / Brasil
 
 </div>
 

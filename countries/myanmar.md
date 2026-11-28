@@ -3,6 +3,7 @@ title: "Myanmar"
 slug: myanmar
 description: "An unfinished Catlas entry for Myanmar."
 country: "Myanmar"
+native: "မြန်မာ"
 code: MM
 aliases: ["Republic of the Union of Myanmar", "Burma"]
 flag: "mm.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Myanmar
+# Myanmar / မြန်မာ
 
 </div>
 

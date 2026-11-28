@@ -3,6 +3,7 @@ title: "Tuvalu"
 slug: tuvalu
 description: "An unfinished Catlas entry for Tuvalu."
 country: "Tuvalu"
+native: "Tūvalu"
 code: TV
 aliases: []
 flag: "tv.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Tuvalu
+# Tuvalu / Tūvalu
 
 </div>
 

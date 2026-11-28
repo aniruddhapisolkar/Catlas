@@ -3,6 +3,7 @@ title: "Albania"
 slug: albania
 description: "An unfinished Catlas entry for Albania."
 country: "Albania"
+native: "Shqipëri"
 code: AL
 aliases: ["Republic of Albania"]
 flag: "al.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Albania
+# Albania / Shqipëri
 
 </div>
 

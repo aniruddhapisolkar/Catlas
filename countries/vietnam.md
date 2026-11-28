@@ -3,6 +3,7 @@ title: "Vietnam"
 slug: vietnam
 description: "An unfinished Catlas entry for Vietnam."
 country: "Vietnam"
+native: "Việt Nam"
 code: VN
 aliases: ["Socialist Republic of Vietnam"]
 flag: "vn.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Vietnam
+# Vietnam / Việt Nam
 
 </div>
 

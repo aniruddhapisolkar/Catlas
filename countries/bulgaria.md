@@ -3,6 +3,7 @@ title: "Bulgaria"
 slug: bulgaria
 description: "An unfinished Catlas entry for Bulgaria."
 country: "Bulgaria"
+native: "България"
 code: BG
 aliases: ["Republic of Bulgaria"]
 flag: "bg.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Bulgaria
+# Bulgaria / България
 
 </div>
 

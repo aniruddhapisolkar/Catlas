@@ -3,6 +3,7 @@ title: "Peru"
 slug: peru
 description: "An unfinished Catlas entry for Peru."
 country: "Peru"
+native: "Perú"
 code: PE
 aliases: ["Republic of Peru"]
 flag: "pe.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Peru
+# Peru / Perú
 
 </div>
 

@@ -3,6 +3,7 @@ title: "Greece"
 slug: greece
 description: "An unfinished Catlas entry for Greece."
 country: "Greece"
+native: "Ελλάδα"
 code: GR
 aliases: ["Hellenic Republic"]
 flag: "gr.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Greece
+# Greece / Ελλάδα
 
 </div>
 

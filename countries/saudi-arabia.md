@@ -3,6 +3,7 @@ title: "Saudi Arabia"
 slug: saudi-arabia
 description: "An unfinished Catlas entry for Saudi Arabia."
 country: "Saudi Arabia"
+native: "السعودية"
 code: SA
 aliases: ["Kingdom of Saudi Arabia"]
 flag: "sa.svg"
@@ -24,7 +25,7 @@ images:
 <div class="ct-title-row">
 <span class="ct-flag" data-flag aria-hidden="true"></span>
 
-# Saudi Arabia
+# Saudi Arabia / السعودية
 
 </div>
 

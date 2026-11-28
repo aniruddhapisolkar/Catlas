@@ -3,6 +3,7 @@ title: "Suriname"
 slug: suriname
 description: "An unfinished Catlas entry for Suriname."
 country: "Suriname"
+native: "Suriname"
 code: SR
 aliases: ["Republic of Suriname"]
 flag: "sr.svg"

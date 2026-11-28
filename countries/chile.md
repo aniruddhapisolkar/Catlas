@@ -3,6 +3,7 @@ title: "Chile"
 slug: chile
 description: "An unfinished Catlas entry for Chile."
 country: "Chile"
+native: "Chile"
 code: CL
 aliases: ["Republic of Chile"]
 flag: "cl.svg"
