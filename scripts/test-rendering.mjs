@@ -62,6 +62,14 @@ assert.equal(surface.objects.length, 2);
 const cap = surface.objects[0].geometry;
 const before = cap.attributes.position.array.slice();
 const originalColors = cap.attributes.color.array.slice();
+// All unselected land, including tiny sovereign states, uses the exact same
+// fill. The previous screen-space overlay had its own, darker color.
+const landColor = Array.from(originalColors.slice(0, 3));
+for (let i = 0; i < originalColors.length; i += 3) {
+  assert.ok(originalColors[i] === landColor[0] &&
+    originalColors[i + 1] === landColor[1] &&
+    originalColors[i + 2] === landColor[2], 'all country fills must match');
+}
 surface.highlight(features[0]);
 assert.notDeepEqual(cap.attributes.color.array, originalColors);
 assert.deepEqual(cap.attributes.position.array, before);

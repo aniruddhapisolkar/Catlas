@@ -39,6 +39,12 @@ jobs:
       - name: Build the site
         run: leafpress build
 
+      - name: Verify renderer and version static assets
+        run: |
+          node scripts/test-rendering.mjs
+          node scripts/test-assets.mjs
+          node scripts/version-assets.mjs
+
       - name: Configure Pages
         uses: actions/configure-pages@v5
         with:

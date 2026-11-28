@@ -45,6 +45,7 @@ Then, in this folder:
 ```sh
 node scripts/build-content-index.mjs   # writes static/data/countries.json
 node scripts/test-rendering.mjs        # geometry, country picking, mascot behavior
+node scripts/test-assets.mjs           # release asset versioning
 leafpress serve                        # http://localhost:3000
 ```
 
@@ -114,7 +115,9 @@ is why their asset and script paths start with `../../`.
 ## Deployment
 
 `.github/workflows/deploy.yml` builds the index, builds the site with leafpress,
-and deploys `_site/` to GitHub Pages on every push to `main`.
+and deploys `_site/` to GitHub Pages on every push to `main`. Before upload,
+`scripts/version-assets.mjs` rewrites stylesheet and module URLs using a
+shared content hash, so a new page cannot load a stale release's map code.
 
 Once, in the repository's **Settings → Pages**, set the source to **GitHub
 Actions**. If the repository is renamed, or the site moves to a custom domain,
