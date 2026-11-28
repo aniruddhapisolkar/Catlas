@@ -62,7 +62,7 @@ export function findFeature(country, features, index) {
    on the mainland instead of in the sea between two islands, and immune to the
    dateline (Kiribati's and Fiji's full boxes straddle 180° and centre on the
    Gulf of Guinea). */
-function largestBox(geometry) {
+export function largestPolygon(geometry) {
   if (!geometry || !geometry.coordinates) return null;
   const polygons =
     geometry.type === 'Polygon'
@@ -91,7 +91,7 @@ function largestBox(geometry) {
     const area = (maxLat - minLat) * (maxLng - minLng);
     if (area > bestArea) {
       bestArea = area;
-      best = { minLat, maxLat, minLng, maxLng };
+      best = { minLat, maxLat, minLng, maxLng, rings: polygon };
     }
   }
   return best;
@@ -100,7 +100,7 @@ function largestBox(geometry) {
 /* Centre and rough width of a feature, in degrees of arc. `extent` is what the
    globe measures on screen to decide whether a country is still readable. */
 export function featureBounds(feature, fallback = { lat: 20, lng: 0 }) {
-  const bounds = largestBox(feature && feature.geometry);
+  const bounds = largestPolygon(feature && feature.geometry);
   if (!bounds) return { lat: fallback.lat, lng: fallback.lng, extent: 0 };
   const lat = (bounds.minLat + bounds.maxLat) / 2;
   const lng = (bounds.minLng + bounds.maxLng) / 2;
