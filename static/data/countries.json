@@ -244,7 +244,7 @@
       "aliases": [
         "Antigua and Barb."
       ],
-      "description": "An unfinished Catlas entry for Antigua and Barbuda.",
+      "description": "An island nation in the Leeward Caribbean known for its beaches, sailing, and cricket.",
       "url": "countries/antigua-and-barbuda/",
       "flag": "static/flags/ag.svg",
       "images": [
@@ -527,7 +527,7 @@
         "The Bahamas",
         "Commonwealth of the Bahamas"
       ],
-      "description": "An unfinished Catlas entry for Bahamas.",
+      "description": "An archipelagic nation in the Atlantic, stretching from Florida to Hispaniola.",
       "url": "countries/bahamas/",
       "flag": "static/flags/bs.svg",
       "images": [
@@ -666,7 +666,7 @@
       "native": "Barbados",
       "code": "BB",
       "aliases": [],
-      "description": "An unfinished Catlas entry for Barbados.",
+      "description": "The easternmost Caribbean island, known for its coral limestone, cricket, and Crop Over.",
       "url": "countries/barbados/",
       "flag": "static/flags/bb.svg",
       "images": [
@@ -805,7 +805,7 @@
       "native": "Belize",
       "code": "BZ",
       "aliases": [],
-      "description": "An unfinished Catlas entry for Belize.",
+      "description": "Central America's only English-speaking country, home to the barrier reef and Maya heritage.",
       "url": "countries/belize/",
       "flag": "static/flags/bz.svg",
       "images": [
@@ -1413,7 +1413,7 @@
       "native": "Canada",
       "code": "CA",
       "aliases": [],
-      "description": "An unfinished Catlas entry for Canada.",
+      "description": "The world's second-largest country, spanning from the Atlantic to the Pacific and Arctic.",
       "url": "countries/canada/",
       "flag": "static/flags/ca.svg",
       "images": [
@@ -1742,7 +1742,7 @@
       "aliases": [
         "Republic of Costa Rica"
       ],
-      "description": "An unfinished Catlas entry for Costa Rica.",
+      "description": "A Central American nation celebrated for its biodiversity, democracy, and pura vida ethos.",
       "url": "countries/costa-rica/",
       "flag": "static/flags/cr.svg",
       "images": [
@@ -1885,7 +1885,7 @@
       "aliases": [
         "Republic of Cuba"
       ],
-      "description": "An unfinished Catlas entry for Cuba.",
+      "description": "The largest Caribbean island, with a rich musical heritage and revolutionary history.",
       "url": "countries/cuba/",
       "flag": "static/flags/cu.svg",
       "images": [
@@ -2215,7 +2215,7 @@
       "aliases": [
         "Commonwealth of Dominica"
       ],
-      "description": "An unfinished Catlas entry for Dominica.",
+      "description": "The mountainous 'Nature Island' of the Caribbean, with rainforests and hot springs.",
       "url": "countries/dominica/",
       "flag": "static/flags/dm.svg",
       "images": [
@@ -2262,7 +2262,7 @@
       "aliases": [
         "Dominican Rep."
       ],
-      "description": "An unfinished Catlas entry for Dominican Republic.",
+      "description": "The eastern two-thirds of Hispaniola, known for merengue, baseball, and diverse landscapes.",
       "url": "countries/dominican-republic/",
       "flag": "static/flags/do.svg",
       "images": [
@@ -2403,7 +2403,7 @@
       "aliases": [
         "Republic of El Salvador"
       ],
-      "description": "An unfinished Catlas entry for El Salvador.",
+      "description": "Central America's smallest country, with volcanic landscapes and a resilient culture.",
       "url": "countries/el-salvador/",
       "flag": "static/flags/sv.svg",
       "images": [
@@ -3058,7 +3058,7 @@
       "native": "Grenada",
       "code": "GD",
       "aliases": [],
-      "description": "An unfinished Catlas entry for Grenada.",
+      "description": "The 'Spice Isle' of the Caribbean, known for nutmeg, beaches, and Carnival.",
       "url": "countries/grenada/",
       "flag": "static/flags/gd.svg",
       "images": [
@@ -3105,7 +3105,7 @@
       "aliases": [
         "Republic of Guatemala"
       ],
-      "description": "An unfinished Catlas entry for Guatemala.",
+      "description": "Central America's most populous country, with a deep Maya heritage and volcanic highlands.",
       "url": "countries/guatemala/",
       "flag": "static/flags/gt.svg",
       "images": [
@@ -3293,7 +3293,7 @@
       "aliases": [
         "Republic of Haiti"
       ],
-      "description": "An unfinished Catlas entry for Haiti.",
+      "description": "The first independent black republic, sharing Hispaniola with the Dominican Republic.",
       "url": "countries/haiti/",
       "flag": "static/flags/ht.svg",
       "images": [
@@ -3340,7 +3340,7 @@
       "aliases": [
         "Republic of Honduras"
       ],
-      "description": "An unfinished Catlas entry for Honduras.",
+      "description": "A Central American country with Maya ruins, Caribbean coast, and mountainous interior.",
       "url": "countries/honduras/",
       "flag": "static/flags/hn.svg",
       "images": [
@@ -3806,7 +3806,7 @@
       "native": "Jamaica",
       "code": "JM",
       "aliases": [],
-      "description": "An unfinished Catlas entry for Jamaica.",
+      "description": "A Caribbean island famed for reggae, athletics, and a vibrant Afro-Caribbean culture.",
       "url": "countries/jamaica/",
       "flag": "static/flags/jm.svg",
       "images": [
@@ -5118,7 +5118,7 @@
       "aliases": [
         "United Mexican States"
       ],
-      "description": "An unfinished Catlas entry for Mexico.",
+      "description": "A vast and diverse country bridging North and Central America, rich in history and culture.",
       "url": "countries/mexico/",
       "flag": "static/flags/mx.svg",
       "images": [
@@ -5722,7 +5722,7 @@
       "aliases": [
         "Republic of Nicaragua"
       ],
-      "description": "An unfinished Catlas entry for Nicaragua.",
+      "description": "Central America's largest country, with lakes, volcanoes, and a revolutionary history.",
       "url": "countries/nicaragua/",
       "flag": "static/flags/ni.svg",
       "images": [
@@ -6147,7 +6147,7 @@
       "aliases": [
         "Republic of Panama"
       ],
-      "description": "An unfinished Catlas entry for Panama.",
+      "description": "The isthmus connecting the Americas, home to the Panama Canal and diverse ecosystems.",
       "url": "countries/panama/",
       "flag": "static/flags/pa.svg",
       "images": [
@@ -6804,7 +6804,7 @@
         "St. Kitts and Nevis",
         "Federation of Saint Kitts and Nevis"
       ],
-      "description": "An unfinished Catlas entry for Saint Kitts and Nevis.",
+      "description": "The smallest sovereign state in the Americas, in the Leeward Islands.",
       "url": "countries/saint-kitts-and-nevis/",
       "flag": "static/flags/kn.svg",
       "images": [
@@ -6851,7 +6851,7 @@
       "aliases": [
         "St. Lucia"
       ],
-      "description": "An unfinished Catlas entry for Saint Lucia.",
+      "description": "A volcanic Caribbean island famed for the Pitons and Nobel laureate Derek Walcott.",
       "url": "countries/saint-lucia/",
       "flag": "static/flags/lc.svg",
       "images": [
@@ -6899,7 +6899,7 @@
         "St. Vin. and Gren.",
         "St. Vincent and the Grenadines"
       ],
-      "description": "An unfinished Catlas entry for Saint Vincent and the Grenadines.",
+      "description": "A multi-island Caribbean nation with volcanic peaks and the Grenadines chain.",
       "url": "countries/saint-vincent-and-the-grenadines/",
       "flag": "static/flags/vc.svg",
       "images": [
@@ -8358,7 +8358,7 @@
       "aliases": [
         "Republic of Trinidad and Tobago"
       ],
-      "description": "An unfinished Catlas entry for Trinidad and Tobago.",
+      "description": "A twin-island nation off Venezuela, known for Carnival, steelpan, and diversity.",
       "url": "countries/trinidad-and-tobago/",
       "flag": "static/flags/tt.svg",
       "images": [
@@ -8773,7 +8773,7 @@
       "aliases": [
         "United States of America"
       ],
-      "description": "An unfinished Catlas entry for United States.",
+      "description": "A vast federal republic spanning North America, from the Atlantic to the Pacific.",
       "url": "countries/united-states/",
       "flag": "static/flags/us.svg",
       "images": [
