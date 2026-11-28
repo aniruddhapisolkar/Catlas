@@ -1,7 +1,7 @@
 ---
 title: "Albania"
 slug: albania
-description: "An unfinished Catlas entry for Albania."
+description: "A western Balkan republic of rugged mountains, Adriatic and Ionian coast, with a distinct language and a long Ottoman and communist inheritance."
 country: "Albania"
 native: "Shqipëri"
 code: AL
@@ -44,30 +44,30 @@ images:
 
 ## Geography, Landscape & Weather
 
-_Placeholder — 200–400 words. Replace this block with the written entry._
+Albania lies in south-eastern Europe, on the western side of the Balkan peninsula, with Montenegro and Kosovo to the north, North Macedonia to the east, and Greece to the south. The Adriatic lies to the west and the Ionian to the south-west, and Italy is about 80 kilometres across the strait. The country covers 28,748 square kilometres. About three-quarters of the land is mountainous above 200 metres, with the North Albanian Alps the most rugged and the central and southern ranges built of limestone.
 
-The geography section opens with the country's shape on the map: where it sits, what borders it, and how the coastline runs. It goes on to describe terrain and landscape, the regional variations across the country, and the climate and seasonal weather a reader would notice across a year. Distinctive natural features — the ones the country is known for — belong here too.
+Mount Korab, on the North Macedonian border, reaches 2,752 metres. The Drin is the longest river, and the Shkumbin traditionally divides the Geg north from the Tosk south. The Seman, Shkumbin, Vjosë and Osum drain west to the Adriatic, and Lakes Shkodër, Ohrid and Prespa lie on the borders. The Adriatic coastal plain is about 200 kilometres long and up to 50 kilometres deep, and it holds most of the farming and population.
 
-Write in plain, factual prose. No headings inside the section, no bullet lists, no filler.
+The coast has a Mediterranean climate, with Sarandë averaging about 24°C in July and 9°C in January, while the eastern mountains are continental and Peshkopi can fall below freezing in winter. Rainfall exceeds 2,500 millimetres in the northern Alps and drops below 760 millimetres in the east, with a summer drought in the south-west. Forests cover about a third of the country, with oak, beech and pine above 900 metres, alpine pasture and coastal maquis. Earthquakes and riverine and coastal flooding are recurrent hazards. The Albanian Alps are cut by deep gorges and are among the least roaded parts of the Balkans. Lake Ohrid is one of Europe's oldest lakes and is shared with North Macedonia.
 
 ---
 
 ## History & Culture
 
-_Placeholder — 400–500 words._
+Illyrian tribes were present by the Bronze Age, and Greek colonies were founded at Epidamnus, now Durrës, and Apollonia in the seventh and sixth centuries BCE. Rome conquered the region by the second century BCE, and the Via Egnatia crossed it. After 395 CE it belonged to Byzantium and was raided by Visigoths, Huns and Slavs. The medieval principality of Arbanon appeared around 1190, and a Kingdom of Albania was created in 1272.
 
-The history section covers origins and early development, the major periods and events that shaped the country, and the cultural identity and traditions that came out of them. Arts, customs, and heritage belong here, and the section closes by carrying the account into the country's contemporary form.
+The Ottomans conquered the region in the fifteenth century. Skanderbeg's League of Lezhë resisted from 1444 until his death in 1468, and Shkodër fell in 1479. Nearly five centuries of Ottoman rule followed, with Islamisation and the power of southern beys and northern tribal leaders. The League of Prizren in 1878 and the Congress of Manastir in 1908 strengthened the national movement, and independence was declared at Vlorë on 28 November 1912.
 
-Aim for a narrative a reader can follow from beginning to end, rather than a list of dates.
+The London conference of 1913 fixed borders that left about half of the ethnic Albanian population outside the new state. A republic was declared in 1925 and a monarchy under Zog I in 1928. Italy invaded on 7 April 1939, and a communist-led resistance took power on 29 November 1944. The People's Republic was proclaimed in 1946, and in 1967 the country declared itself an atheist state and banned worship. Enver Hoxha ruled until his death in 1985, and Albania was isolated from both East and West. Pluralism was legalised in 1990, and multiparty elections followed in 1991. The collapse of pyramid schemes in 1997 led to unrest and a UN peacekeeping force. In 1999 about 450,000 Kosovar refugees crossed into Albania during the Kosovo war. Albania joined NATO in 2009 and became an EU candidate in 2014.
 
 ---
 
 ## Daily Life, Food & Lifestyle
 
-_Placeholder — 400–500 words._
+Tirana is the largest city, Durrës the main port, and Shkodër, Elbasan, Korçë, Berat and Gjirokastër are regional centres. Rural-to-urban migration since 1991 has been rapid, and informal building and crowded flats are common. Farmland was privatised into smallholdings, and olives, grapes, vegetables and livestock remain important. Nine years of schooling are compulsory, literacy is near universal, and the University of Tirana was founded in 1957.
 
-The final section describes what living in the country is like: everyday routines, local cuisine and food culture, social customs, and the difference between urban and rural life. Recreation, leisure, and the relationship between people, their communities, and their surroundings belong here as well.
+Agriculture still employs many people, while services, construction, tourism and remittances have grown. Buses and furgon minibuses dominate transport, the rail network is limited, and mountain roads are poor. Food includes byrek, tavë kosi, fërgesë, qoftë, qebap, white cheese, olives and seafood, with raki and mountain tea. Dita e Verës on 14 March, Sultan Nevruz and Bajram mark the calendar, and the National Folklore Festival in Gjirokastër celebrates music and dance.
 
-Write about the country as a place people live in, not as a place people visit.
+Football and weightlifting are prominent, and the coffeehouse and evening xhiro stroll are central to social life. The north retains more patriarchal traditions, the south is more Orthodox and landowning, and the coast contrasts with the highlands. Many families have relatives in Italy, Greece or Germany, and remittances support rural households. The country's bunkers, built under Hoxha, are a visible relic of the communist period.
 
 <script type="module" src="../../static/js/catlas.js"></script>
