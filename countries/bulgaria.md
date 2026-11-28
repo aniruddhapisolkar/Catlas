@@ -74,4 +74,6 @@ Baba Marta on 1 March, when people exchange red-and-white martenitsi, is UNESCO-
 
 <script type="module" src="../../static/js/catlas.js"></script> Most Bulgarians take a short lunch break and eat dinner late. Coffee is drunk strong and small, often standing at a café. The wine industry is growing, with red wines from the Thracian Plain. Christmas Eve is a meatless meal, and Christmas Day features pork. Easter eggs are dyed red and cracked in a family ritual.
 
+<script type="module" src="../../static/js/catlas.js"></script> Sunday lunch is often a long family meal with shopska salad and grilled meat. Young people increasingly study and work abroad, and many do not return.
+
 <script type="module" src="../../static/js/catlas.js"></script>
