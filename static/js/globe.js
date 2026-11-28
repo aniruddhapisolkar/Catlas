@@ -7,8 +7,8 @@ import {
 } from './countries.js';
 import { mountSearch } from './search.js';
 import {
-  MAX_ASSIST_ALTITUDE, microstateFootprints, projectFootprint, canAssist, nearestFootprint,
-  detailSize, detailTransform,
+  COUNTRY_DETAIL_ZOOM, microstateFootprints, projectFootprint, canAssist, nearestFootprint,
+  detailSize, detailTransform, zoomPercent,
 } from './microstates.js';
 import {
   LAND_ALTITUDE, LAND_RESOLUTION, buildSurface, collectPolygonParts,
@@ -94,7 +94,7 @@ function zoomSpeed(altitude) {
 
 /* Invisible close-up selection margins and a restrained detail outline for
    the few states too tiny to distinguish even at regional zoom. */
-function mountTargets(host, world, features) {
+function mountTargets(host, world, features, zoomBase) {
   if (typeof world.getScreenCoords !== 'function') return null;
 
   const markers = microstateFootprints(features);
@@ -142,7 +142,8 @@ function mountTargets(host, world, features) {
     const horizon = radius * radius;
     const distance = eye.length();
     const altitude = distance / world.getGlobeRadius() - 1;
-    if (altitude > MAX_ASSIST_ALTITUDE) return;
+    const zoom = zoomPercent(zoomBase, altitude);
+    if (zoom < COUNTRY_DETAIL_ZOOM) return;
     const facingThreshold = horizon + (distance * radius - horizon) * 0.04;
     const limb = rect.height / 2 * Math.tan(Math.asin(radius / distance)) /
       Math.tan(camera.fov * Math.PI / 360);
@@ -157,8 +158,8 @@ function mountTargets(host, world, features) {
       if (point.x < 0 || point.x > rect.width || point.y < 0 || point.y > rect.height) continue;
       if (Math.hypot(point.x - rect.width / 2, point.y - rect.height / 2) >
           limb - 8) continue;
-      const size = detailSize(node.marker, point.size, altitude);
-      if (!canAssist(size, altitude)) continue;
+      const size = detailSize(node.marker, point.size, zoom);
+      if (!canAssist(size, zoom)) continue;
       if (node.path && size > point.size) {
         node.path.setAttribute('transform', detailTransform(node.marker, point, size));
         node.path.style.display = '';
@@ -264,7 +265,7 @@ export async function createGlobe(host, options = {}) {
 
   function updateZoomUI(level) {
     if (!zoomReadout) return;
-    zoomReadout.textContent = `${Math.round((zoomBase / level) * 100)}%`;
+    zoomReadout.textContent = `${zoomPercent(zoomBase, level)}%`;
     zoomIn.disabled = targetAltitude <= MIN_ALTITUDE + 0.0001;
     zoomOut.disabled = targetAltitude >= MAX_ALTITUDE - 0.0001;
   }
@@ -501,7 +502,7 @@ export async function createGlobe(host, options = {}) {
     updateZoomUI(targetAltitude);
   }
 
-  targets = interactive ? mountTargets(host, world, features) : null;
+  targets = interactive ? mountTargets(host, world, features, zoomBase) : null;
 
   function resize() {
     const rect = host.getBoundingClientRect();
