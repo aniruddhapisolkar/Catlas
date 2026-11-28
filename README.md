@@ -50,8 +50,6 @@ leafpress serve                        # http://localhost:3000
 
 The content check prints every unfinished item, so a skeleton entry is expected
 to report its word counts. Add `--strict` to make it fail the command instead,
-which is what a finished site should do in CI.
-
 ## Adding a country
 
 1. Copy `countries/norway.md` to `countries/<slug>.md`.
