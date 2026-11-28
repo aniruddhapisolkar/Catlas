@@ -6,9 +6,12 @@ const MAX_ASSIST_SIZE = 16;
 export const MAX_ASSIST_ALTITUDE = 0.4;
 const MIN_HIT_RADIUS = 6;
 const MAX_EXTENT = 14;
+const DETAIL_ALTITUDE = 0.12;
+const DETAIL_EXTENT = 0.12;
+const DETAIL_SIZE = 8;
 
-/* Measure the actual largest land component. Nothing in this module draws
-   or rescales land: the measurements are only for close-up hit testing. */
+/* Measure the actual largest land component. Only the truly tiny states
+   qualify for a close-up detail outline, made from their real geometry. */
 export function microstateFootprints(features) {
   const footprints = [];
   for (const feature of features) {
@@ -22,7 +25,12 @@ export function microstateFootprints(features) {
     const height = box.maxLat - box.minLat;
     const extent = Math.max(width, height);
     if (!(extent > 0 && extent < MAX_EXTENT)) continue;
-    footprints.push({ feature, lat, lng, cosLat, extent, width, height });
+    const path = extent <= DETAIL_EXTENT ? box.rings.map(ring =>
+      ring.map(([x, y], i) =>
+        `${i ? 'L' : 'M'}${((x - lng) * cosLat / extent).toFixed(6)},${((lat - y) / extent).toFixed(6)}`
+      ).join('') + 'Z'
+    ).join('') : null;
+    footprints.push({ feature, lat, lng, cosLat, extent, width, height, path });
   }
   return footprints;
 }
@@ -42,7 +50,21 @@ export function projectFootprint(marker, project) {
     Math.abs(a) * width + Math.abs(c) * height,
     Math.abs(b) * width + Math.abs(d) * height,
   );
-  return { x: point.x, y: point.y, size };
+  return { x: point.x, y: point.y, size, a, b, c, d };
+}
+
+/* No enlargement at world zoom. At close zoom the smallest states can grow
+   up to 3x, but never larger than an 8px detail outline. The displayed size
+   is monotonic: it grows, plateaus briefly, then the real geometry takes over. */
+export function detailSize(marker, size, altitude) {
+  if (!marker.path || altitude > DETAIL_ALTITUDE || !(size > 0)) return size;
+  return Math.max(size, Math.min(DETAIL_SIZE, size * 3));
+}
+
+export function detailTransform(marker, point, size) {
+  const factor = marker.extent * size / point.size;
+  const { a, b, c, d, x, y } = point;
+  return `matrix(${a * factor} ${b * factor} ${c * factor} ${d * factor} ${x} ${y})`;
 }
 
 /* No artificial targets at world zoom or for subpixel countries. Once the

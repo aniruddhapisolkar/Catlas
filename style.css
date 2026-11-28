@@ -458,11 +458,19 @@ body:has(.ct-home) .lp-footer {
   outline: none;
 }
 
+.ct-globe-detail {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
 /* No frame anywhere: the sphere sits inside a soft edge, so zooming in past the
    canvas turns the map into a vignette instead of a cut-off rectangle. The fade
    only starts outside the globe's own limb, so the sphere is never dimmed. */
 .ct-globe canvas,
-.ct-overlay-globe canvas {
+.ct-overlay-globe canvas,
+.ct-globe-detail {
   -webkit-mask-image: radial-gradient(
     circle closest-side at 50% 50%,
     #000 88%,
