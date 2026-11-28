@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>282,600</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Bridgetown</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Barbadian dollar (BBD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>English</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>North America</dd>
 </dl>
 
 ## Geography, Landscape & Weather

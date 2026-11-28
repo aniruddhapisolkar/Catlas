@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>25,200,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Bamako</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>West African CFA franc (XOF)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>French, Bambara</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

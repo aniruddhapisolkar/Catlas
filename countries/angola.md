@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>39,040,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Luanda</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Angolan kwanza (AOA)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Portuguese</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

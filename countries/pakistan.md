@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>255,200,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Islamabad</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Pakistani rupee (PKR)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Urdu, English, Sindhi</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

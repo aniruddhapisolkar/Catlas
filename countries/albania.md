@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>2,350,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Tirana</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Albanian lek (ALL)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Albanian</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Europe</dd>
 </dl>
 
 ## Geography, Landscape & Weather

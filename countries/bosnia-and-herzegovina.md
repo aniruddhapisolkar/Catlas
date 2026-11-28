@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>3,140,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Sarajevo</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Bosnia and Herzegovina convertible mark (BAM)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Bosnian, Croatian, Serbian</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Europe</dd>
 </dl>
 
 ## Geography, Landscape & Weather

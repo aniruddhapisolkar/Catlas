@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>10,940,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Havana</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Cuban peso (CUP)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Spanish</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>North America</dd>
 </dl>
 
 ## Geography, Landscape & Weather

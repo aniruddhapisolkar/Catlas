@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>4,865,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Kuwait City</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Kuwaiti dinar (KWD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Arabic</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

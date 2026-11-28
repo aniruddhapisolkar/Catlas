@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>19,020,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Bucharest</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Romanian leu (RON)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Romanian</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Europe</dd>
 </dl>
 
 ## Geography, Landscape & Weather

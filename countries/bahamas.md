@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>403,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Nassau</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Bahamian dollar (BSD), United States dollar (USD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>English</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>North America</dd>
 </dl>
 
 ## Geography, Landscape & Weather

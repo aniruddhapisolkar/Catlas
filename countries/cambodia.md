@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>17,850,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Phnom Penh</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Cambodian riel (KHR), United States dollar (USD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Central Khmer</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

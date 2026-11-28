@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>5,325,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Wellington</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>New Zealand dollar (NZD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>English</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Oceania</dd>
 </dl>
 
 ## Geography, Landscape & Weather

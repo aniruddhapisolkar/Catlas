@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>11,010,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Tegucigalpa</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Honduran lempira (HNL)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Spanish</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>North America</dd>
 </dl>
 
 ## Geography, Landscape & Weather

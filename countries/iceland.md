@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>392,400</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Reykjavik</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Icelandic króna (ISK)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Icelandic</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Europe</dd>
 </dl>
 
 ## Geography, Landscape & Weather

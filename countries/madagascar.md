@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>32,740,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Antananarivo</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Malagasy ariary (MGA)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Malagasy, French</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

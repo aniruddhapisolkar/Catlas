@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>3,093,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Windhoek</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Namibian dollar (NAD), South African rand (ZAR)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>English, Afrikaans</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

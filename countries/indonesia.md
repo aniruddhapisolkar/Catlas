@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>285,700,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Jakarta</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Indonesian rupiah (IDR)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Indonesian</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

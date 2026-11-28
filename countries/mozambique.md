@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>35,630,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Maputo</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Mozambican metical (MZN)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Portuguese</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

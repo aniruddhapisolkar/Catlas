@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>22,220,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Lilongwe</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Malawian kwacha (MWK)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>English, Chichewa</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

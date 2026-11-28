@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>9,092,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Bern</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Swiss franc (CHF)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>German, French, Italian</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Europe</dd>
 </dl>
 
 ## Geography, Landscape & Weather

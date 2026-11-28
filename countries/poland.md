@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>36,440,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Warsaw</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Polish złoty (PLN)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Polish</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Europe</dd>
 </dl>
 
 ## Geography, Landscape & Weather

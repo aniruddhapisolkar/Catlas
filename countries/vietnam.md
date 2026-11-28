@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>101,600,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Hanoi</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Vietnamese đồng (VND)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Vietnamese</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

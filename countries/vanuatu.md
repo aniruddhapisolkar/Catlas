@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>335,200</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Port Vila</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Vanuatu vatu (VUV)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Bislama, French, English</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Oceania</dd>
 </dl>
 
 ## Geography, Landscape & Weather

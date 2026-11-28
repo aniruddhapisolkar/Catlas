@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>7,343,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Bishkek</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Kyrgyzstani som (KGS)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Kirghiz, Russian</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

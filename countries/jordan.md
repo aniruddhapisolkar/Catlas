@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>11,520,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Amman</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Jordanian dinar (JOD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Arabic</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

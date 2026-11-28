@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>3,569,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Ulan Bator</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Mongolian tögrög (MNT)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Mongolian</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>19,860,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Santiago</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Chilean peso (CLP)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Spanish</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>South America</dd>
 </dl>
 
 ## Geography, Landscape & Weather

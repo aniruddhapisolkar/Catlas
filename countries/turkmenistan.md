@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>7,619,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Ashgabat</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Turkmenistan manat (TMT)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Turkmen, Russian</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>466,300</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Bandar Seri Begawan</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Brunei dollar (BND), Singapore dollar (SGD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Malay, English</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

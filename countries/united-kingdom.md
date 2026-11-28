@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>69,490,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>London</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>British pound (GBP)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>English</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Europe</dd>
 </dl>
 
 ## Geography, Landscape & Weather

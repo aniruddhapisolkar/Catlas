@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>113,700</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Palikir</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd></dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>English</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Oceania</dd>
 </dl>
 
 ## Geography, Landscape & Weather

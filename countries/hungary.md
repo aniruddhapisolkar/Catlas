@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>9,514,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Budapest</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Hungarian forint (HUF)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Hungarian</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Europe</dd>
 </dl>
 
 ## Geography, Landscape & Weather

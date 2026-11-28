@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>5,513,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Bangui</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Central African CFA franc (XAF)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>French, Sango</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

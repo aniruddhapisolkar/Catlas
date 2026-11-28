@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>123,400,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Tokyo</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Japanese yen (JPY)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Japanese</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

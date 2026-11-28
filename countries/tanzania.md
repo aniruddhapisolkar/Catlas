@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>70,550,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Dodoma</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Tanzanian shilling (TZS)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Swahili, English</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

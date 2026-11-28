@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>32,710,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Yamoussoukro</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>West African CFA franc (XOF)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>French, Dyula</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

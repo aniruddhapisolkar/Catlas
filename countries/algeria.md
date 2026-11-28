@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>47,440,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Algiers</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Algerian dinar (DZD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Arabic, Berber, French</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

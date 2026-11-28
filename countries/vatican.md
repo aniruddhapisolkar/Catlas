@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>882</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Vatican City</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Euro (EUR)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Italian</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Europe</dd>
 </dl>
 
 ## Geography, Landscape & Weather

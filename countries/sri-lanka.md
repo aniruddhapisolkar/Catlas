@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>21,760,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Colombo</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Sri Lankan rupee (LKR)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Sinhalese, Tamil</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>11,940,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Brussels</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Euro (EUR)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Dutch, French, German</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Europe</dd>
 </dl>
 
 ## Geography, Landscape & Weather

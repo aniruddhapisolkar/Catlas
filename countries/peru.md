@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>34,580,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Lima</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Peruvian sol (PEN)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Spanish, Quechua, Aymara</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>South America</dd>
 </dl>
 
 ## Geography, Landscape & Weather

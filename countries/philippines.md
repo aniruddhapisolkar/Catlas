@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>116,800,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Manila</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Philippine peso (PHP)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Filipino, English</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

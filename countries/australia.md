@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>27,610,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Canberra</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Australian dollar (AUD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>English</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Oceania</dd>
 </dl>
 
 ## Geography, Landscape & Weather

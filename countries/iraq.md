@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>47,020,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Baghdad</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Iraqi dinar (IQD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Arabic</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

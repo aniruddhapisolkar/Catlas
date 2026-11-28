@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>4,571,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Panama City</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Panamanian balboa (PAB), United States dollar (USD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Spanish</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>North America</dd>
 </dl>
 
 ## Geography, Landscape & Weather

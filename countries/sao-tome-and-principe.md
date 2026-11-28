@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>240,300</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>São Tomé</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>São Tomé and Príncipe dobra (STN)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Portuguese</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

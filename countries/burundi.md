@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>14,390,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Gitega</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Burundian franc (BIF)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>French, Kirundi</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

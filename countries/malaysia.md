@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>35,980,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Kuala Lumpur</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Malaysian ringgit (MYR)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Malay</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

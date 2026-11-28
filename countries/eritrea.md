@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>3,607,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Asmara</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Eritrean nakfa (ERN)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Tigrinya, Arabic, English</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

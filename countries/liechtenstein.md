@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>41,020</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Vaduz</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Swiss franc (CHF)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>German</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Europe</dd>
 </dl>
 
 ## Geography, Landscape & Weather

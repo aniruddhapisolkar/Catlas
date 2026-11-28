@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>122,700</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Victoria</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Seychellois rupee (SCR)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>English, French, Seychellois Creole</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

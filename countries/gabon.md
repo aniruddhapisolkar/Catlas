@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>2,593,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Libreville</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Central African CFA franc (XAF)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>French</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

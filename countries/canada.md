@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>41,650,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Ottawa</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Canadian dollar (CAD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>English, French</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>North America</dd>
 </dl>
 
 ## Geography, Landscape & Weather

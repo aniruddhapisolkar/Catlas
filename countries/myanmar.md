@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>54,850,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Naypyidaw</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Burmese kyat (MMK)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Burmese</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

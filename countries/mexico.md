@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>131,900,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Mexico City</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Mexican peso (MXN)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Spanish</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>North America</dd>
 </dl>
 
 ## Geography, Landscape & Weather

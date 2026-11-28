@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>9,492</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Funafuti</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Australian dollar (AUD), Tuvaluan dollar (TVD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Tuvaluan, English</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Oceania</dd>
 </dl>
 
 ## Geography, Landscape & Weather

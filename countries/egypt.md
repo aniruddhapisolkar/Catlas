@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>118,400,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Cairo</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Egyptian pound (EGP)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Arabic</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

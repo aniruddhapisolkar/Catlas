@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>1,256,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Lobamba</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Swazi lilangeni (SZL), South African rand (ZAR)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Swati, English</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>838,600</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Honiara</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Solomon Islands dollar (SBD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>English</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Oceania</dd>
 </dl>
 
 ## Geography, Landscape & Weather

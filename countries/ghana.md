@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>35,060,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Accra</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Ghanaian cedi (GHS)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>English, Akan, Ewe</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>10,790,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Dushanbe</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Tajikistani somoni (TJS)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Tajik, Russian</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

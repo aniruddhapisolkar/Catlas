@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>36,280</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Majuro</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>United States dollar (USD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Marshallese, English</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Oceania</dd>
 </dl>
 
 ## Geography, Landscape & Weather

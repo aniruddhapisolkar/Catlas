@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>38,430,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Rabat</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Moroccan dirham (MAD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Arabic, Berber</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

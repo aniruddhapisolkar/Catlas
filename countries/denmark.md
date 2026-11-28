@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>6,009,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Copenhagen</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Danish krone (DKK)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Danish</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Europe</dd>
 </dl>
 
 ## Geography, Landscape & Weather

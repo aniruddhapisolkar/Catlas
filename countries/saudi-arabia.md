@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>36,970,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Riyadh</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Saudi riyal (SAR)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Arabic</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

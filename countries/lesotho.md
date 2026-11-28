@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>2,363,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Maseru</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Lesotho loti (LSL), South African rand (ZAR)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Sotho, English</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

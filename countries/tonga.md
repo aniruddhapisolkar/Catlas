@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>103,700</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Nuku'alofa</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Tongan paʻanga (TOP)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Tonga, English</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Oceania</dd>
 </dl>
 
 ## Geography, Landscape & Weather

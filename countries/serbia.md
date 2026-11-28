@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>6,549,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Belgrade</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Serbian dinar (RSD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Serbian</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Europe</dd>
 </dl>
 
 ## Geography, Landscape & Weather

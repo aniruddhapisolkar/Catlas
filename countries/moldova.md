@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>2,361,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Chișinău</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Moldovan leu (MDL)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Romanian</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Europe</dd>
 </dl>
 
 ## Geography, Landscape & Weather

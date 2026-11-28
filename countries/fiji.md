@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>933,200</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Suva</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Fijian dollar (FJD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>English, Fijian, Fiji Hindi</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Oceania</dd>
 </dl>
 
 ## Geography, Landscape & Weather

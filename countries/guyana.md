@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>836,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Georgetown</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Guyanese dollar (GYD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>English</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>South America</dd>
 </dl>
 
 ## Geography, Landscape & Weather

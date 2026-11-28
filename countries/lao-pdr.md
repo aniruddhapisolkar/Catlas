@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>7,873,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Vientiane</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Lao kip (LAK)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Lao</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

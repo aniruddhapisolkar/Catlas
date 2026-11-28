@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>23,300,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Taipei</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>New Taiwan dollar (TWD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Chinese</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

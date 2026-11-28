@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>10,890,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Prague</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Czech koruna (CZK)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Czech</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Europe</dd>
 </dl>
 
 ## Geography, Landscape & Weather

@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>527,300</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Praia</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Cape Verdean escudo (CVE)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Portuguese</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

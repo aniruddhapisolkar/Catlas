@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>6,111,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Singapore</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Singapore dollar (SGD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>English, Malay, Chinese</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

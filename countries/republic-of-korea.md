@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>51,680,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Seoul</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>South Korean won (KRW)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Korean</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

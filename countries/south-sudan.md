@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>12,190,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Juba</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>South Sudanese pound (SSP)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>English</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

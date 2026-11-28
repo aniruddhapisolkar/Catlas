@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>1,184,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Djibouti</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Djiboutian franc (DJF)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Arabic, French, Afar</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

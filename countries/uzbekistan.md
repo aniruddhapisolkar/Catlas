@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>37,050,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Tashkent</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Uzbekistani soʻm (UZS)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Uzbek, Russian</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

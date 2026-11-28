@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>15,100,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Conakry</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Guinean franc (GNF)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>French, Fulah</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>10,250,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Baku</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Azerbaijani manat (AZN)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Azerbaijani</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

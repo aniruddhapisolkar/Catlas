@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>17,660</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Ngerulmud</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>United States dollar (USD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>English, Palauan</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Oceania</dd>
 </dl>
 
 ## Geography, Landscape & Weather

@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>5,153,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>San José</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Costa Rican colón (CRC)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Spanish</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>North America</dd>
 </dl>
 
 ## Geography, Landscape & Weather

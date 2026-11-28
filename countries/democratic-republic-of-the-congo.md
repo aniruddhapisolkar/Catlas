@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>112,800,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Kinshasa</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Congolese franc (CDF)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>French, Lingala, Luba-Lulua</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

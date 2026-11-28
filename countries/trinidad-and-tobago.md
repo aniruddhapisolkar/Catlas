@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>1,368,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Port of Spain</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Trinidad and Tobago dollar (TTD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>English</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>North America</dd>
 </dl>
 
 ## Geography, Landscape & Weather

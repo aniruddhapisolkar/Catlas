@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>5,315,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Nouakchott</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Mauritanian ouguiya (MRU)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Arabic, French, Fulah</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

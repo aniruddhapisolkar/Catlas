@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>1,419,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Dili</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>United States dollar (USD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Tetum, Portuguese</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

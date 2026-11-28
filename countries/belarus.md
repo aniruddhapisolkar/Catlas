@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>9,086,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Minsk</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Belarusian ruble (BYN)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Belarusian, Russian</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Europe</dd>
 </dl>
 
 ## Geography, Landscape & Weather

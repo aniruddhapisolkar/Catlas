@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>1,464,000,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>New Delhi</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Indian rupee (INR)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Hindi, English</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

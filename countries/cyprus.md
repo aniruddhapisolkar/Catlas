@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>1,371,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Nicosia</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Euro (EUR)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Greek, Turkish</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Europe</dd>
 </dl>
 
 ## Geography, Landscape & Weather

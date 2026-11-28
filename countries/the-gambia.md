@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>2,822,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Banjul</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>dalasi (GMD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>English, Fulah</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

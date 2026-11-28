@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>43,840,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Kabul</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Afghan afghani (AFN)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Persian, Pushto</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

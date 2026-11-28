@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>5,849,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Beirut</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Lebanese pound (LBP)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Arabic</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

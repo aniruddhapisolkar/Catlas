@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>21,000,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>N'Djamena</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Central African CFA franc (XAF)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>French, Arabic</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>10,120,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Jerusalem</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Israeli new shekel (ILS)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Hebrew, Arabic</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

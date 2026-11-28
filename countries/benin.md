@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>14,810,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Porto-Novo</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>West African CFA franc (XOF)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>French, Fon</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

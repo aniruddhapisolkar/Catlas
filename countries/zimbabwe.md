@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>16,950,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Harare</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Botswana pula (BWP), Chinese yuan (CNY), Euro (EUR), British pound (GBP), Indian rupee (INR), Japanese yen (JPY), United States dollar (USD), South African rand (ZAR), Zimbabwe Gold (ZWG)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>English, Shona, North Ndebele</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>1,407,000,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Beijing</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Chinese yuan (CNY)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Chinese</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

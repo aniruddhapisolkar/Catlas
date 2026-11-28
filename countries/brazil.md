@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>212,800,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Brasília</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Brazilian real (BRL)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Portuguese</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>South America</dd>
 </dl>
 
 ## Geography, Landscape & Weather

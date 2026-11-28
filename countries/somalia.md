@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>19,650,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Mogadishu</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Somali shilling (SOS)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Somali, Arabic</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

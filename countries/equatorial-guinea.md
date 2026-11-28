@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>1,938,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Ciudad de la Paz</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Central African CFA franc (XAF)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Spanish, French, Portuguese</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

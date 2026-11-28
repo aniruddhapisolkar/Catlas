@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>12,020</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Yaren</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Australian dollar (AUD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Nauru, English</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Oceania</dd>
 </dl>
 
 ## Geography, Landscape & Weather

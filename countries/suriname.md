@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>639,800</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Paramaribo</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Surinamese dollar (SRD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Dutch</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>South America</dd>
 </dl>
 
 ## Geography, Landscape & Weather

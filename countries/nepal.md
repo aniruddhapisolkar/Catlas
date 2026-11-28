@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>29,620,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Kathmandu</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Nepalese rupee (NPR)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Nepali</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>219,300</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Apia</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Samoan tālā (WST)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Samoan, English</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Oceania</dd>
 </dl>
 
 ## Geography, Landscape & Weather

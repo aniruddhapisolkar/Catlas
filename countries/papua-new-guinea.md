@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>10,760,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Port Moresby</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Papua New Guinean kina (PGK)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Tok Pisin, English, Hiri Motu</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Oceania</dd>
 </dl>
 
 ## Geography, Landscape & Weather

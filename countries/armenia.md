@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>3,087,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Yerevan</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Armenian dram (AMD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Armenian</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

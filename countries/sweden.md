@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>10,600,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Stockholm</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Swedish krona (SEK)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Swedish</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Europe</dd>
 </dl>
 
 ## Geography, Landscape & Weather

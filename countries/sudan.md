@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>51,660,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Khartoum</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Sudanese pound (SDG)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Arabic, English</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather

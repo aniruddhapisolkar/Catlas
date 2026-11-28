@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>6,366,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>San Salvador</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>United States dollar (USD)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Spanish</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>North America</dd>
 </dl>
 
 ## Geography, Landscape & Weather

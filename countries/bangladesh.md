@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>175,700,000</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Dhaka</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Bangladeshi taka (BDT)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Bengali</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

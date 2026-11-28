@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>529,700</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Malé</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Maldivian rufiyaa (MVR)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Divehi</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Asia</dd>
 </dl>
 
 ## Geography, Landscape & Weather

@@ -31,15 +31,15 @@ images:
 
 <dl class="ct-facts">
 <dt>People</dt>
-<dd>—</dd>
+<dd>882,800</dd>
 <dt>Capital</dt>
-<dd>—</dd>
+<dd>Moroni</dd>
 <dt>Currency</dt>
-<dd>—</dd>
+<dd>Comorian franc (KMF)</dd>
 <dt>Languages</dt>
-<dd>—</dd>
+<dd>Arabic, French, Comorian</dd>
 <dt>Location</dt>
-<dd>—</dd>
+<dd>Africa</dd>
 </dl>
 
 ## Geography, Landscape & Weather
