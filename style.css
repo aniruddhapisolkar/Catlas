@@ -411,6 +411,18 @@ body:has(.ct-home) .lp-footer {
   cursor: pointer;
 }
 
+/* A pressed button must not keep a square ring from the mouse; keyboard focus
+   is shown with a tint instead, which is a cue rather than a box. */
+.ct-globe-zoom-btn:focus {
+  outline: none;
+}
+
+.ct-globe-zoom-btn:focus-visible {
+  outline: none;
+  background: var(--ct-selection);
+  color: var(--ct-ink);
+}
+
 .ct-globe-zoom-btn:hover:not(:disabled) {
   background: var(--ct-selection);
   color: var(--ct-ink);

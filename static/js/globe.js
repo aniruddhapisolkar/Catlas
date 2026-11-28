@@ -303,7 +303,7 @@ export async function createGlobe(host, options = {}) {
       .polygonStrokeColor((feature) =>
         feature === active ? STYLE.borderHover : STYLE.border,
       )
-      .polygonAltitude((feature) => (feature === active ? 0.009 : 0.002));
+      .polygonAltitude((feature) => (feature === active ? 0.005 : 0.001));
   }
 
   /* Buttons use their own target so rapid presses still compound: the
@@ -315,17 +315,28 @@ export async function createGlobe(host, options = {}) {
   let zoomReadout = null;
   let zoomIn = null;
   let zoomOut = null;
+  /* Zoom is shown as a multiple of the view the page opens at, so the number
+     grows as you go in instead of counting the altitude down. */
+  let zoomBase = Math.max(MIN_ALTITUDE, pointOfView.altitude ?? 1.3);
+  let focusLat = pointOfView.lat ?? 22;
+  let focusLng = pointOfView.lng ?? 8;
 
   function updateZoomUI(level) {
     if (!zoomReadout) return;
-    zoomReadout.textContent = `${Math.round(level * 100)}%`;
+    zoomReadout.textContent = `${Math.round((zoomBase / level) * 100)}%`;
     zoomIn.disabled = targetAltitude <= MIN_ALTITUDE + 0.0001;
     zoomOut.disabled = targetAltitude >= MAX_ALTITUDE - 0.0001;
   }
 
   function moveTo(altitude) {
     targetAltitude = Math.max(MIN_ALTITUDE, Math.min(MAX_ALTITUDE, altitude));
-    world.pointOfView({ ...world.pointOfView(), altitude: targetAltitude }, 420);
+    /* Hold the latitude and longitude still while the altitude changes: the
+       pointOfView getter reports an in-flight tween, so reading it back would
+       let the globe drift a little further with every press. */
+    world.pointOfView(
+      { lat: focusLat, lng: focusLng, altitude: targetAltitude },
+      420,
+    );
     updateZoomUI(targetAltitude);
   }
 
@@ -365,6 +376,7 @@ export async function createGlobe(host, options = {}) {
     MIN_ALTITUDE,
     Math.min(MAX_ALTITUDE, pointOfView.altitude ?? 1.3),
   );
+  zoomBase = initialAltitude;
   world.pointOfView({ ...pointOfView, altitude: initialAltitude }, 0);
 
   paint();
