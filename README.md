@@ -95,10 +95,11 @@ is why their asset and script paths start with `../../`.
 - **Every country, and only countries.** The 50m file carries 242 features: 197
   sovereign states and 45 dependent or disputed territories. All of them are
   drawn as land; `static/js/sovereign.js` decides which ones can carry a
-  close-up selection margin. Every country keeps its true geographic outline
-  at every zoom. Small, readable states receive an invisible hit margin only
-  at regional zoom; subpixel states and the world view get no artificial
-  targets. Closely spaced microstates use nearest-centre selection.
+  close-up selection margin. At world and regional zoom, outlines retain their
+  geographic scale. At city-level zoom, the very smallest states receive a
+  restrained detail silhouette (up to 3x, capped at eight screen pixels unless
+  naturally larger), in the same map colors. Small, readable states receive
+  an invisible selection margin, with nearest-centre selection for neighbors.
 - **Zoom is geometric in altitude.** OrbitControls dolly scales the camera
   distance, which near the surface turns one wheel notch into a jump from 130 km
   to nothing; `zoomSpeed()` recomputes the control's speed from the altitude we

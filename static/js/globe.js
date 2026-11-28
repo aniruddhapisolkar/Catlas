@@ -8,6 +8,7 @@ import {
 import { mountSearch } from './search.js';
 import {
   MAX_ASSIST_ALTITUDE, microstateFootprints, projectFootprint, canAssist, nearestFootprint,
+  detailSize, detailTransform,
 } from './microstates.js';
 import {
   LAND_ALTITUDE, LAND_RESOLUTION, buildSurface, collectPolygonParts,
@@ -91,17 +92,33 @@ function zoomSpeed(altitude) {
   return Math.min(2.4, Math.max(0.05, Math.log(ratio) / Math.log(0.95)));
 }
 
-/* Invisible close-up selection margins; the globe always draws the true
-   country polygons at their natural size, including all microstates. */
+/* Invisible close-up selection margins and a restrained detail outline for
+   the few states too tiny to distinguish even at regional zoom. */
 function mountTargets(host, world, features) {
   if (typeof world.getScreenCoords !== 'function') return null;
 
   const markers = microstateFootprints(features);
   if (!markers.length) return null;
 
-  const nodes = markers.map(marker => ({
-    marker, feature: marker.feature, enabled: false, x: 0, y: 0,
-  }));
+  const ns = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(ns, 'svg');
+  svg.setAttribute('class', 'ct-globe-detail');
+  svg.setAttribute('aria-hidden', 'true');
+  host.append(svg);
+  const nodes = markers.map(marker => {
+    const path = marker.path ? document.createElementNS(ns, 'path') : null;
+    if (path) {
+      path.setAttribute('d', marker.path);
+      path.setAttribute('fill-rule', 'evenodd');
+      path.setAttribute('vector-effect', 'non-scaling-stroke');
+      path.setAttribute('stroke-width', '0.75');
+      path.setAttribute('fill', STYLE.land);
+      path.setAttribute('stroke', STYLE.border);
+      path.style.display = 'none';
+      svg.append(path);
+    }
+    return { marker, feature: marker.feature, path, enabled: false, x: 0, y: 0 };
+  });
   let frame = 0;
   const radius = world.getGlobeRadius() * (1 + LAND_ALTITUDE);
   const positions = new Map(nodes.map(node => [
@@ -110,9 +127,14 @@ function mountTargets(host, world, features) {
 
   function update() {
     frame = 0;
-    for (const node of nodes) node.enabled = false;
+    for (const node of nodes) {
+      node.enabled = false;
+      if (node.path) node.path.style.display = 'none';
+    }
     const rect = host.getBoundingClientRect();
     if (!rect.width || !rect.height) return;
+    svg.setAttribute('width', String(rect.width));
+    svg.setAttribute('height', String(rect.height));
 
     const camera = world.camera();
     camera.updateMatrixWorld();
@@ -135,8 +157,13 @@ function mountTargets(host, world, features) {
       if (point.x < 0 || point.x > rect.width || point.y < 0 || point.y > rect.height) continue;
       if (Math.hypot(point.x - rect.width / 2, point.y - rect.height / 2) >
           limb - 8) continue;
-      if (!canAssist(point.size, altitude)) continue;
-      Object.assign(node, point);
+      const size = detailSize(node.marker, point.size, altitude);
+      if (!canAssist(size, altitude)) continue;
+      if (node.path && size > point.size) {
+        node.path.setAttribute('transform', detailTransform(node.marker, point, size));
+        node.path.style.display = '';
+      }
+      Object.assign(node, point, { size });
       node.enabled = true;
     }
   }
@@ -152,6 +179,14 @@ function mountTargets(host, world, features) {
     invalidate,
     pick(x, y) {
       return nearestFootprint(nodes, x, y);
+    },
+    highlight(feature) {
+      for (const node of nodes) {
+        if (!node.path) continue;
+        const selected = feature === node.feature;
+        node.path.setAttribute('fill', selected ? STYLE.landHover : STYLE.land);
+        node.path.setAttribute('stroke', selected ? STYLE.borderHover : STYLE.border);
+      }
     },
     stop() {
       world.controls().removeEventListener('change', invalidate);
@@ -206,6 +241,7 @@ export async function createGlobe(host, options = {}) {
     if (active === next) return false;
     active = next;
     paint();
+    targets?.highlight(active);
     const country = feature ? matchCountry(feature, countries) : null;
     host.classList.toggle('is-country', Boolean(country));
     if (onHover) onHover({ feature: feature || null, country });

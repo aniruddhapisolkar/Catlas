@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
 import { LAND_ALTITUDE, LAND_RESOLUTION, buildSurface, collectPolygonParts, countryPicker, pickGlobe, tuneDepth } from '../static/js/globe-mesh.js';
 import { mountField } from '../static/js/field.js';
-import { microstateFootprints, projectFootprint, canAssist, nearestFootprint } from '../static/js/microstates.js';
+import { microstateFootprints, projectFootprint, canAssist, nearestFootprint, detailSize, detailTransform } from '../static/js/microstates.js';
 
 // Exercise the exact tessellator shipped to browsers, without requiring a
 // WebGL driver. These symbols are version-pinned to globe.gl 2.46.2; a vendor
@@ -105,6 +105,8 @@ const findFootprint = name => footprints.find(p => p.feature.properties.NAME ===
 const vatican = findFootprint('Vatican');
 const sanMarino = findFootprint('San Marino');
 assert.ok(vatican.extent > 0);
+assert.ok(vatican.path?.startsWith('M'), 'Vatican has a real detail silhouette');
+assert.ok(!findFootprint('Luxembourg').path, 'larger countries must never be exaggerated');
 assert.ok(!findFootprint('Guam'), 'dependent territories must not get assisted targets');
 assert.equal(pick(vatican.lat, vatican.lng), vatican.feature);
 function screenProjection(lat, lng) {
@@ -112,6 +114,7 @@ function screenProjection(lat, lng) {
   return { x: (v.x + 1) * 300, y: (1 - v.y) * 300 };
 }
 let previousSize = 0;
+let previousDisplayed = 0;
 for (const altitude of [1.72, 0.4, 0.1, 0.02]) {
   camera.position.copy(three.getCoords(vatican.lat, vatican.lng, altitude));
   camera.lookAt(0, 0, 0);
@@ -121,12 +124,25 @@ for (const altitude of [1.72, 0.4, 0.1, 0.02]) {
   assert.ok(point.size > previousSize, 'the actual silhouette must grow as the camera zooms in');
   previousSize = point.size;
   assert.ok(Math.abs(point.x - 300) < 0.001 && Math.abs(point.y - 300) < 0.001);
-  const enabled = canAssist(point.size, altitude);
-  assert.equal(enabled, altitude === 0.02, 'Vatican must only receive assistance at close zoom');
-  const target = { ...point, feature: vatican.feature, enabled };
+  const displayed = detailSize(vatican, point.size, altitude);
+  assert.ok(displayed >= previousDisplayed, 'displayed microstates must never shrink on zoom');
+  previousDisplayed = displayed;
+  if (altitude >= 0.4) assert.equal(displayed, point.size, 'no exaggeration at world or regional zoom');
+  else {
+    assert.ok(displayed >= point.size);
+    assert.ok(displayed <= Math.max(8, point.size), 'detail must remain restrained');
+    assert.match(detailTransform(vatican, point, displayed), /^matrix\(/);
+  }
+  const enabled = canAssist(displayed, altitude);
+  if (altitude >= 0.4) assert.equal(enabled, false);
+  if (altitude === 0.02) assert.equal(enabled, true);
+  const target = { ...point, size: displayed, feature: vatican.feature, enabled };
   assert.equal(nearestFootprint([target], point.x + 4, point.y), enabled ? vatican.feature : null);
   assert.equal(nearestFootprint([target], point.x + 12, point.y), null);
-  if (enabled) assert.ok(canAssist(point.size / 2, altitude), 'Vatican should remain reachable on a small screen');
+  if (altitude === 0.02) {
+    const mobile = detailSize(vatican, point.size / 2, altitude);
+    assert.ok(mobile >= 5 && canAssist(mobile, altitude), 'Vatican should remain visible and reachable on a small screen');
+  }
 }
 assert.equal(canAssist(8, 1.72), false, 'no artificial targets at world view');
 assert.equal(canAssist(16, 0.02), false, 'readable polygons need no assistance');

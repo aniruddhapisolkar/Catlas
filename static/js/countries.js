@@ -91,7 +91,7 @@ export function largestPolygon(geometry) {
     const area = (maxLat - minLat) * (maxLng - minLng);
     if (area > bestArea) {
       bestArea = area;
-      best = { minLat, maxLat, minLng, maxLng };
+      best = { minLat, maxLat, minLng, maxLng, rings: polygon };
     }
   }
   return best;
