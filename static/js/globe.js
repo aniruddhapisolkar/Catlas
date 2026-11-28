@@ -10,6 +10,12 @@ import { mountSearch } from './search.js';
 /* One cartographic component for the homepage, the compact globe on an article
    page, and the navigation overlay: all three call createGlobe(). */
 
+/* Altitude is measured in globe radii above the surface. 0.02 is ~130 km up:
+   close enough to fill the box with a few small countries, while staying above
+   the renderer's near plane (below ~0.015 the polygons disappear). 8 pulls
+   far back for a whole-world view. */
+const MIN_ALTITUDE = 0.02;
+const MAX_ALTITUDE = 8;
 const STYLE = {
   ocean: '#f8f6f1',
   land: '#d8d4cb',
@@ -42,7 +48,7 @@ function loadLibrary() {
 
 function loadGeography() {
   if (!geographyPromise) {
-    geographyPromise = getJSON('static/data/countries-110m.geojson');
+    geographyPromise = getJSON('static/data/countries-50m.geojson');
   }
   return geographyPromise;
 }
@@ -92,6 +98,32 @@ export async function createGlobe(host, options = {}) {
       .polygonAltitude((feature) => (feature === active ? 0.013 : 0.006));
   }
 
+  /* Buttons use their own target so rapid presses still compound: the
+     pointOfView getter reports the in-flight tween, not its destination. */
+  let targetAltitude = Math.max(
+    MIN_ALTITUDE,
+    Math.min(MAX_ALTITUDE, pointOfView.altitude ?? 1.3),
+  );
+  let zoomReadout = null;
+  let zoomIn = null;
+  let zoomOut = null;
+
+  function updateZoomUI(level) {
+    if (!zoomReadout) return;
+    zoomReadout.textContent = `${Math.round(level * 100)}%`;
+    zoomIn.disabled = targetAltitude <= MIN_ALTITUDE + 0.0001;
+    zoomOut.disabled = targetAltitude >= MAX_ALTITUDE - 0.0001;
+  }
+
+  function moveTo(altitude) {
+    targetAltitude = Math.max(MIN_ALTITUDE, Math.min(MAX_ALTITUDE, altitude));
+    world.pointOfView(
+      { ...world.pointOfView(), altitude: targetAltitude },
+      320,
+    );
+    updateZoomUI(targetAltitude);
+  }
+
   world
     .backgroundColor('rgba(255, 255, 255, 0)')
     .showAtmosphere(false)
@@ -113,7 +145,21 @@ export async function createGlobe(host, options = {}) {
       const country = matchCountry(feature, countries);
       if (country) onSelect(country);
     })
-    .pointOfView(pointOfView, 0);
+    .onZoom(({ altitude }) => {
+      updateZoomUI(altitude ?? targetAltitude);
+      /* globe.gl retunes its controls on every change; keep our speed. */
+      const c = world.controls();
+      if (c) {
+        c.rotateSpeed = 0.55 * (altitude ?? targetAltitude);
+        c.zoomSpeed = 1.3;
+      }
+    });
+
+  const initialAltitude = Math.max(
+    MIN_ALTITUDE,
+    Math.min(MAX_ALTITUDE, pointOfView.altitude ?? 1.3),
+  );
+  world.pointOfView({ ...pointOfView, altitude: initialAltitude }, 0);
 
   paint();
 
@@ -128,16 +174,47 @@ export async function createGlobe(host, options = {}) {
 
   const controls = world.controls();
   if (controls) {
-    controls.enableZoom = false;
+    controls.enableZoom = interactive;
     controls.enablePan = false;
     controls.autoRotate = false;
+    controls.zoomSpeed = 1.3;
     controls.rotateSpeed = 0.55;
+    if ('zoomToCursor' in controls) controls.zoomToCursor = true;
     if ('enableDamping' in controls) {
       controls.enableDamping = true;
       controls.dampingFactor = 0.11;
     }
     controls.minPolarAngle = 0.28;
     controls.maxPolarAngle = Math.PI - 0.28;
+  }
+
+  if (interactive) {
+    const zoom = el('div', {
+      class: 'ct-globe-zoom',
+      role: 'group',
+      'aria-label': 'Globe zoom',
+    });
+    zoomOut = el('button', {
+      class: 'ct-globe-zoom-btn',
+      type: 'button',
+      text: '−',
+      'aria-label': 'Zoom out',
+      title: 'Zoom out',
+    });
+    zoomIn = el('button', {
+      class: 'ct-globe-zoom-btn',
+      type: 'button',
+      text: '+',
+      'aria-label': 'Zoom in',
+      title: 'Zoom in',
+    });
+    zoomReadout = el('span', { class: 'ct-globe-zoom-level', 'aria-hidden': 'true' });
+
+    zoomOut.addEventListener('click', () => moveTo(targetAltitude * 1.5));
+    zoomIn.addEventListener('click', () => moveTo(targetAltitude / 1.5));
+    zoom.append(zoomOut, zoomReadout, zoomIn);
+    host.append(zoom);
+    updateZoomUI(targetAltitude);
   }
 
   function resize() {
@@ -162,7 +239,11 @@ export async function createGlobe(host, options = {}) {
     world,
     resize,
     setPointOfView(next, duration = 700) {
-      world.pointOfView(next, duration);
+      const altitude = Math.max(
+        MIN_ALTITUDE,
+        Math.min(MAX_ALTITUDE, next.altitude ?? 1.3),
+      );
+      world.pointOfView({ ...next, altitude }, duration);
     },
   };
 }
@@ -234,7 +315,7 @@ export async function mountArticleAtlas(country, countries) {
     globeHost = el('div', {
       class: 'ct-overlay-globe',
       role: 'group',
-      'aria-label': 'Globe. Hover a country to read its name and click to open its entry.',
+      'aria-label': 'Globe. Drag to rotate, scroll or pinch to zoom. Hover a country to read its name and click to open its entry.',
     });
 
     const searchHost = el('div', { class: 'ct-overlay-search' });

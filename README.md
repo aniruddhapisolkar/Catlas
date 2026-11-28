@@ -23,7 +23,7 @@ static/js/gallery.js         the fanned 4:3 gallery
 static/js/field.js           the pixel meadow, the cat, and its behaviour
 static/js/countries.js       country lookup shared by the three above
 static/js/util.js            small helpers (paths, DOM, prefers-reduced-motion)
-static/data/*.geojson        Natural Earth country boundaries for the globe
+static/data/*.geojson        Natural Earth country boundaries (50m, includes microstates)
 static/data/countries.json   generated search index (do not edit by hand)
 static/vendor/globe.gl.min.js  the globe renderer (unpkg, v2.46.2)
 static/images/<slug>/        eight 4:3 images per country
@@ -108,9 +108,10 @@ are derived from `import.meta.url`, so they follow the site wherever it lives.
 ## Assets and credits
 
 - [globe.gl](https://github.com/vasturiano/globe.gl) by Vasco Asturiano, MIT.
-- Country boundaries: [Natural Earth](https://www.naturalearthdata.com) 110m
-  admin-0 countries, public domain. The 50m set drops in without code changes if
-  more detail is ever needed.
+- Country boundaries: [Natural Earth](https://www.naturalearthdata.com) 50m
+  admin-0 countries, public domain, including microstates such as Monaco and
+  Vatican. Zoom reaches ~130 km above the surface; scroll, pinch, or use the
+  +/− buttons.
 - JetBrains Mono is self-hosted by leafpress under the SIL Open Font License.
 - The meadow, the cat, and the bed are drawn pixel by pixel in
   `static/js/field.js`. Images and flags in `static/` are placeholders until the

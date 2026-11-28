@@ -381,6 +381,54 @@ body:has(.ct-home) .lp-footer {
   cursor: pointer;
 }
 
+/* Zoom controls sit over the globe canvas; the canvas keeps the pointer for
+   drag and wheel, so only the buttons themselves are interactive. */
+.ct-globe-zoom {
+  position: absolute;
+  right: clamp(2px, 2vw, 14px);
+  bottom: clamp(20px, 5vh, 40px);
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid var(--ct-line);
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.88);
+}
+
+.ct-globe-zoom-btn {
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 0;
+  border-radius: 2px;
+  background: none;
+  font-family: var(--ct-font);
+  font-size: 15px;
+  line-height: 1;
+  color: var(--ct-ink-soft);
+  cursor: pointer;
+}
+
+.ct-globe-zoom-btn:hover:not(:disabled) {
+  background: var(--ct-selection);
+  color: var(--ct-ink);
+}
+
+.ct-globe-zoom-btn:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.ct-globe-zoom-level {
+  min-width: 38px;
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  text-align: center;
+  color: var(--ct-ink-mute);
+}
+
 /* globe.gl sizes the canvas bitmap in device pixels; the CSS box must be the
    container's size, or the sphere renders at bitmap scale. Absolute
    positioning also keeps the canvas from feeding back into the box size. */
