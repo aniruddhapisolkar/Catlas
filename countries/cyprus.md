@@ -72,4 +72,6 @@ Easter, Kataklysmos, the Limassol wine festival and Bayram mark the year. Footba
 
 <script type="module" src="../../static/js/catlas.js"></script> Housing is mostly low-rise, with whitewashed houses, balconies and flat roofs in the villages, and apartment blocks in the cities. Many families own land outside town and return for harvests or weekends. The north has a smaller tourism sector, with Kyrenia's harbour and the Karpas beaches, and a more rural economy. Greek Cypriot and Turkish Cypriot families often have relatives on the other side, and crossings at the Green Line are part of ordinary life.
 
+<script type="module" src="../../static/js/catlas.js"></script> The island's beaches and mountain villages attract walkers and divers.
+
 <script type="module" src="../../static/js/catlas.js"></script>
