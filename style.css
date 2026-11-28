@@ -444,26 +444,6 @@ body:has(.ct-home) .lp-footer {
   color: var(--ct-ink-mute);
 }
 
-/* Small countries get a real, enlarged land silhouette in screen space. The
-   canvas still owns pointer events so dragging works anywhere on the globe. */
-.ct-globe-marks {
-  position: absolute;
-  inset: 0;
-  overflow: hidden;
-  pointer-events: none;
-}
-
-.ct-globe-mark {
-  fill: #b8b2a5;
-  stroke: #ffffff;
-  stroke-width: 1.2;
-}
-
-.ct-globe-mark.is-active {
-  fill: #8d867a;
-  stroke: #6c665c;
-}
-
 /* globe.gl sizes the canvas bitmap in device pixels; the CSS box must be the
    container's size, or the sphere renders at bitmap scale. Absolute
    positioning also keeps the canvas from feeding back into the box size. */
@@ -482,8 +462,7 @@ body:has(.ct-home) .lp-footer {
    canvas turns the map into a vignette instead of a cut-off rectangle. The fade
    only starts outside the globe's own limb, so the sphere is never dimmed. */
 .ct-globe canvas,
-.ct-overlay-globe canvas,
-.ct-globe-marks {
+.ct-overlay-globe canvas {
   -webkit-mask-image: radial-gradient(
     circle closest-side at 50% 50%,
     #000 88%,

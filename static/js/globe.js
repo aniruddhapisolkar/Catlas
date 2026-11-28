@@ -7,8 +7,7 @@ import {
 } from './countries.js';
 import { mountSearch } from './search.js';
 import {
-  MIN_SURFACE_SIZE, microstateFootprints, projectFootprint, footprintTransform,
-  clusterDiameter, nearestFootprint,
+  MAX_ASSIST_ALTITUDE, microstateFootprints, projectFootprint, canAssist, nearestFootprint,
 } from './microstates.js';
 import {
   LAND_ALTITUDE, LAND_RESOLUTION, buildSurface, collectPolygonParts,
@@ -38,8 +37,6 @@ const STYLE = {
   border: '#ffffff',
   borderHover: '#6c665c',
 };
-
-const SVG_NS = 'http://www.w3.org/2000/svg';
 
 let libraryPromise = null;
 let geographyPromise = null;
@@ -94,92 +91,53 @@ function zoomSpeed(altitude) {
   return Math.min(2.4, Math.max(0.05, Math.log(ratio) / Math.log(0.95)));
 }
 
-/* Exaggerated land silhouettes for small sovereign countries. Draw the actual
-   outline on the projected globe, with a usable minimum screen-space area.
-   Once zoom makes the geographic polygon readable, use its true outline. */
-function mountMarks(host, world, features) {
+/* Invisible close-up selection margins; the globe always draws the true
+   country polygons at their natural size, including all microstates. */
+function mountTargets(host, world, features) {
   if (typeof world.getScreenCoords !== 'function') return null;
 
   const markers = microstateFootprints(features);
   if (!markers.length) return null;
 
-  const svg = document.createElementNS(SVG_NS, 'svg');
-  svg.setAttribute('class', 'ct-globe-marks');
-  svg.setAttribute('aria-hidden', 'true');
-  svg.setAttribute('focusable', 'false');
-  host.append(svg);
-
-  const nodes = markers.map((marker) => {
-    const path = document.createElementNS(SVG_NS, 'path');
-    path.setAttribute('class', 'ct-globe-mark');
-    path.setAttribute('d', marker.path);
-    path.setAttribute('fill-rule', 'evenodd');
-    path.setAttribute('vector-effect', 'non-scaling-stroke');
-    path.style.display = 'none';
-    svg.append(path);
-    return { marker, feature: marker.feature, path, shown: false, visible: false, x: 0, y: 0 };
-  });
-
-  const byFeature = new Map(nodes.map(node => [node.feature, node]));
-  let highlighted = null;
+  const nodes = markers.map(marker => ({
+    marker, feature: marker.feature, enabled: false, x: 0, y: 0,
+  }));
   let frame = 0;
   const radius = world.getGlobeRadius() * (1 + LAND_ALTITUDE);
   const positions = new Map(nodes.map(node => [
     node, world.getCoords(node.marker.lat, node.marker.lng, LAND_ALTITUDE),
   ]));
 
-  function showPath(node, visible) {
-    if (visible === node.visible) return;
-    node.visible = visible;
-    node.path.style.display = visible ? '' : 'none';
-  }
-
   function update() {
     frame = 0;
+    for (const node of nodes) node.enabled = false;
     const rect = host.getBoundingClientRect();
     if (!rect.width || !rect.height) return;
-    svg.setAttribute('width', String(Math.round(rect.width)));
-    svg.setAttribute('height', String(Math.round(rect.height)));
 
     const camera = world.camera();
     camera.updateMatrixWorld();
     const eye = camera.position;
     const horizon = radius * radius;
     const distance = eye.length();
+    const altitude = distance / world.getGlobeRadius() - 1;
+    if (altitude > MAX_ASSIST_ALTITUDE) return;
     const facingThreshold = horizon + (distance * radius - horizon) * 0.04;
     const limb = rect.height / 2 * Math.tan(Math.asin(radius / distance)) /
       Math.tan(camera.fov * Math.PI / 360);
     const project = (lat, lng) => world.getScreenCoords(lat, lng, LAND_ALTITUDE);
 
-    const projected = [];
     for (const node of nodes) {
       const position = positions.get(node);
       // A surface point is visible exactly when its normal faces the eye.
       // No per-marker raycasts, and no stale visibility during a drag.
-      node.shown = false;
       if (eye.dot(position) <= facingThreshold) continue;
       const point = projectFootprint(node.marker, project);
       if (point.x < 0 || point.x > rect.width || point.y < 0 || point.y > rect.height) continue;
       if (Math.hypot(point.x - rect.width / 2, point.y - rect.height / 2) >
-          limb - MIN_SURFACE_SIZE / 2) continue;
-      if (!(point.size > 0 && point.size < MIN_SURFACE_SIZE)) continue;
+          limb - 8) continue;
+      if (!canAssist(point.size, altitude)) continue;
       Object.assign(node, point);
-      projected.push(node);
-    }
-    for (const node of projected) {
-      const diameter = clusterDiameter(node, projected);
-      // Keep the generous hit area even when a nearby country forces the
-      // visual enlargement to be smaller.
-      node.shown = true;
-      if (diameter > node.size) {
-        node.path.setAttribute('transform', footprintTransform(node, diameter));
-        showPath(node, true);
-      } else {
-        showPath(node, false);
-      }
-    }
-    for (const node of nodes) {
-      if (!node.shown) showPath(node, false);
+      node.enabled = true;
     }
   }
 
@@ -194,11 +152,6 @@ function mountMarks(host, world, features) {
     invalidate,
     pick(x, y) {
       return nearestFootprint(nodes, x, y);
-    },
-    highlight(feature) {
-      byFeature.get(highlighted)?.path.classList.remove('is-active');
-      highlighted = feature;
-      byFeature.get(highlighted)?.path.classList.add('is-active');
     },
     stop() {
       world.controls().removeEventListener('change', invalidate);
@@ -232,7 +185,7 @@ export async function createGlobe(host, options = {}) {
   let active = base;
 
   let surface = null;
-  let marks = null;
+  let targets = null;
   let dragging = false;
   function paint() {
     if (surface) {
@@ -253,7 +206,6 @@ export async function createGlobe(host, options = {}) {
     if (active === next) return false;
     active = next;
     paint();
-    marks?.highlight(active);
     const country = feature ? matchCountry(feature, countries) : null;
     host.classList.toggle('is-country', Boolean(country));
     if (onHover) onHover({ feature: feature || null, country });
@@ -433,8 +385,8 @@ export async function createGlobe(host, options = {}) {
       if (!rect.width || !rect.height) return null;
       const x = event.clientX - rect.left;
       const y = event.clientY - rect.top;
-      const enlarged = marks?.pick(x, y);
-      if (enlarged) return enlarged;
+      const assisted = targets?.pick(x, y);
+      if (assisted) return assisted;
       const position = pickGlobe(world, x, y, rect.width, rect.height);
       return position ? pick(position.lat, position.lng) : null;
     }
@@ -513,14 +465,14 @@ export async function createGlobe(host, options = {}) {
     updateZoomUI(targetAltitude);
   }
 
-  marks = interactive ? mountMarks(host, world, features) : null;
+  targets = interactive ? mountTargets(host, world, features) : null;
 
   function resize() {
     const rect = host.getBoundingClientRect();
     if (!rect.width || !rect.height) return;
     world.width(Math.round(rect.width)).height(Math.round(rect.height));
     wake();
-    if (marks) marks.invalidate();
+    if (targets) targets.invalidate();
   }
 
   resize();
