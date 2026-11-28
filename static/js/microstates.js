@@ -3,15 +3,19 @@ import { SOVEREIGN } from './sovereign.js';
 
 const MIN_READABLE_SIZE = 2.5;
 const MAX_ASSIST_SIZE = 16;
-export const MAX_ASSIST_ALTITUDE = 0.4;
+export const COUNTRY_DETAIL_ZOOM = 500;
 const MIN_HIT_RADIUS = 6;
 const MAX_EXTENT = 14;
-const DETAIL_ALTITUDE = 0.12;
-const DETAIL_EXTENT = 0.12;
-const DETAIL_SIZE = 8;
+export const DETAIL_SIZE = 8;
 
-/* Measure the actual largest land component. Only the truly tiny states
-   qualify for a close-up detail outline, made from their real geometry. */
+// Keep the visibility threshold and the displayed zoom percentage in sync,
+// regardless of the initial altitude used by a particular globe.
+export function zoomPercent(baseAltitude, altitude) {
+  return Math.round(baseAltitude / altitude * 100);
+}
+
+/* Measure the actual largest land component of small sovereign states.
+   All eligible countries have a real-outline detail available if needed. */
 export function microstateFootprints(features) {
   const footprints = [];
   for (const feature of features) {
@@ -25,11 +29,11 @@ export function microstateFootprints(features) {
     const height = box.maxLat - box.minLat;
     const extent = Math.max(width, height);
     if (!(extent > 0 && extent < MAX_EXTENT)) continue;
-    const path = extent <= DETAIL_EXTENT ? box.rings.map(ring =>
+    const path = box.rings.map(ring =>
       ring.map(([x, y], i) =>
         `${i ? 'L' : 'M'}${((x - lng) * cosLat / extent).toFixed(6)},${((lat - y) / extent).toFixed(6)}`
       ).join('') + 'Z'
-    ).join('') : null;
+    ).join('');
     footprints.push({ feature, lat, lng, cosLat, extent, width, height, path });
   }
   return footprints;
@@ -53,12 +57,12 @@ export function projectFootprint(marker, project) {
   return { x: point.x, y: point.y, size, a, b, c, d };
 }
 
-/* No enlargement at world zoom. At close zoom the smallest states can grow
-   up to 3x, but never larger than an 8px detail outline. The displayed size
-   is monotonic: it grows, plateaus briefly, then the real geometry takes over. */
-export function detailSize(marker, size, altitude) {
-  if (!marker.path || altitude > DETAIL_ALTITUDE || !(size > 0)) return size;
-  return Math.max(size, Math.min(DETAIL_SIZE, size * 3));
+/* Below 500%, preserve the true outline. At 500%, guarantee a modest
+   minimum footprint for any still-tiny country. It never shrinks on zoom:
+   the detail holds at 8px until the geographic outline outgrows it. */
+export function detailSize(marker, size, zoom) {
+  if (!marker.path || zoom < COUNTRY_DETAIL_ZOOM || !(size > 0)) return size;
+  return Math.max(size, DETAIL_SIZE);
 }
 
 export function detailTransform(marker, point, size) {
@@ -67,10 +71,9 @@ export function detailTransform(marker, point, size) {
   return `matrix(${a * factor} ${b * factor} ${c * factor} ${d * factor} ${x} ${y})`;
 }
 
-/* No artificial targets at world zoom or for subpixel countries. Once the
-   real outline is readable, give it a small, invisible selection margin. */
-export function canAssist(size, altitude) {
-  return altitude <= MAX_ASSIST_ALTITUDE &&
+/* Enable the matching selection margin at the very same 500% threshold. */
+export function canAssist(size, zoom) {
+  return zoom >= COUNTRY_DETAIL_ZOOM &&
     size >= MIN_READABLE_SIZE && size < MAX_ASSIST_SIZE;
 }
 
