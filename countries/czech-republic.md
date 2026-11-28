@@ -74,4 +74,6 @@ Christmas carp, Easter pomlázka and wine harvest festivals mark the year. Ice h
 
 <script type="module" src="../../static/js/catlas.js"></script> Weekend hiking and cross-country skiing are popular. The wine regions host harvest festivals in autumn. Prague's cafés and beer halls are part of everyday social life.
 
+<script type="module" src="../../static/js/catlas.js"></script> The country's traditional spa towns are also social and cultural centres.
+
 <script type="module" src="../../static/js/catlas.js"></script>
