@@ -5123,35 +5123,35 @@
       "flag": "static/flags/mx.svg",
       "images": [
         {
-          "src": "static/images/mexico/01.svg",
+          "src": "static/images/mexico/01.webp",
           "alt": "Mexico, image 1"
         },
         {
-          "src": "static/images/mexico/02.svg",
+          "src": "static/images/mexico/02.webp",
           "alt": "Mexico, image 2"
         },
         {
-          "src": "static/images/mexico/03.svg",
+          "src": "static/images/mexico/03.webp",
           "alt": "Mexico, image 3"
         },
         {
-          "src": "static/images/mexico/04.svg",
+          "src": "static/images/mexico/04.webp",
           "alt": "Mexico, image 4"
         },
         {
-          "src": "static/images/mexico/05.svg",
+          "src": "static/images/mexico/05.webp",
           "alt": "Mexico, image 5"
         },
         {
-          "src": "static/images/mexico/06.svg",
+          "src": "static/images/mexico/06.webp",
           "alt": "Mexico, image 6"
         },
         {
-          "src": "static/images/mexico/07.svg",
+          "src": "static/images/mexico/07.webp",
           "alt": "Mexico, image 7"
         },
         {
-          "src": "static/images/mexico/08.svg",
+          "src": "static/images/mexico/08.webp",
           "alt": "Mexico, image 8"
         }
       ]
