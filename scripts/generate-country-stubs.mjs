@@ -1,5 +1,7 @@
-import { readFile, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { normalize } from '../static/js/util.js';
 import { SOVEREIGN } from '../static/js/sovereign.js';
 
@@ -9,8 +11,9 @@ import { SOVEREIGN } from '../static/js/sovereign.js';
    by scripts/add-country-assets.mjs. */
 
 const root = new URL('../', import.meta.url);
+const rootPath = fileURLToPath(root);
 const geography = JSON.parse(await readFile(new URL('static/data/countries-50m.geojson', root)));
-const template = await readFile(new URL('countries/norway.md', root), 'utf8');
+const template = await readFile(new URL('countries/Norway/norway.md', root), 'utf8');
 const body = template.slice(template.indexOf('<div class="ct-rail"'));
 const seen = new Set(['norway']);
 let created = 0;
@@ -25,7 +28,8 @@ for (const feature of geography.features) {
     throw new Error(`Duplicate country slug: ${slug}`);
   }
   seen.add(slug);
-  const target = new URL(`countries/${slug}.md`, root);
+  const dir = join(rootPath, 'countries', name);
+  const target = join(dir, `${slug}.md`);
   if (existsSync(target)) continue;
 
   const quote = (value) => JSON.stringify(String(value));
@@ -69,6 +73,7 @@ for (const feature of geography.features) {
     .filter((line) => line !== null)
     .join('\n');
 
+  await mkdir(dir, { recursive: true });
   await writeFile(target, `${front}\n${page}`, { flag: 'wx' });
   created++;
 }

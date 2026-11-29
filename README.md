@@ -13,7 +13,7 @@ has no backend.
 ```
 index.md                     home page: the globe and the meadow
 countries/_index.md          the list of entries
-countries/<slug>.md          one skeleton entry per sovereign state (197)
+countries/<Country>/<slug>.md  one skeleton entry per sovereign state (197)
 leafpress.json               site config: fonts, chrome, output, base URL
 style.css                    the design system (tokens, chrome, layouts)
 static/js/catlas.js          entry point; mounts whatever the page needs
@@ -59,9 +59,10 @@ to report its word counts. Add `--strict` to make it fail the command instead.
 ## Filling in a country
 
 Every sovereign state already has an entry: `scripts/generate-country-stubs.mjs`
-copied `countries/norway.md`, kept its template and instructions, and left the
-facts and sections blank. Each entry is in the search field and on the globe as
-soon as it is in `static/data/countries.json`, so nothing else needs wiring.
+copied `countries/Norway/norway.md` into `countries/<Country>/`, kept its
+template and instructions, and left the facts and sections blank. Each entry is
+in the search field and on the globe as soon as it is in
+`static/data/countries.json`, so nothing else needs wiring.
 
 To add a country that is missing, or to restore a deleted skeleton:
 
@@ -99,8 +100,8 @@ The content standard the check enforces:
 | Daily Life, Food & Lifestyle | 400–500 words |
 | Total | 1,000–1,400 words |
 
-Country pages live at `countries/<slug>/`, one level under the site root, which
-is why their asset and script paths start with `../../`.
+Country pages live at `countries/<Country>/<slug>/`, two levels under the site
+root, which is why their asset and script paths start with `../../../`.
 
 ## How the parts fit together
 

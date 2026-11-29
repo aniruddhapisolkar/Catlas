@@ -37,6 +37,16 @@ function note(file, message) {
   problems.push(`${file}: ${message}`);
 }
 
+/* leafpress turns a folder name into its URL segment: letters, numbers, dots,
+   underscores and hyphens stay, each other run becomes one hyphen, and leading
+   or trailing hyphens and trailing dots are dropped. */
+function urlSegment(name) {
+  return name
+    .replace(/[^\p{L}\p{N}._-]+/gu, '-')
+    .replace(/^-+|-+$/g, '')
+    .replace(/\.+$/g, '');
+}
+
 function scalar(value) {
   let text = String(value).trim();
   if (
@@ -141,6 +151,10 @@ async function buildEntry(file) {
   const source = await readFile(join(countriesDir, file), 'utf8');
   const { data, body } = parseFrontmatter(source);
   const slug = String(data.slug || file.replace(/\.md$/, '')).trim();
+  const dir = file.includes('/') ? file.split('/')[0] : '';
+  const url = dir
+    ? `countries/${urlSegment(dir)}/${slug}/`
+    : `countries/${slug}/`;
 
   if (!data.title) note(file, 'missing `title`');
   if (!data.country) note(file, 'missing `country` (English name)');
@@ -210,7 +224,7 @@ async function buildEntry(file) {
       code: data.code ? String(data.code) : '',
       aliases: Array.isArray(data.aliases) ? data.aliases.map(String) : [],
       description: data.description ? String(data.description) : '',
-      url: `countries/${slug}/`,
+      url,
       flag: data.flag ? `static/flags/${data.flag}` : '',
       images: images.map((image, index) => ({
         src: `static/images/${slug}/${image}`,
@@ -228,9 +242,23 @@ async function main() {
     return;
   }
 
-  const files = (await readdir(countriesDir))
-    .filter((file) => file.endsWith('.md') && file !== '_index.md')
-    .sort();
+  const files = [];
+  for (const dirent of await readdir(countriesDir, { withFileTypes: true })) {
+    if (dirent.isFile()) {
+      if (dirent.name.endsWith('.md') && dirent.name !== '_index.md') {
+        files.push(dirent.name);
+      }
+      continue;
+    }
+    if (!dirent.isDirectory() || dirent.name.startsWith('_')) continue;
+    const inner = await readdir(join(countriesDir, dirent.name));
+    for (const name of inner) {
+      if (name.endsWith('.md') && name !== '_index.md') {
+        files.push(`${dirent.name}/${name}`);
+      }
+    }
+  }
+  files.sort();
 
   const entries = [];
   const reports = [];
@@ -259,7 +287,7 @@ async function main() {
       .map((section) => `${report.counts[section.title] ?? 0}`)
       .join(' + ');
     console.log(
-      `  ${report.file.padEnd(18)} images ${report.images}/${STANDARD.images}` +
+      `  ${report.file.padEnd(34)} images ${report.images}/${STANDARD.images}` +
         `   facts ${report.facts}/${STANDARD.facts.length}` +
         `   words ${report.total} (${sections})`,
     );
