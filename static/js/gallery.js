@@ -2,7 +2,8 @@ import { clamp, el, prefersReducedMotion, siteURL } from './util.js';
 
 /* The fanned gallery from component.html, rebuilt for 4:3 images: no autoplay,
    no card flipping, a tighter fan so neighbouring cards stay inside the rail.
-   Drag or swipe, click a neighbour, or use the arrow keys. */
+   Only the centred card is in focus; the rest blur and drift outward. Drag or
+   swipe, click a neighbour, or use the arrow keys. */
 
 /* Spring for the fan: soft enough that a card glides into place instead of
    snapping, critically damped so it never bounces past. */
@@ -15,6 +16,11 @@ const FAN = {
   tilt: 4.2,
   shrink: 0.13,
   minScale: 0.62,
+  /* Out-of-focus cards drift a little further out than the resting fan would
+     put them, so losing focus reads as a retreat rather than a plain fade. */
+  retreat: 0.03,
+  blur: 1.8,
+  blurMax: 5.5,
 };
 
 export function mountGallery(host, images, options = {}) {
@@ -102,10 +108,18 @@ export function mountGallery(host, images, options = {}) {
     for (let i = 0; i < cards.length; i += 1) {
       const distance = i - position;
       const absolute = Math.abs(distance);
-      const x = distance * width * FAN.spread;
+      /* Losing focus means sliding outward as well as blurring. The retreat
+         saturates at one card, so the resting fan stays inside the rail while
+         whichever direction a card leaves in gets the same push. */
+      const retreat =
+        Math.sign(distance) * Math.min(1, absolute) * width * FAN.retreat;
+      const x = distance * width * FAN.spread + retreat;
       const y = Math.pow(absolute, 1.7) * width * FAN.rise;
       const rotate = distance * FAN.tilt;
       const scale = Math.max(FAN.minScale, 1 - absolute * FAN.shrink);
+      /* The centred card is the only one in focus; sharpness falls away with
+         distance so a photo is already soft by the time it reaches the side. */
+      const blur = Math.min(FAN.blurMax, FAN.blur * Math.pow(absolute, 1.15));
       /* Neighbours stay readable much longer and fade out further from the
          centre, so the fan reads as a row of cards rather than a pulse. */
       const opacity =
@@ -117,6 +131,8 @@ export function mountGallery(host, images, options = {}) {
 
       const card = cards[i];
       card.style.transform = `translate3d(${x.toFixed(2)}px, ${y.toFixed(2)}px, 0) rotate(${rotate.toFixed(2)}deg) scale(${scale.toFixed(3)})`;
+      card.style.filter =
+        visible && blur > 0.05 ? `blur(${blur.toFixed(2)}px)` : '';
       card.style.opacity = opacity.toFixed(3);
       card.style.zIndex = String(100 - Math.round(absolute * 10));
       card.style.pointerEvents = pressable ? 'auto' : 'none';

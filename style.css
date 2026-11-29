@@ -853,6 +853,8 @@ body:has(.ct-rail) .lp-header {
 
 .ct-gallery-card:focus-visible {
   outline: none;
+  /* A card the keyboard has focused stays readable even off-centre. */
+  filter: none !important;
 }
 
 .ct-gallery-card:focus-visible .ct-gallery-frame {
@@ -876,7 +878,7 @@ body:has(.ct-rail) .lp-header {
   border: 0;
   background: none;
   transform-origin: 50% 62%;
-  will-change: transform, opacity;
+  will-change: transform, opacity, filter;
   cursor: pointer;
 }
 
@@ -1212,6 +1214,12 @@ body:has(.lp-not-found) .lp-main {
 
   .ct-gallery-track {
     width: 88%;
+  }
+
+  /* The fan bleeds past the rail by design; clip it sideways on narrow
+     screens so a card drifting out of focus cannot widen the page. */
+  .ct-rail {
+    overflow-x: clip;
   }
 
   .lp-content p,
