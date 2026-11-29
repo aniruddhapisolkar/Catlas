@@ -10,7 +10,7 @@
         "Islamic State of Afghanistan"
       ],
       "description": "An unfinished Catlas entry for Afghanistan.",
-      "url": "countries/afghanistan/",
+      "url": "countries/Afghanistan/afghanistan/",
       "flag": "static/flags/af.svg",
       "images": [
         {
@@ -56,8 +56,8 @@
       "aliases": [
         "Republic of Albania"
       ],
-      "description": "An unfinished Catlas entry for Albania.",
-      "url": "countries/albania/",
+      "description": "A western Balkan republic of rugged mountains, Adriatic and Ionian coast, with a distinct language and a long Ottoman and communist inheritance.",
+      "url": "countries/Albania/albania/",
       "flag": "static/flags/al.svg",
       "images": [
         {
@@ -104,7 +104,7 @@
         "People's Democratic Republic of Algeria"
       ],
       "description": "An unfinished Catlas entry for Algeria.",
-      "url": "countries/algeria/",
+      "url": "countries/Algeria/algeria/",
       "flag": "static/flags/dz.svg",
       "images": [
         {
@@ -150,8 +150,8 @@
       "aliases": [
         "Principality of Andorra"
       ],
-      "description": "An unfinished Catlas entry for Andorra.",
-      "url": "countries/andorra/",
+      "description": "A Pyrenean co-principality of steep valleys and high pastures, with Catalan institutions, ski tourism and a small resident population.",
+      "url": "countries/Andorra/andorra/",
       "flag": "static/flags/ad.svg",
       "images": [
         {
@@ -198,7 +198,7 @@
         "People's Republic of Angola"
       ],
       "description": "An unfinished Catlas entry for Angola.",
-      "url": "countries/angola/",
+      "url": "countries/Angola/angola/",
       "flag": "static/flags/ao.svg",
       "images": [
         {
@@ -245,7 +245,7 @@
         "Antigua and Barb."
       ],
       "description": "An island nation in the Leeward Caribbean known for its beaches, sailing, and cricket.",
-      "url": "countries/antigua-and-barbuda/",
+      "url": "countries/Antigua-and-Barbuda/antigua-and-barbuda/",
       "flag": "static/flags/ag.svg",
       "images": [
         {
@@ -292,7 +292,7 @@
         "Argentine Republic"
       ],
       "description": "An unfinished Catlas entry for Argentina.",
-      "url": "countries/argentina/",
+      "url": "countries/Argentina/argentina/",
       "flag": "static/flags/ar.svg",
       "images": [
         {
@@ -338,8 +338,8 @@
       "aliases": [
         "Republic of Armenia"
       ],
-      "description": "An unfinished Catlas entry for Armenia.",
-      "url": "countries/armenia/",
+      "description": "A landlocked republic on the Armenian Highland, with an ancient church, its own alphabet and a diaspora larger than the population at home.",
+      "url": "countries/Armenia/armenia/",
       "flag": "static/flags/am.svg",
       "images": [
         {
@@ -386,7 +386,7 @@
         "Commonwealth of Australia"
       ],
       "description": "An unfinished Catlas entry for Australia.",
-      "url": "countries/australia/",
+      "url": "countries/Australia/australia/",
       "flag": "static/flags/au.svg",
       "images": [
         {
@@ -432,8 +432,8 @@
       "aliases": [
         "Republic of Austria"
       ],
-      "description": "An unfinished Catlas entry for Austria.",
-      "url": "countries/austria/",
+      "description": "A landlocked Alpine republic of Vienna, the Danube and the eastern Alps, with a Habsburg imperial legacy and a neutral postwar state.",
+      "url": "countries/Austria/austria/",
       "flag": "static/flags/at.svg",
       "images": [
         {
@@ -479,8 +479,8 @@
       "aliases": [
         "Republic of Azerbaijan"
       ],
-      "description": "An unfinished Catlas entry for Azerbaijan.",
-      "url": "countries/azerbaijan/",
+      "description": "A Caspian republic of oil, Caucasus mountains and the Kura plain, with a Turkic language, Shia heritage and a fast-changing capital.",
+      "url": "countries/Azerbaijan/azerbaijan/",
       "flag": "static/flags/az.svg",
       "images": [
         {
@@ -528,7 +528,7 @@
         "Commonwealth of the Bahamas"
       ],
       "description": "An archipelagic nation in the Atlantic, stretching from Florida to Hispaniola.",
-      "url": "countries/bahamas/",
+      "url": "countries/Bahamas/bahamas/",
       "flag": "static/flags/bs.svg",
       "images": [
         {
@@ -575,7 +575,7 @@
         "Kingdom of Bahrain"
       ],
       "description": "An unfinished Catlas entry for Bahrain.",
-      "url": "countries/bahrain/",
+      "url": "countries/Bahrain/bahrain/",
       "flag": "static/flags/bh.svg",
       "images": [
         {
@@ -622,7 +622,7 @@
         "People's Republic of Bangladesh"
       ],
       "description": "An unfinished Catlas entry for Bangladesh.",
-      "url": "countries/bangladesh/",
+      "url": "countries/Bangladesh/bangladesh/",
       "flag": "static/flags/bd.svg",
       "images": [
         {
@@ -667,7 +667,7 @@
       "code": "BB",
       "aliases": [],
       "description": "The easternmost Caribbean island, known for its coral limestone, cricket, and Crop Over.",
-      "url": "countries/barbados/",
+      "url": "countries/Barbados/barbados/",
       "flag": "static/flags/bb.svg",
       "images": [
         {
@@ -713,8 +713,8 @@
       "aliases": [
         "Republic of Belarus"
       ],
-      "description": "An unfinished Catlas entry for Belarus.",
-      "url": "countries/belarus/",
+      "description": "A flat, forested eastern European state of marshes and lakes, with a Soviet-era economy and a contested history between Poland and Russia.",
+      "url": "countries/Belarus/belarus/",
       "flag": "static/flags/by.svg",
       "images": [
         {
@@ -760,8 +760,8 @@
       "aliases": [
         "Kingdom of Belgium"
       ],
-      "description": "An unfinished Catlas entry for Belgium.",
-      "url": "countries/belgium/",
+      "description": "A densely urban western European kingdom of Flanders, Wallonia and Brussels, with a federal system built on language communities.",
+      "url": "countries/Belgium/belgium/",
       "flag": "static/flags/be.svg",
       "images": [
         {
@@ -806,7 +806,7 @@
       "code": "BZ",
       "aliases": [],
       "description": "Central America's only English-speaking country, home to the barrier reef and Maya heritage.",
-      "url": "countries/belize/",
+      "url": "countries/Belize/belize/",
       "flag": "static/flags/bz.svg",
       "images": [
         {
@@ -853,7 +853,7 @@
         "Republic of Benin"
       ],
       "description": "An unfinished Catlas entry for Benin.",
-      "url": "countries/benin/",
+      "url": "countries/Benin/benin/",
       "flag": "static/flags/bj.svg",
       "images": [
         {
@@ -900,7 +900,7 @@
         "Kingdom of Bhutan"
       ],
       "description": "An unfinished Catlas entry for Bhutan.",
-      "url": "countries/bhutan/",
+      "url": "countries/Bhutan/bhutan/",
       "flag": "static/flags/bt.svg",
       "images": [
         {
@@ -947,7 +947,7 @@
         "Plurinational State of Bolivia"
       ],
       "description": "An unfinished Catlas entry for Bolivia.",
-      "url": "countries/bolivia/",
+      "url": "countries/Bolivia/bolivia/",
       "flag": "static/flags/bo.svg",
       "images": [
         {
@@ -993,8 +993,8 @@
       "aliases": [
         "Bosnia and Herz."
       ],
-      "description": "An unfinished Catlas entry for Bosnia and Herzegovina.",
-      "url": "countries/bosnia-and-herzegovina/",
+      "description": "A south-eastern European state of mountains, karst and river valleys, with a complex federal structure and a rich mix of Ottoman and Habsburg heritage.",
+      "url": "countries/Bosnia-and-Herzegovina/bosnia-and-herzegovina/",
       "flag": "static/flags/ba.svg",
       "images": [
         {
@@ -1041,7 +1041,7 @@
         "Republic of Botswana"
       ],
       "description": "An unfinished Catlas entry for Botswana.",
-      "url": "countries/botswana/",
+      "url": "countries/Botswana/botswana/",
       "flag": "static/flags/bw.svg",
       "images": [
         {
@@ -1088,7 +1088,7 @@
         "Federative Republic of Brazil"
       ],
       "description": "An unfinished Catlas entry for Brazil.",
-      "url": "countries/brazil/",
+      "url": "countries/Brazil/brazil/",
       "flag": "static/flags/br.svg",
       "images": [
         {
@@ -1136,7 +1136,7 @@
         "Negara Brunei Darussalam"
       ],
       "description": "An unfinished Catlas entry for Brunei Darussalam.",
-      "url": "countries/brunei-darussalam/",
+      "url": "countries/Brunei-Darussalam/brunei-darussalam/",
       "flag": "static/flags/bn.svg",
       "images": [
         {
@@ -1182,8 +1182,8 @@
       "aliases": [
         "Republic of Bulgaria"
       ],
-      "description": "An unfinished Catlas entry for Bulgaria.",
-      "url": "countries/bulgaria/",
+      "description": "A south-eastern European republic of Danubian plains, Balkan mountains and Black Sea coast, with a strong Orthodox and Slavic heritage.",
+      "url": "countries/Bulgaria/bulgaria/",
       "flag": "static/flags/bg.svg",
       "images": [
         {
@@ -1228,7 +1228,7 @@
       "code": "BF",
       "aliases": [],
       "description": "An unfinished Catlas entry for Burkina Faso.",
-      "url": "countries/burkina-faso/",
+      "url": "countries/Burkina-Faso/burkina-faso/",
       "flag": "static/flags/bf.svg",
       "images": [
         {
@@ -1275,7 +1275,7 @@
         "Republic of Burundi"
       ],
       "description": "An unfinished Catlas entry for Burundi.",
-      "url": "countries/burundi/",
+      "url": "countries/Burundi/burundi/",
       "flag": "static/flags/bi.svg",
       "images": [
         {
@@ -1322,7 +1322,7 @@
         "Kingdom of Cambodia"
       ],
       "description": "An unfinished Catlas entry for Cambodia.",
-      "url": "countries/cambodia/",
+      "url": "countries/Cambodia/cambodia/",
       "flag": "static/flags/kh.svg",
       "images": [
         {
@@ -1369,7 +1369,7 @@
         "Republic of Cameroon"
       ],
       "description": "An unfinished Catlas entry for Cameroon.",
-      "url": "countries/cameroon/",
+      "url": "countries/Cameroon/cameroon/",
       "flag": "static/flags/cm.svg",
       "images": [
         {
@@ -1414,7 +1414,7 @@
       "code": "CA",
       "aliases": [],
       "description": "The world's second-largest country, spanning from the Atlantic to the Pacific and Arctic.",
-      "url": "countries/canada/",
+      "url": "countries/Canada/canada/",
       "flag": "static/flags/ca.svg",
       "images": [
         {
@@ -1461,7 +1461,7 @@
         "Central African Rep."
       ],
       "description": "An unfinished Catlas entry for Central African Republic.",
-      "url": "countries/central-african-republic/",
+      "url": "countries/Central-African-Republic/central-african-republic/",
       "flag": "static/flags/cf.svg",
       "images": [
         {
@@ -1508,7 +1508,7 @@
         "Republic of Chad"
       ],
       "description": "An unfinished Catlas entry for Chad.",
-      "url": "countries/chad/",
+      "url": "countries/Chad/chad/",
       "flag": "static/flags/td.svg",
       "images": [
         {
@@ -1555,7 +1555,7 @@
         "Republic of Chile"
       ],
       "description": "An unfinished Catlas entry for Chile.",
-      "url": "countries/chile/",
+      "url": "countries/Chile/chile/",
       "flag": "static/flags/cl.svg",
       "images": [
         {
@@ -1602,7 +1602,7 @@
         "People's Republic of China"
       ],
       "description": "An unfinished Catlas entry for China.",
-      "url": "countries/china/",
+      "url": "countries/China/china/",
       "flag": "static/flags/cn.svg",
       "images": [
         {
@@ -1649,7 +1649,7 @@
         "Republic of Colombia"
       ],
       "description": "An unfinished Catlas entry for Colombia.",
-      "url": "countries/colombia/",
+      "url": "countries/Colombia/colombia/",
       "flag": "static/flags/co.svg",
       "images": [
         {
@@ -1696,7 +1696,7 @@
         "Union of the Comoros"
       ],
       "description": "An unfinished Catlas entry for Comoros.",
-      "url": "countries/comoros/",
+      "url": "countries/Comoros/comoros/",
       "flag": "static/flags/km.svg",
       "images": [
         {
@@ -1743,7 +1743,7 @@
         "Republic of Costa Rica"
       ],
       "description": "A Central American nation celebrated for its biodiversity, democracy, and pura vida ethos.",
-      "url": "countries/costa-rica/",
+      "url": "countries/Costa-Rica/costa-rica/",
       "flag": "static/flags/cr.svg",
       "images": [
         {
@@ -1792,7 +1792,7 @@
         "Cote D'ivoire"
       ],
       "description": "An unfinished Catlas entry for Côte d'Ivoire.",
-      "url": "countries/cote-d-ivoire/",
+      "url": "countries/Côte-d-Ivoire/cote-d-ivoire/",
       "flag": "static/flags/ci.svg",
       "images": [
         {
@@ -1838,8 +1838,8 @@
       "aliases": [
         "Republic of Croatia"
       ],
-      "description": "An unfinished Catlas entry for Croatia.",
-      "url": "countries/croatia/",
+      "description": "A crescent-shaped Adriatic republic of plains, karst mountains and more than a thousand islands, with a strong coastal and Central European heritage.",
+      "url": "countries/Croatia/croatia/",
       "flag": "static/flags/hr.svg",
       "images": [
         {
@@ -1886,7 +1886,7 @@
         "Republic of Cuba"
       ],
       "description": "The largest Caribbean island, with a rich musical heritage and revolutionary history.",
-      "url": "countries/cuba/",
+      "url": "countries/Cuba/cuba/",
       "flag": "static/flags/cu.svg",
       "images": [
         {
@@ -1932,8 +1932,8 @@
       "aliases": [
         "Republic of Cyprus"
       ],
-      "description": "An unfinished Catlas entry for Cyprus.",
-      "url": "countries/cyprus/",
+      "description": "An eastern Mediterranean island republic divided since 1974, with a Greek and Turkish cultural heritage and a dry, mountainous interior.",
+      "url": "countries/Cyprus/cyprus/",
       "flag": "static/flags/cy.svg",
       "images": [
         {
@@ -1979,8 +1979,8 @@
       "aliases": [
         "Czechia"
       ],
-      "description": "An unfinished Catlas entry for Czech Republic.",
-      "url": "countries/czech-republic/",
+      "description": "A landlocked central European republic of the Bohemian basin and Moravian lowlands, with a strong industrial base and a deep beer and music tradition.",
+      "url": "countries/Czech-Republic/czech-republic/",
       "flag": "static/flags/cz.svg",
       "images": [
         {
@@ -2028,7 +2028,7 @@
         "Democratic People's Republic of Korea"
       ],
       "description": "An unfinished Catlas entry for Dem. Rep. Korea.",
-      "url": "countries/dem-rep-korea/",
+      "url": "countries/Dem.-Rep.-Korea/dem-rep-korea/",
       "flag": "static/flags/kp.svg",
       "images": [
         {
@@ -2075,7 +2075,7 @@
         "Dem. Rep. Congo"
       ],
       "description": "An unfinished Catlas entry for Democratic Republic of the Congo.",
-      "url": "countries/democratic-republic-of-the-congo/",
+      "url": "countries/Democratic-Republic-of-the-Congo/democratic-republic-of-the-congo/",
       "flag": "static/flags/cd.svg",
       "images": [
         {
@@ -2121,8 +2121,8 @@
       "aliases": [
         "Kingdom of Denmark"
       ],
-      "description": "An unfinished Catlas entry for Denmark.",
-      "url": "countries/denmark/",
+      "description": "A low-lying Scandinavian kingdom of peninsulas and islands, with a long maritime history and a strong welfare state.",
+      "url": "countries/Denmark/denmark/",
       "flag": "static/flags/dk.svg",
       "images": [
         {
@@ -2169,7 +2169,7 @@
         "Republic of Djibouti"
       ],
       "description": "An unfinished Catlas entry for Djibouti.",
-      "url": "countries/djibouti/",
+      "url": "countries/Djibouti/djibouti/",
       "flag": "static/flags/dj.svg",
       "images": [
         {
@@ -2216,7 +2216,7 @@
         "Commonwealth of Dominica"
       ],
       "description": "The mountainous 'Nature Island' of the Caribbean, with rainforests and hot springs.",
-      "url": "countries/dominica/",
+      "url": "countries/Dominica/dominica/",
       "flag": "static/flags/dm.svg",
       "images": [
         {
@@ -2263,7 +2263,7 @@
         "Dominican Rep."
       ],
       "description": "The eastern two-thirds of Hispaniola, known for merengue, baseball, and diverse landscapes.",
-      "url": "countries/dominican-republic/",
+      "url": "countries/Dominican-Republic/dominican-republic/",
       "flag": "static/flags/do.svg",
       "images": [
         {
@@ -2310,7 +2310,7 @@
         "Republic of Ecuador"
       ],
       "description": "An unfinished Catlas entry for Ecuador.",
-      "url": "countries/ecuador/",
+      "url": "countries/Ecuador/ecuador/",
       "flag": "static/flags/ec.svg",
       "images": [
         {
@@ -2357,7 +2357,7 @@
         "Arab Republic of Egypt"
       ],
       "description": "An unfinished Catlas entry for Egypt.",
-      "url": "countries/egypt/",
+      "url": "countries/Egypt/egypt/",
       "flag": "static/flags/eg.svg",
       "images": [
         {
@@ -2404,7 +2404,7 @@
         "Republic of El Salvador"
       ],
       "description": "Central America's smallest country, with volcanic landscapes and a resilient culture.",
-      "url": "countries/el-salvador/",
+      "url": "countries/El-Salvador/el-salvador/",
       "flag": "static/flags/sv.svg",
       "images": [
         {
@@ -2452,7 +2452,7 @@
         "Republic of Equatorial Guinea"
       ],
       "description": "An unfinished Catlas entry for Equatorial Guinea.",
-      "url": "countries/equatorial-guinea/",
+      "url": "countries/Equatorial-Guinea/equatorial-guinea/",
       "flag": "static/flags/gq.svg",
       "images": [
         {
@@ -2499,7 +2499,7 @@
         "State of Eritrea"
       ],
       "description": "An unfinished Catlas entry for Eritrea.",
-      "url": "countries/eritrea/",
+      "url": "countries/Eritrea/eritrea/",
       "flag": "static/flags/er.svg",
       "images": [
         {
@@ -2545,8 +2545,8 @@
       "aliases": [
         "Republic of Estonia"
       ],
-      "description": "An unfinished Catlas entry for Estonia.",
-      "url": "countries/estonia/",
+      "description": "The northernmost Baltic state, with forests, bogs, islands and a digital public sector built on a strong song tradition.",
+      "url": "countries/Estonia/estonia/",
       "flag": "static/flags/ee.svg",
       "images": [
         {
@@ -2593,7 +2593,7 @@
         "Federal Democratic Republic of Ethiopia"
       ],
       "description": "An unfinished Catlas entry for Ethiopia.",
-      "url": "countries/ethiopia/",
+      "url": "countries/Ethiopia/ethiopia/",
       "flag": "static/flags/et.svg",
       "images": [
         {
@@ -2640,7 +2640,7 @@
         "Micronesia"
       ],
       "description": "An unfinished Catlas entry for Federated States of Micronesia.",
-      "url": "countries/federated-states-of-micronesia/",
+      "url": "countries/Federated-States-of-Micronesia/federated-states-of-micronesia/",
       "flag": "static/flags/fm.svg",
       "images": [
         {
@@ -2687,7 +2687,7 @@
         "Republic of Fiji"
       ],
       "description": "An unfinished Catlas entry for Fiji.",
-      "url": "countries/fiji/",
+      "url": "countries/Fiji/fiji/",
       "flag": "static/flags/fj.svg",
       "images": [
         {
@@ -2733,8 +2733,8 @@
       "aliases": [
         "Republic of Finland"
       ],
-      "description": "An unfinished Catlas entry for Finland.",
-      "url": "countries/finland/",
+      "description": "A northern republic of forests and lakes, with a high-latitude climate, strong schools and a deep sauna tradition.",
+      "url": "countries/Finland/finland/",
       "flag": "static/flags/fi.svg",
       "images": [
         {
@@ -2780,8 +2780,8 @@
       "aliases": [
         "French Republic"
       ],
-      "description": "An unfinished Catlas entry for France.",
-      "url": "countries/france/",
+      "description": "A western European republic of Atlantic, Mediterranean and continental landscapes, with a strong central state and a celebrated food culture.",
+      "url": "countries/France/france/",
       "flag": "static/flags/fr.svg",
       "images": [
         {
@@ -2828,7 +2828,7 @@
         "Gabonese Republic"
       ],
       "description": "An unfinished Catlas entry for Gabon.",
-      "url": "countries/gabon/",
+      "url": "countries/Gabon/gabon/",
       "flag": "static/flags/ga.svg",
       "images": [
         {
@@ -2872,8 +2872,8 @@
       "native": "საქართველო",
       "code": "GE",
       "aliases": [],
-      "description": "An unfinished Catlas entry for Georgia.",
-      "url": "countries/georgia/",
+      "description": "A South Caucasus republic of high mountains, Black Sea coast and a long wine tradition, with a distinctive alphabet and Orthodox culture.",
+      "url": "countries/Georgia/georgia/",
       "flag": "static/flags/ge.svg",
       "images": [
         {
@@ -2919,8 +2919,8 @@
       "aliases": [
         "Federal Republic of Germany"
       ],
-      "description": "An unfinished Catlas entry for Germany.",
-      "url": "countries/germany/",
+      "description": "A central European federal republic of plains, uplands and Alps, with a strong industrial economy and a federal political system.",
+      "url": "countries/Germany/germany/",
       "flag": "static/flags/de.svg",
       "images": [
         {
@@ -2967,7 +2967,7 @@
         "Republic of Ghana"
       ],
       "description": "An unfinished Catlas entry for Ghana.",
-      "url": "countries/ghana/",
+      "url": "countries/Ghana/ghana/",
       "flag": "static/flags/gh.svg",
       "images": [
         {
@@ -3013,8 +3013,8 @@
       "aliases": [
         "Hellenic Republic"
       ],
-      "description": "An unfinished Catlas entry for Greece.",
-      "url": "countries/greece/",
+      "description": "A Mediterranean republic of peninsulas and islands, with a classical inheritance, an Orthodox church and an economy split between tourism, shipping and farming.",
+      "url": "countries/Greece/greece/",
       "flag": "static/flags/gr.svg",
       "images": [
         {
@@ -3059,7 +3059,7 @@
       "code": "GD",
       "aliases": [],
       "description": "The 'Spice Isle' of the Caribbean, known for nutmeg, beaches, and Carnival.",
-      "url": "countries/grenada/",
+      "url": "countries/Grenada/grenada/",
       "flag": "static/flags/gd.svg",
       "images": [
         {
@@ -3106,7 +3106,7 @@
         "Republic of Guatemala"
       ],
       "description": "Central America's most populous country, with a deep Maya heritage and volcanic highlands.",
-      "url": "countries/guatemala/",
+      "url": "countries/Guatemala/guatemala/",
       "flag": "static/flags/gt.svg",
       "images": [
         {
@@ -3153,7 +3153,7 @@
         "Republic of Guinea"
       ],
       "description": "An unfinished Catlas entry for Guinea.",
-      "url": "countries/guinea/",
+      "url": "countries/Guinea/guinea/",
       "flag": "static/flags/gn.svg",
       "images": [
         {
@@ -3200,7 +3200,7 @@
         "Republic of Guinea-Bissau"
       ],
       "description": "An unfinished Catlas entry for Guinea-Bissau.",
-      "url": "countries/guinea-bissau/",
+      "url": "countries/Guinea-Bissau/guinea-bissau/",
       "flag": "static/flags/gw.svg",
       "images": [
         {
@@ -3247,7 +3247,7 @@
         "Co-operative Republic of Guyana"
       ],
       "description": "An unfinished Catlas entry for Guyana.",
-      "url": "countries/guyana/",
+      "url": "countries/Guyana/guyana/",
       "flag": "static/flags/gy.svg",
       "images": [
         {
@@ -3294,7 +3294,7 @@
         "Republic of Haiti"
       ],
       "description": "The first independent black republic, sharing Hispaniola with the Dominican Republic.",
-      "url": "countries/haiti/",
+      "url": "countries/Haiti/haiti/",
       "flag": "static/flags/ht.svg",
       "images": [
         {
@@ -3341,7 +3341,7 @@
         "Republic of Honduras"
       ],
       "description": "A Central American country with Maya ruins, Caribbean coast, and mountainous interior.",
-      "url": "countries/honduras/",
+      "url": "countries/Honduras/honduras/",
       "flag": "static/flags/hn.svg",
       "images": [
         {
@@ -3387,8 +3387,8 @@
       "aliases": [
         "Republic of Hungary"
       ],
-      "description": "An unfinished Catlas entry for Hungary.",
-      "url": "countries/hungary/",
+      "description": "A landlocked central European state on the Danube and the Great Plain, with a Finno-Ugric language and a history shaped by empire and revolution.",
+      "url": "countries/Hungary/hungary/",
       "flag": "static/flags/hu.svg",
       "images": [
         {
@@ -3434,8 +3434,8 @@
       "aliases": [
         "Republic of Iceland"
       ],
-      "description": "An unfinished Catlas entry for Iceland.",
-      "url": "countries/iceland/",
+      "description": "A volcanic North Atlantic island of glaciers, geysers and fjords, with a Norse parliament, a fishing economy and a small, literary population.",
+      "url": "countries/Iceland/iceland/",
       "flag": "static/flags/is.svg",
       "images": [
         {
@@ -3482,7 +3482,7 @@
         "Republic of India"
       ],
       "description": "An unfinished Catlas entry for India.",
-      "url": "countries/india/",
+      "url": "countries/India/india/",
       "flag": "static/flags/in.svg",
       "images": [
         {
@@ -3529,7 +3529,7 @@
         "Republic of Indonesia"
       ],
       "description": "An unfinished Catlas entry for Indonesia.",
-      "url": "countries/indonesia/",
+      "url": "countries/Indonesia/indonesia/",
       "flag": "static/flags/id.svg",
       "images": [
         {
@@ -3576,7 +3576,7 @@
         "Islamic Republic of Iran"
       ],
       "description": "An unfinished Catlas entry for Iran.",
-      "url": "countries/iran/",
+      "url": "countries/Iran/iran/",
       "flag": "static/flags/ir.svg",
       "images": [
         {
@@ -3623,7 +3623,7 @@
         "Republic of Iraq"
       ],
       "description": "An unfinished Catlas entry for Iraq.",
-      "url": "countries/iraq/",
+      "url": "countries/Iraq/iraq/",
       "flag": "static/flags/iq.svg",
       "images": [
         {
@@ -3667,8 +3667,8 @@
       "native": "Éire",
       "code": "IE",
       "aliases": [],
-      "description": "An unfinished Catlas entry for Ireland.",
-      "url": "countries/ireland/",
+      "description": "An Atlantic island republic of green lowlands and cliffs, with a Gaelic heritage, a literature in English and an outward-looking economy.",
+      "url": "countries/Ireland/ireland/",
       "flag": "static/flags/ie.svg",
       "images": [
         {
@@ -3715,7 +3715,7 @@
         "State of Israel"
       ],
       "description": "An unfinished Catlas entry for Israel.",
-      "url": "countries/israel/",
+      "url": "countries/Israel/israel/",
       "flag": "static/flags/il.svg",
       "images": [
         {
@@ -3761,8 +3761,8 @@
       "aliases": [
         "Italian Republic"
       ],
-      "description": "An unfinished Catlas entry for Italy.",
-      "url": "countries/italy/",
+      "description": "A Mediterranean peninsula of Alps and Apennines, with Roman ruins, Renaissance cities and a strong regional divide between north and south.",
+      "url": "countries/Italy/italy/",
       "flag": "static/flags/it.svg",
       "images": [
         {
@@ -3807,7 +3807,7 @@
       "code": "JM",
       "aliases": [],
       "description": "A Caribbean island famed for reggae, athletics, and a vibrant Afro-Caribbean culture.",
-      "url": "countries/jamaica/",
+      "url": "countries/Jamaica/jamaica/",
       "flag": "static/flags/jm.svg",
       "images": [
         {
@@ -3852,7 +3852,7 @@
       "code": "JP",
       "aliases": [],
       "description": "An unfinished Catlas entry for Japan.",
-      "url": "countries/japan/",
+      "url": "countries/Japan/japan/",
       "flag": "static/flags/jp.svg",
       "images": [
         {
@@ -3899,7 +3899,7 @@
         "Hashemite Kingdom of Jordan"
       ],
       "description": "An unfinished Catlas entry for Jordan.",
-      "url": "countries/jordan/",
+      "url": "countries/Jordan/jordan/",
       "flag": "static/flags/jo.svg",
       "images": [
         {
@@ -3946,7 +3946,7 @@
         "Republic of Kazakhstan"
       ],
       "description": "An unfinished Catlas entry for Kazakhstan.",
-      "url": "countries/kazakhstan/",
+      "url": "countries/Kazakhstan/kazakhstan/",
       "flag": "static/flags/kz.svg",
       "images": [
         {
@@ -3993,7 +3993,7 @@
         "Republic of Kenya"
       ],
       "description": "An unfinished Catlas entry for Kenya.",
-      "url": "countries/kenya/",
+      "url": "countries/Kenya/kenya/",
       "flag": "static/flags/ke.svg",
       "images": [
         {
@@ -4040,7 +4040,7 @@
         "eSwatini"
       ],
       "description": "An unfinished Catlas entry for Kingdom of eSwatini.",
-      "url": "countries/kingdom-of-eswatini/",
+      "url": "countries/Kingdom-of-eSwatini/kingdom-of-eswatini/",
       "flag": "static/flags/sz.svg",
       "images": [
         {
@@ -4087,7 +4087,7 @@
         "Republic of Kiribati"
       ],
       "description": "An unfinished Catlas entry for Kiribati.",
-      "url": "countries/kiribati/",
+      "url": "countries/Kiribati/kiribati/",
       "flag": "static/flags/ki.svg",
       "images": [
         {
@@ -4133,8 +4133,8 @@
       "aliases": [
         "Republic of Kosovo"
       ],
-      "description": "An unfinished Catlas entry for Kosovo.",
-      "url": "countries/kosovo/",
+      "description": "A landlocked Balkan republic of two plains and high mountains, with a young population, a disputed status and a large diaspora.",
+      "url": "countries/Kosovo/kosovo/",
       "flag": "static/flags/xk.svg",
       "images": [
         {
@@ -4181,7 +4181,7 @@
         "State of Kuwait"
       ],
       "description": "An unfinished Catlas entry for Kuwait.",
-      "url": "countries/kuwait/",
+      "url": "countries/Kuwait/kuwait/",
       "flag": "static/flags/kw.svg",
       "images": [
         {
@@ -4228,7 +4228,7 @@
         "Kyrgyz Republic"
       ],
       "description": "An unfinished Catlas entry for Kyrgyzstan.",
-      "url": "countries/kyrgyzstan/",
+      "url": "countries/Kyrgyzstan/kyrgyzstan/",
       "flag": "static/flags/kg.svg",
       "images": [
         {
@@ -4276,7 +4276,7 @@
         "Lao People's Democratic Republic"
       ],
       "description": "An unfinished Catlas entry for Lao PDR.",
-      "url": "countries/lao-pdr/",
+      "url": "countries/Lao-PDR/lao-pdr/",
       "flag": "static/flags/la.svg",
       "images": [
         {
@@ -4322,8 +4322,8 @@
       "aliases": [
         "Republic of Latvia"
       ],
-      "description": "An unfinished Catlas entry for Latvia.",
-      "url": "countries/latvia/",
+      "description": "A Baltic state of forests, rivers and a long coastline, with a frontier history and a large Russian-speaking minority.",
+      "url": "countries/Latvia/latvia/",
       "flag": "static/flags/lv.svg",
       "images": [
         {
@@ -4370,7 +4370,7 @@
         "Lebanese Republic"
       ],
       "description": "An unfinished Catlas entry for Lebanon.",
-      "url": "countries/lebanon/",
+      "url": "countries/Lebanon/lebanon/",
       "flag": "static/flags/lb.svg",
       "images": [
         {
@@ -4417,7 +4417,7 @@
         "Kingdom of Lesotho"
       ],
       "description": "An unfinished Catlas entry for Lesotho.",
-      "url": "countries/lesotho/",
+      "url": "countries/Lesotho/lesotho/",
       "flag": "static/flags/ls.svg",
       "images": [
         {
@@ -4464,7 +4464,7 @@
         "Republic of Liberia"
       ],
       "description": "An unfinished Catlas entry for Liberia.",
-      "url": "countries/liberia/",
+      "url": "countries/Liberia/liberia/",
       "flag": "static/flags/lr.svg",
       "images": [
         {
@@ -4509,7 +4509,7 @@
       "code": "LY",
       "aliases": [],
       "description": "An unfinished Catlas entry for Libya.",
-      "url": "countries/libya/",
+      "url": "countries/Libya/libya/",
       "flag": "static/flags/ly.svg",
       "images": [
         {
@@ -4555,8 +4555,8 @@
       "aliases": [
         "Principality of Liechtenstein"
       ],
-      "description": "An unfinished Catlas entry for Liechtenstein.",
-      "url": "countries/liechtenstein/",
+      "description": "A tiny Alpine principality between Switzerland and Austria, with a reigning prince, a finance economy and eleven mountain municipalities.",
+      "url": "countries/Liechtenstein/liechtenstein/",
       "flag": "static/flags/li.svg",
       "images": [
         {
@@ -4602,8 +4602,8 @@
       "aliases": [
         "Republic of Lithuania"
       ],
-      "description": "An unfinished Catlas entry for Lithuania.",
-      "url": "countries/lithuania/",
+      "description": "A Baltic state of lowland forests and lakes, with a Grand Duchy heritage, a Catholic culture and one of Europe's oldest languages.",
+      "url": "countries/Lithuania/lithuania/",
       "flag": "static/flags/lt.svg",
       "images": [
         {
@@ -4649,8 +4649,8 @@
       "aliases": [
         "Grand Duchy of Luxembourg"
       ],
-      "description": "An unfinished Catlas entry for Luxembourg.",
-      "url": "countries/luxembourg/",
+      "description": "A small landlocked grand duchy between France, Germany and Belgium, with a banking economy and three official languages.",
+      "url": "countries/Luxembourg/luxembourg/",
       "flag": "static/flags/lu.svg",
       "images": [
         {
@@ -4697,7 +4697,7 @@
         "Republic of Madagascar"
       ],
       "description": "An unfinished Catlas entry for Madagascar.",
-      "url": "countries/madagascar/",
+      "url": "countries/Madagascar/madagascar/",
       "flag": "static/flags/mg.svg",
       "images": [
         {
@@ -4744,7 +4744,7 @@
         "Republic of Malawi"
       ],
       "description": "An unfinished Catlas entry for Malawi.",
-      "url": "countries/malawi/",
+      "url": "countries/Malawi/malawi/",
       "flag": "static/flags/mw.svg",
       "images": [
         {
@@ -4789,7 +4789,7 @@
       "code": "MY",
       "aliases": [],
       "description": "An unfinished Catlas entry for Malaysia.",
-      "url": "countries/malaysia/",
+      "url": "countries/Malaysia/malaysia/",
       "flag": "static/flags/my.svg",
       "images": [
         {
@@ -4836,7 +4836,7 @@
         "Republic of Maldives"
       ],
       "description": "An unfinished Catlas entry for Maldives.",
-      "url": "countries/maldives/",
+      "url": "countries/Maldives/maldives/",
       "flag": "static/flags/mv.svg",
       "images": [
         {
@@ -4883,7 +4883,7 @@
         "Republic of Mali"
       ],
       "description": "An unfinished Catlas entry for Mali.",
-      "url": "countries/mali/",
+      "url": "countries/Mali/mali/",
       "flag": "static/flags/ml.svg",
       "images": [
         {
@@ -4929,8 +4929,8 @@
       "aliases": [
         "Republic of Malta"
       ],
-      "description": "An unfinished Catlas entry for Malta.",
-      "url": "countries/malta/",
+      "description": "A Mediterranean archipelago of limestone islands, with megalithic temples, a Semitic language and one of the world's densest populations.",
+      "url": "countries/Malta/malta/",
       "flag": "static/flags/mt.svg",
       "images": [
         {
@@ -4978,7 +4978,7 @@
         "Republic of the Marshall Islands"
       ],
       "description": "An unfinished Catlas entry for Marshall Islands.",
-      "url": "countries/marshall-islands/",
+      "url": "countries/Marshall-Islands/marshall-islands/",
       "flag": "static/flags/mh.svg",
       "images": [
         {
@@ -5025,7 +5025,7 @@
         "Islamic Republic of Mauritania"
       ],
       "description": "An unfinished Catlas entry for Mauritania.",
-      "url": "countries/mauritania/",
+      "url": "countries/Mauritania/mauritania/",
       "flag": "static/flags/mr.svg",
       "images": [
         {
@@ -5072,7 +5072,7 @@
         "Republic of Mauritius"
       ],
       "description": "An unfinished Catlas entry for Mauritius.",
-      "url": "countries/mauritius/",
+      "url": "countries/Mauritius/mauritius/",
       "flag": "static/flags/mu.svg",
       "images": [
         {
@@ -5119,7 +5119,7 @@
         "United Mexican States"
       ],
       "description": "A vast and diverse country bridging North and Central America, rich in history and culture.",
-      "url": "countries/mexico/",
+      "url": "countries/Mexico/mexico/",
       "flag": "static/flags/mx.svg",
       "images": [
         {
@@ -5165,8 +5165,8 @@
       "aliases": [
         "Republic of Moldova"
       ],
-      "description": "An unfinished Catlas entry for Moldova.",
-      "url": "countries/moldova/",
+      "description": "A landlocked south-eastern European state of black-earth farmland and vineyards between Romania and Ukraine, with a contested Transnistrian region.",
+      "url": "countries/Moldova/moldova/",
       "flag": "static/flags/md.svg",
       "images": [
         {
@@ -5212,8 +5212,8 @@
       "aliases": [
         "Principality of Monaco"
       ],
-      "description": "An unfinished Catlas entry for Monaco.",
-      "url": "countries/monaco/",
+      "description": "A two-square-kilometre Mediterranean city-state, with a ruling prince, a casino economy and a dense concentration of wealth.",
+      "url": "countries/Monaco/monaco/",
       "flag": "static/flags/mc.svg",
       "images": [
         {
@@ -5258,7 +5258,7 @@
       "code": "MN",
       "aliases": [],
       "description": "An unfinished Catlas entry for Mongolia.",
-      "url": "countries/mongolia/",
+      "url": "countries/Mongolia/mongolia/",
       "flag": "static/flags/mn.svg",
       "images": [
         {
@@ -5302,8 +5302,8 @@
       "native": "Црна Гора",
       "code": "ME",
       "aliases": [],
-      "description": "An unfinished Catlas entry for Montenegro.",
-      "url": "countries/montenegro/",
+      "description": "A small Adriatic Balkan state of mountains and fjord-like bays, with a prince-bishop heritage and a tourism-led economy.",
+      "url": "countries/Montenegro/montenegro/",
       "flag": "static/flags/me.svg",
       "images": [
         {
@@ -5350,7 +5350,7 @@
         "Kingdom of Morocco"
       ],
       "description": "An unfinished Catlas entry for Morocco.",
-      "url": "countries/morocco/",
+      "url": "countries/Morocco/morocco/",
       "flag": "static/flags/ma.svg",
       "images": [
         {
@@ -5397,7 +5397,7 @@
         "Republic of Mozambique"
       ],
       "description": "An unfinished Catlas entry for Mozambique.",
-      "url": "countries/mozambique/",
+      "url": "countries/Mozambique/mozambique/",
       "flag": "static/flags/mz.svg",
       "images": [
         {
@@ -5445,7 +5445,7 @@
         "Burma"
       ],
       "description": "An unfinished Catlas entry for Myanmar.",
-      "url": "countries/myanmar/",
+      "url": "countries/Myanmar/myanmar/",
       "flag": "static/flags/mm.svg",
       "images": [
         {
@@ -5492,7 +5492,7 @@
         "Republic of Namibia"
       ],
       "description": "An unfinished Catlas entry for Namibia.",
-      "url": "countries/namibia/",
+      "url": "countries/Namibia/namibia/",
       "flag": "static/flags/na.svg",
       "images": [
         {
@@ -5539,7 +5539,7 @@
         "Republic of Nauru"
       ],
       "description": "An unfinished Catlas entry for Nauru.",
-      "url": "countries/nauru/",
+      "url": "countries/Nauru/nauru/",
       "flag": "static/flags/nr.svg",
       "images": [
         {
@@ -5584,7 +5584,7 @@
       "code": "NP",
       "aliases": [],
       "description": "An unfinished Catlas entry for Nepal.",
-      "url": "countries/nepal/",
+      "url": "countries/Nepal/nepal/",
       "flag": "static/flags/np.svg",
       "images": [
         {
@@ -5630,8 +5630,8 @@
       "aliases": [
         "Kingdom of the Netherlands"
       ],
-      "description": "An unfinished Catlas entry for Netherlands.",
-      "url": "countries/netherlands/",
+      "description": "A low-lying North Sea delta of polders, dikes and cities, with a trading and maritime history and a dense, cycling population.",
+      "url": "countries/Netherlands/netherlands/",
       "flag": "static/flags/nl.svg",
       "images": [
         {
@@ -5676,7 +5676,7 @@
       "code": "NZ",
       "aliases": [],
       "description": "An unfinished Catlas entry for New Zealand.",
-      "url": "countries/new-zealand/",
+      "url": "countries/New-Zealand/new-zealand/",
       "flag": "static/flags/nz.svg",
       "images": [
         {
@@ -5723,7 +5723,7 @@
         "Republic of Nicaragua"
       ],
       "description": "Central America's largest country, with lakes, volcanoes, and a revolutionary history.",
-      "url": "countries/nicaragua/",
+      "url": "countries/Nicaragua/nicaragua/",
       "flag": "static/flags/ni.svg",
       "images": [
         {
@@ -5770,7 +5770,7 @@
         "Republic of Niger"
       ],
       "description": "An unfinished Catlas entry for Niger.",
-      "url": "countries/niger/",
+      "url": "countries/Niger/niger/",
       "flag": "static/flags/ne.svg",
       "images": [
         {
@@ -5817,7 +5817,7 @@
         "Federal Republic of Nigeria"
       ],
       "description": "An unfinished Catlas entry for Nigeria.",
-      "url": "countries/nigeria/",
+      "url": "countries/Nigeria/nigeria/",
       "flag": "static/flags/ng.svg",
       "images": [
         {
@@ -5863,8 +5863,8 @@
       "aliases": [
         "Republic of North Macedonia"
       ],
-      "description": "An unfinished Catlas entry for North Macedonia.",
-      "url": "countries/north-macedonia/",
+      "description": "A landlocked Balkan state of mountains and lakes, with an Orthodox Slavic majority, a large Albanian minority and a name settled with Greece in 2018.",
+      "url": "countries/North-Macedonia/north-macedonia/",
       "flag": "static/flags/mk.svg",
       "images": [
         {
@@ -5911,8 +5911,8 @@
         "Norge",
         "Kingdom of Norway"
       ],
-      "description": "Skeleton entry for Norway: geography, history, and daily life.",
-      "url": "countries/norway/",
+      "description": "A long Scandinavian peninsula of fjords, mountains and islands, with an oil-funded welfare state and a small, coastal population.",
+      "url": "countries/Norway/norway/",
       "flag": "static/flags/no.svg",
       "images": [
         {
@@ -5959,7 +5959,7 @@
         "Sultanate of Oman"
       ],
       "description": "An unfinished Catlas entry for Oman.",
-      "url": "countries/oman/",
+      "url": "countries/Oman/oman/",
       "flag": "static/flags/om.svg",
       "images": [
         {
@@ -6006,7 +6006,7 @@
         "Islamic Republic of Pakistan"
       ],
       "description": "An unfinished Catlas entry for Pakistan.",
-      "url": "countries/pakistan/",
+      "url": "countries/Pakistan/pakistan/",
       "flag": "static/flags/pk.svg",
       "images": [
         {
@@ -6053,7 +6053,7 @@
         "Republic of Palau"
       ],
       "description": "An unfinished Catlas entry for Palau.",
-      "url": "countries/palau/",
+      "url": "countries/Palau/palau/",
       "flag": "static/flags/pw.svg",
       "images": [
         {
@@ -6101,7 +6101,7 @@
         "West Bank and Gaza"
       ],
       "description": "An unfinished Catlas entry for Palestine.",
-      "url": "countries/palestine/",
+      "url": "countries/Palestine/palestine/",
       "flag": "static/flags/ps.svg",
       "images": [
         {
@@ -6148,7 +6148,7 @@
         "Republic of Panama"
       ],
       "description": "The isthmus connecting the Americas, home to the Panama Canal and diverse ecosystems.",
-      "url": "countries/panama/",
+      "url": "countries/Panama/panama/",
       "flag": "static/flags/pa.svg",
       "images": [
         {
@@ -6195,7 +6195,7 @@
         "Independent State of Papua New Guinea"
       ],
       "description": "An unfinished Catlas entry for Papua New Guinea.",
-      "url": "countries/papua-new-guinea/",
+      "url": "countries/Papua-New-Guinea/papua-new-guinea/",
       "flag": "static/flags/pg.svg",
       "images": [
         {
@@ -6242,7 +6242,7 @@
         "Republic of Paraguay"
       ],
       "description": "An unfinished Catlas entry for Paraguay.",
-      "url": "countries/paraguay/",
+      "url": "countries/Paraguay/paraguay/",
       "flag": "static/flags/py.svg",
       "images": [
         {
@@ -6289,7 +6289,7 @@
         "Republic of Peru"
       ],
       "description": "An unfinished Catlas entry for Peru.",
-      "url": "countries/peru/",
+      "url": "countries/Peru/peru/",
       "flag": "static/flags/pe.svg",
       "images": [
         {
@@ -6336,7 +6336,7 @@
         "Republic of the Philippines"
       ],
       "description": "An unfinished Catlas entry for Philippines.",
-      "url": "countries/philippines/",
+      "url": "countries/Philippines/philippines/",
       "flag": "static/flags/ph.svg",
       "images": [
         {
@@ -6382,8 +6382,8 @@
       "aliases": [
         "Republic of Poland"
       ],
-      "description": "An unfinished Catlas entry for Poland.",
-      "url": "countries/poland/",
+      "description": "A central European plain between the Baltic and the Carpathians, with a Catholic calendar, coal country and a history of repeated partition.",
+      "url": "countries/Poland/poland/",
       "flag": "static/flags/pl.svg",
       "images": [
         {
@@ -6429,8 +6429,8 @@
       "aliases": [
         "Portuguese Republic"
       ],
-      "description": "An unfinished Catlas entry for Portugal.",
-      "url": "countries/portugal/",
+      "description": "An Atlantic-edge republic of Lisbon, the Douro and the Algarve, with a maritime empire in its past and fado in its cities.",
+      "url": "countries/Portugal/portugal/",
       "flag": "static/flags/pt.svg",
       "images": [
         {
@@ -6477,7 +6477,7 @@
         "State of Qatar"
       ],
       "description": "An unfinished Catlas entry for Qatar.",
-      "url": "countries/qatar/",
+      "url": "countries/Qatar/qatar/",
       "flag": "static/flags/qa.svg",
       "images": [
         {
@@ -6524,7 +6524,7 @@
         "Cabo Verde"
       ],
       "description": "An unfinished Catlas entry for Republic of Cabo Verde.",
-      "url": "countries/republic-of-cabo-verde/",
+      "url": "countries/Republic-of-Cabo-Verde/republic-of-cabo-verde/",
       "flag": "static/flags/cv.svg",
       "images": [
         {
@@ -6571,7 +6571,7 @@
         "South Korea"
       ],
       "description": "An unfinished Catlas entry for Republic of Korea.",
-      "url": "countries/republic-of-korea/",
+      "url": "countries/Republic-of-Korea/republic-of-korea/",
       "flag": "static/flags/kr.svg",
       "images": [
         {
@@ -6618,7 +6618,7 @@
         "Congo"
       ],
       "description": "An unfinished Catlas entry for Republic of the Congo.",
-      "url": "countries/republic-of-the-congo/",
+      "url": "countries/Republic-of-the-Congo/republic-of-the-congo/",
       "flag": "static/flags/cg.svg",
       "images": [
         {
@@ -6662,8 +6662,8 @@
       "native": "România",
       "code": "RO",
       "aliases": [],
-      "description": "An unfinished Catlas entry for Romania.",
-      "url": "countries/romania/",
+      "description": "A Carpathian and Danube state of Transylvania, Moldavia and Wallachia, with Orthodox villages, maize farming and a Latin language.",
+      "url": "countries/Romania/romania/",
       "flag": "static/flags/ro.svg",
       "images": [
         {
@@ -6709,8 +6709,8 @@
       "aliases": [
         "Russia"
       ],
-      "description": "An unfinished Catlas entry for Russian Federation.",
-      "url": "countries/russian-federation/",
+      "description": "The world's largest country, from the Baltic to the Pacific, with a Soviet past, Siberian resources and a war in Ukraine.",
+      "url": "countries/Russian-Federation/russian-federation/",
       "flag": "static/flags/ru.svg",
       "images": [
         {
@@ -6757,7 +6757,7 @@
         "Republic of Rwanda"
       ],
       "description": "An unfinished Catlas entry for Rwanda.",
-      "url": "countries/rwanda/",
+      "url": "countries/Rwanda/rwanda/",
       "flag": "static/flags/rw.svg",
       "images": [
         {
@@ -6805,7 +6805,7 @@
         "Federation of Saint Kitts and Nevis"
       ],
       "description": "The smallest sovereign state in the Americas, in the Leeward Islands.",
-      "url": "countries/saint-kitts-and-nevis/",
+      "url": "countries/Saint-Kitts-and-Nevis/saint-kitts-and-nevis/",
       "flag": "static/flags/kn.svg",
       "images": [
         {
@@ -6852,7 +6852,7 @@
         "St. Lucia"
       ],
       "description": "A volcanic Caribbean island famed for the Pitons and Nobel laureate Derek Walcott.",
-      "url": "countries/saint-lucia/",
+      "url": "countries/Saint-Lucia/saint-lucia/",
       "flag": "static/flags/lc.svg",
       "images": [
         {
@@ -6900,7 +6900,7 @@
         "St. Vincent and the Grenadines"
       ],
       "description": "A multi-island Caribbean nation with volcanic peaks and the Grenadines chain.",
-      "url": "countries/saint-vincent-and-the-grenadines/",
+      "url": "countries/Saint-Vincent-and-the-Grenadines/saint-vincent-and-the-grenadines/",
       "flag": "static/flags/vc.svg",
       "images": [
         {
@@ -6947,7 +6947,7 @@
         "Independent State of Samoa"
       ],
       "description": "An unfinished Catlas entry for Samoa.",
-      "url": "countries/samoa/",
+      "url": "countries/Samoa/samoa/",
       "flag": "static/flags/ws.svg",
       "images": [
         {
@@ -6993,8 +6993,8 @@
       "aliases": [
         "Republic of San Marino"
       ],
-      "description": "An unfinished Catlas entry for San Marino.",
-      "url": "countries/san-marino/",
+      "description": "A mountain republic of 61 square kilometres inside Italy, with three towers, a six-monthly rotating government and a tourist economy.",
+      "url": "countries/San-Marino/san-marino/",
       "flag": "static/flags/sm.svg",
       "images": [
         {
@@ -7042,7 +7042,7 @@
         "Democratic Republic of São Tomé and Principe"
       ],
       "description": "An unfinished Catlas entry for São Tomé and Principe.",
-      "url": "countries/sao-tome-and-principe/",
+      "url": "countries/São-Tomé-and-Principe/sao-tome-and-principe/",
       "flag": "static/flags/st.svg",
       "images": [
         {
@@ -7089,7 +7089,7 @@
         "Kingdom of Saudi Arabia"
       ],
       "description": "An unfinished Catlas entry for Saudi Arabia.",
-      "url": "countries/saudi-arabia/",
+      "url": "countries/Saudi-Arabia/saudi-arabia/",
       "flag": "static/flags/sa.svg",
       "images": [
         {
@@ -7136,7 +7136,7 @@
         "Republic of Senegal"
       ],
       "description": "An unfinished Catlas entry for Senegal.",
-      "url": "countries/senegal/",
+      "url": "countries/Senegal/senegal/",
       "flag": "static/flags/sn.svg",
       "images": [
         {
@@ -7182,8 +7182,8 @@
       "aliases": [
         "Republic of Serbia"
       ],
-      "description": "An unfinished Catlas entry for Serbia.",
-      "url": "countries/serbia/",
+      "description": "A Balkan state of the Danube, Šumadija and Vojvodina, with an Orthodox calendar, a violent 1990s and an EU candidacy.",
+      "url": "countries/Serbia/serbia/",
       "flag": "static/flags/rs.svg",
       "images": [
         {
@@ -7230,7 +7230,7 @@
         "Republic of Seychelles"
       ],
       "description": "An unfinished Catlas entry for Seychelles.",
-      "url": "countries/seychelles/",
+      "url": "countries/Seychelles/seychelles/",
       "flag": "static/flags/sc.svg",
       "images": [
         {
@@ -7277,7 +7277,7 @@
         "Republic of Sierra Leone"
       ],
       "description": "An unfinished Catlas entry for Sierra Leone.",
-      "url": "countries/sierra-leone/",
+      "url": "countries/Sierra-Leone/sierra-leone/",
       "flag": "static/flags/sl.svg",
       "images": [
         {
@@ -7324,7 +7324,7 @@
         "Republic of Singapore"
       ],
       "description": "An unfinished Catlas entry for Singapore.",
-      "url": "countries/singapore/",
+      "url": "countries/Singapore/singapore/",
       "flag": "static/flags/sg.svg",
       "images": [
         {
@@ -7370,8 +7370,8 @@
       "aliases": [
         "Slovak Republic"
       ],
-      "description": "An unfinished Catlas entry for Slovakia.",
-      "url": "countries/slovakia/",
+      "description": "A Carpathian republic of the Tatras, the Danube lowlands and Košice, with a car industry and a 1993 split from Czechia.",
+      "url": "countries/Slovakia/slovakia/",
       "flag": "static/flags/sk.svg",
       "images": [
         {
@@ -7417,8 +7417,8 @@
       "aliases": [
         "Republic of Slovenia"
       ],
-      "description": "An unfinished Catlas entry for Slovenia.",
-      "url": "countries/slovenia/",
+      "description": "An Alpine-Adriatic republic of Triglav, Ljubljana and the Karst, with forests, a literary culture and euro membership.",
+      "url": "countries/Slovenia/slovenia/",
       "flag": "static/flags/si.svg",
       "images": [
         {
@@ -7465,7 +7465,7 @@
         "Solomon Is."
       ],
       "description": "An unfinished Catlas entry for Solomon Islands.",
-      "url": "countries/solomon-islands/",
+      "url": "countries/Solomon-Islands/solomon-islands/",
       "flag": "static/flags/sb.svg",
       "images": [
         {
@@ -7512,7 +7512,7 @@
         "Federal Republic of Somalia"
       ],
       "description": "An unfinished Catlas entry for Somalia.",
-      "url": "countries/somalia/",
+      "url": "countries/Somalia/somalia/",
       "flag": "static/flags/so.svg",
       "images": [
         {
@@ -7559,7 +7559,7 @@
         "Republic of South Africa"
       ],
       "description": "An unfinished Catlas entry for South Africa.",
-      "url": "countries/south-africa/",
+      "url": "countries/South-Africa/south-africa/",
       "flag": "static/flags/za.svg",
       "images": [
         {
@@ -7607,7 +7607,7 @@
         "Republic of South Sudan"
       ],
       "description": "An unfinished Catlas entry for South Sudan.",
-      "url": "countries/south-sudan/",
+      "url": "countries/South-Sudan/south-sudan/",
       "flag": "static/flags/ss.svg",
       "images": [
         {
@@ -7653,8 +7653,8 @@
       "aliases": [
         "Kingdom of Spain"
       ],
-      "description": "An unfinished Catlas entry for Spain.",
-      "url": "countries/spain/",
+      "description": "An Iberian monarchy of the Meseta, the coasts and the Canaries, with a 1978 constitution and strong regional identities.",
+      "url": "countries/Spain/spain/",
       "flag": "static/flags/es.svg",
       "images": [
         {
@@ -7701,7 +7701,7 @@
         "Democratic Socialist Republic of Sri Lanka"
       ],
       "description": "An unfinished Catlas entry for Sri Lanka.",
-      "url": "countries/sri-lanka/",
+      "url": "countries/Sri-Lanka/sri-lanka/",
       "flag": "static/flags/lk.svg",
       "images": [
         {
@@ -7748,7 +7748,7 @@
         "Republic of the Sudan"
       ],
       "description": "An unfinished Catlas entry for Sudan.",
-      "url": "countries/sudan/",
+      "url": "countries/Sudan/sudan/",
       "flag": "static/flags/sd.svg",
       "images": [
         {
@@ -7795,7 +7795,7 @@
         "Republic of Suriname"
       ],
       "description": "An unfinished Catlas entry for Suriname.",
-      "url": "countries/suriname/",
+      "url": "countries/Suriname/suriname/",
       "flag": "static/flags/sr.svg",
       "images": [
         {
@@ -7841,8 +7841,8 @@
       "aliases": [
         "Kingdom of Sweden"
       ],
-      "description": "An unfinished Catlas entry for Sweden.",
-      "url": "countries/sweden/",
+      "description": "A Scandinavian kingdom of boreal forest, lakes and the Baltic coast, with a welfare state, neutrality's end and NATO membership.",
+      "url": "countries/Sweden/sweden/",
       "flag": "static/flags/se.svg",
       "images": [
         {
@@ -7888,8 +7888,8 @@
       "aliases": [
         "Swiss Confederation"
       ],
-      "description": "An unfinished Catlas entry for Switzerland.",
-      "url": "countries/switzerland/",
+      "description": "A landlocked Alpine confederation of cantons and four languages, with neutrality, direct democracy and a banking economy.",
+      "url": "countries/Switzerland/switzerland/",
       "flag": "static/flags/ch.svg",
       "images": [
         {
@@ -7936,7 +7936,7 @@
         "Syrian Arab Republic"
       ],
       "description": "An unfinished Catlas entry for Syria.",
-      "url": "countries/syria/",
+      "url": "countries/Syria/syria/",
       "flag": "static/flags/sy.svg",
       "images": [
         {
@@ -7981,7 +7981,7 @@
       "code": "TW",
       "aliases": [],
       "description": "An unfinished Catlas entry for Taiwan.",
-      "url": "countries/taiwan/",
+      "url": "countries/Taiwan/taiwan/",
       "flag": "static/flags/tw.svg",
       "images": [
         {
@@ -8028,7 +8028,7 @@
         "Republic of Tajikistan"
       ],
       "description": "An unfinished Catlas entry for Tajikistan.",
-      "url": "countries/tajikistan/",
+      "url": "countries/Tajikistan/tajikistan/",
       "flag": "static/flags/tj.svg",
       "images": [
         {
@@ -8075,7 +8075,7 @@
         "United Republic of Tanzania"
       ],
       "description": "An unfinished Catlas entry for Tanzania.",
-      "url": "countries/tanzania/",
+      "url": "countries/Tanzania/tanzania/",
       "flag": "static/flags/tz.svg",
       "images": [
         {
@@ -8122,7 +8122,7 @@
         "Kingdom of Thailand"
       ],
       "description": "An unfinished Catlas entry for Thailand.",
-      "url": "countries/thailand/",
+      "url": "countries/Thailand/thailand/",
       "flag": "static/flags/th.svg",
       "images": [
         {
@@ -8170,7 +8170,7 @@
         "Republic of the Gambia"
       ],
       "description": "An unfinished Catlas entry for The Gambia.",
-      "url": "countries/the-gambia/",
+      "url": "countries/The-Gambia/the-gambia/",
       "flag": "static/flags/gm.svg",
       "images": [
         {
@@ -8218,7 +8218,7 @@
         "Democratic Republic of Timor-Leste"
       ],
       "description": "An unfinished Catlas entry for Timor-Leste.",
-      "url": "countries/timor-leste/",
+      "url": "countries/Timor-Leste/timor-leste/",
       "flag": "static/flags/tl.svg",
       "images": [
         {
@@ -8265,7 +8265,7 @@
         "Togolese Republic"
       ],
       "description": "An unfinished Catlas entry for Togo.",
-      "url": "countries/togo/",
+      "url": "countries/Togo/togo/",
       "flag": "static/flags/tg.svg",
       "images": [
         {
@@ -8312,7 +8312,7 @@
         "Kingdom of Tonga"
       ],
       "description": "An unfinished Catlas entry for Tonga.",
-      "url": "countries/tonga/",
+      "url": "countries/Tonga/tonga/",
       "flag": "static/flags/to.svg",
       "images": [
         {
@@ -8359,7 +8359,7 @@
         "Republic of Trinidad and Tobago"
       ],
       "description": "A twin-island nation off Venezuela, known for Carnival, steelpan, and diversity.",
-      "url": "countries/trinidad-and-tobago/",
+      "url": "countries/Trinidad-and-Tobago/trinidad-and-tobago/",
       "flag": "static/flags/tt.svg",
       "images": [
         {
@@ -8406,7 +8406,7 @@
         "Republic of Tunisia"
       ],
       "description": "An unfinished Catlas entry for Tunisia.",
-      "url": "countries/tunisia/",
+      "url": "countries/Tunisia/tunisia/",
       "flag": "static/flags/tn.svg",
       "images": [
         {
@@ -8453,7 +8453,7 @@
         "Republic of Turkey"
       ],
       "description": "An unfinished Catlas entry for Turkey.",
-      "url": "countries/turkey/",
+      "url": "countries/Turkey/turkey/",
       "flag": "static/flags/tr.svg",
       "images": [
         {
@@ -8498,7 +8498,7 @@
       "code": "TM",
       "aliases": [],
       "description": "An unfinished Catlas entry for Turkmenistan.",
-      "url": "countries/turkmenistan/",
+      "url": "countries/Turkmenistan/turkmenistan/",
       "flag": "static/flags/tm.svg",
       "images": [
         {
@@ -8543,7 +8543,7 @@
       "code": "TV",
       "aliases": [],
       "description": "An unfinished Catlas entry for Tuvalu.",
-      "url": "countries/tuvalu/",
+      "url": "countries/Tuvalu/tuvalu/",
       "flag": "static/flags/tv.svg",
       "images": [
         {
@@ -8590,7 +8590,7 @@
         "Republic of Uganda"
       ],
       "description": "An unfinished Catlas entry for Uganda.",
-      "url": "countries/uganda/",
+      "url": "countries/Uganda/uganda/",
       "flag": "static/flags/ug.svg",
       "images": [
         {
@@ -8634,8 +8634,8 @@
       "native": "Україна",
       "code": "UA",
       "aliases": [],
-      "description": "An unfinished Catlas entry for Ukraine.",
-      "url": "countries/ukraine/",
+      "description": "A Black Sea republic of steppe, forest and the Dnieper, with a Cossack past, Soviet industry and a war since 2022.",
+      "url": "countries/Ukraine/ukraine/",
       "flag": "static/flags/ua.svg",
       "images": [
         {
@@ -8680,7 +8680,7 @@
       "code": "AE",
       "aliases": [],
       "description": "An unfinished Catlas entry for United Arab Emirates.",
-      "url": "countries/united-arab-emirates/",
+      "url": "countries/United-Arab-Emirates/united-arab-emirates/",
       "flag": "static/flags/ae.svg",
       "images": [
         {
@@ -8726,8 +8726,8 @@
       "aliases": [
         "United Kingdom of Great Britain and Northern Ireland"
       ],
-      "description": "An unfinished Catlas entry for United Kingdom.",
-      "url": "countries/united-kingdom/",
+      "description": "Four nations on the Atlantic edge of Europe, joined in 1707, with a global empire in their past and a postwar welfare state.",
+      "url": "countries/United-Kingdom/united-kingdom/",
       "flag": "static/flags/gb.svg",
       "images": [
         {
@@ -8774,7 +8774,7 @@
         "United States of America"
       ],
       "description": "A vast federal republic spanning North America, from the Atlantic to the Pacific.",
-      "url": "countries/united-states/",
+      "url": "countries/United-States/united-states/",
       "flag": "static/flags/us.svg",
       "images": [
         {
@@ -8821,7 +8821,7 @@
         "Oriental Republic of Uruguay"
       ],
       "description": "An unfinished Catlas entry for Uruguay.",
-      "url": "countries/uruguay/",
+      "url": "countries/Uruguay/uruguay/",
       "flag": "static/flags/uy.svg",
       "images": [
         {
@@ -8868,7 +8868,7 @@
         "Republic of Uzbekistan"
       ],
       "description": "An unfinished Catlas entry for Uzbekistan.",
-      "url": "countries/uzbekistan/",
+      "url": "countries/Uzbekistan/uzbekistan/",
       "flag": "static/flags/uz.svg",
       "images": [
         {
@@ -8915,7 +8915,7 @@
         "Republic of Vanuatu"
       ],
       "description": "An unfinished Catlas entry for Vanuatu.",
-      "url": "countries/vanuatu/",
+      "url": "countries/Vanuatu/vanuatu/",
       "flag": "static/flags/vu.svg",
       "images": [
         {
@@ -8963,8 +8963,8 @@
         "State of the Vatican City",
         "Holy See (Vatican City)"
       ],
-      "description": "An unfinished Catlas entry for Vatican.",
-      "url": "countries/vatican/",
+      "description": "The world's smallest state: a walled enclave inside Rome, St Peter's Basilica, the papal court and 23 hectares of gardens.",
+      "url": "countries/Vatican/vatican/",
       "flag": "static/flags/va.svg",
       "images": [
         {
@@ -9011,7 +9011,7 @@
         "Bolivarian Republic of Venezuela"
       ],
       "description": "An unfinished Catlas entry for Venezuela.",
-      "url": "countries/venezuela/",
+      "url": "countries/Venezuela/venezuela/",
       "flag": "static/flags/ve.svg",
       "images": [
         {
@@ -9058,7 +9058,7 @@
         "Socialist Republic of Vietnam"
       ],
       "description": "An unfinished Catlas entry for Vietnam.",
-      "url": "countries/vietnam/",
+      "url": "countries/Vietnam/vietnam/",
       "flag": "static/flags/vn.svg",
       "images": [
         {
@@ -9105,7 +9105,7 @@
         "Republic of Yemen"
       ],
       "description": "An unfinished Catlas entry for Yemen.",
-      "url": "countries/yemen/",
+      "url": "countries/Yemen/yemen/",
       "flag": "static/flags/ye.svg",
       "images": [
         {
@@ -9152,7 +9152,7 @@
         "Republic of Zambia"
       ],
       "description": "An unfinished Catlas entry for Zambia.",
-      "url": "countries/zambia/",
+      "url": "countries/Zambia/zambia/",
       "flag": "static/flags/zm.svg",
       "images": [
         {
@@ -9199,7 +9199,7 @@
         "Republic of Zimbabwe"
       ],
       "description": "An unfinished Catlas entry for Zimbabwe.",
-      "url": "countries/zimbabwe/",
+      "url": "countries/Zimbabwe/zimbabwe/",
       "flag": "static/flags/zw.svg",
       "images": [
         {
