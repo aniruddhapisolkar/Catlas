@@ -8778,35 +8778,35 @@
       "flag": "static/flags/us.svg",
       "images": [
         {
-          "src": "static/images/united-states/01.svg",
+          "src": "static/images/united-states/01.webp",
           "alt": "United States, image 1"
         },
         {
-          "src": "static/images/united-states/02.svg",
+          "src": "static/images/united-states/02.webp",
           "alt": "United States, image 2"
         },
         {
-          "src": "static/images/united-states/03.svg",
+          "src": "static/images/united-states/03.webp",
           "alt": "United States, image 3"
         },
         {
-          "src": "static/images/united-states/04.svg",
+          "src": "static/images/united-states/04.webp",
           "alt": "United States, image 4"
         },
         {
-          "src": "static/images/united-states/05.svg",
+          "src": "static/images/united-states/05.webp",
           "alt": "United States, image 5"
         },
         {
-          "src": "static/images/united-states/06.svg",
+          "src": "static/images/united-states/06.webp",
           "alt": "United States, image 6"
         },
         {
-          "src": "static/images/united-states/07.svg",
+          "src": "static/images/united-states/07.webp",
           "alt": "United States, image 7"
         },
         {
-          "src": "static/images/united-states/08.svg",
+          "src": "static/images/united-states/08.webp",
           "alt": "United States, image 8"
         }
       ]
