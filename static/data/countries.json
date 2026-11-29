@@ -532,35 +532,35 @@
       "flag": "static/flags/bs.svg",
       "images": [
         {
-          "src": "static/images/bahamas/01.svg",
+          "src": "static/images/bahamas/01.webp",
           "alt": "Bahamas, image 1"
         },
         {
-          "src": "static/images/bahamas/02.svg",
+          "src": "static/images/bahamas/02.webp",
           "alt": "Bahamas, image 2"
         },
         {
-          "src": "static/images/bahamas/03.svg",
+          "src": "static/images/bahamas/03.webp",
           "alt": "Bahamas, image 3"
         },
         {
-          "src": "static/images/bahamas/04.svg",
+          "src": "static/images/bahamas/04.webp",
           "alt": "Bahamas, image 4"
         },
         {
-          "src": "static/images/bahamas/05.svg",
+          "src": "static/images/bahamas/05.webp",
           "alt": "Bahamas, image 5"
         },
         {
-          "src": "static/images/bahamas/06.svg",
+          "src": "static/images/bahamas/06.webp",
           "alt": "Bahamas, image 6"
         },
         {
-          "src": "static/images/bahamas/07.svg",
+          "src": "static/images/bahamas/07.webp",
           "alt": "Bahamas, image 7"
         },
         {
-          "src": "static/images/bahamas/08.svg",
+          "src": "static/images/bahamas/08.webp",
           "alt": "Bahamas, image 8"
         }
       ]
