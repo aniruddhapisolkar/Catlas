@@ -810,35 +810,35 @@
       "flag": "static/flags/bz.svg",
       "images": [
         {
-          "src": "static/images/belize/01.svg",
+          "src": "static/images/belize/01.webp",
           "alt": "Belize, image 1"
         },
         {
-          "src": "static/images/belize/02.svg",
+          "src": "static/images/belize/02.webp",
           "alt": "Belize, image 2"
         },
         {
-          "src": "static/images/belize/03.svg",
+          "src": "static/images/belize/03.webp",
           "alt": "Belize, image 3"
         },
         {
-          "src": "static/images/belize/04.svg",
+          "src": "static/images/belize/04.webp",
           "alt": "Belize, image 4"
         },
         {
-          "src": "static/images/belize/05.svg",
+          "src": "static/images/belize/05.webp",
           "alt": "Belize, image 5"
         },
         {
-          "src": "static/images/belize/06.svg",
+          "src": "static/images/belize/06.webp",
           "alt": "Belize, image 6"
         },
         {
-          "src": "static/images/belize/07.svg",
+          "src": "static/images/belize/07.webp",
           "alt": "Belize, image 7"
         },
         {
-          "src": "static/images/belize/08.svg",
+          "src": "static/images/belize/08.webp",
           "alt": "Belize, image 8"
         }
       ]
