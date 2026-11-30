@@ -1890,35 +1890,35 @@
       "flag": "static/flags/cu.svg",
       "images": [
         {
-          "src": "static/images/cuba/01.svg",
+          "src": "static/images/cuba/01.webp",
           "alt": "Cuba, image 1"
         },
         {
-          "src": "static/images/cuba/02.svg",
+          "src": "static/images/cuba/02.webp",
           "alt": "Cuba, image 2"
         },
         {
-          "src": "static/images/cuba/03.svg",
+          "src": "static/images/cuba/03.webp",
           "alt": "Cuba, image 3"
         },
         {
-          "src": "static/images/cuba/04.svg",
+          "src": "static/images/cuba/04.webp",
           "alt": "Cuba, image 4"
         },
         {
-          "src": "static/images/cuba/05.svg",
+          "src": "static/images/cuba/05.webp",
           "alt": "Cuba, image 5"
         },
         {
-          "src": "static/images/cuba/06.svg",
+          "src": "static/images/cuba/06.webp",
           "alt": "Cuba, image 6"
         },
         {
-          "src": "static/images/cuba/07.svg",
+          "src": "static/images/cuba/07.webp",
           "alt": "Cuba, image 7"
         },
         {
-          "src": "static/images/cuba/08.svg",
+          "src": "static/images/cuba/08.webp",
           "alt": "Cuba, image 8"
         }
       ]
