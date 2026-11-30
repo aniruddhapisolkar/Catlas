@@ -3811,35 +3811,35 @@
       "flag": "static/flags/jm.svg",
       "images": [
         {
-          "src": "static/images/jamaica/01.svg",
+          "src": "static/images/jamaica/01.webp",
           "alt": "Jamaica, image 1"
         },
         {
-          "src": "static/images/jamaica/02.svg",
+          "src": "static/images/jamaica/02.webp",
           "alt": "Jamaica, image 2"
         },
         {
-          "src": "static/images/jamaica/03.svg",
+          "src": "static/images/jamaica/03.webp",
           "alt": "Jamaica, image 3"
         },
         {
-          "src": "static/images/jamaica/04.svg",
+          "src": "static/images/jamaica/04.webp",
           "alt": "Jamaica, image 4"
         },
         {
-          "src": "static/images/jamaica/05.svg",
+          "src": "static/images/jamaica/05.webp",
           "alt": "Jamaica, image 5"
         },
         {
-          "src": "static/images/jamaica/06.svg",
+          "src": "static/images/jamaica/06.webp",
           "alt": "Jamaica, image 6"
         },
         {
-          "src": "static/images/jamaica/07.svg",
+          "src": "static/images/jamaica/07.webp",
           "alt": "Jamaica, image 7"
         },
         {
-          "src": "static/images/jamaica/08.svg",
+          "src": "static/images/jamaica/08.webp",
           "alt": "Jamaica, image 8"
         }
       ]
