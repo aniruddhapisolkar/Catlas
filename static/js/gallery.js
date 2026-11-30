@@ -105,6 +105,13 @@ export function mountGallery(host, images, options = {}) {
 
   function render() {
     if (!width) return;
+    /* The card nearest the centre sits on top. It used to be chosen by a
+       quantised z-index, so the two overlapping centre cards swapped paint
+       order in one frame and the focus pull read as a cut. */
+    let nearest = 0;
+    for (let i = 1; i < cards.length; i += 1) {
+      if (Math.abs(i - position) < Math.abs(nearest - position)) nearest = i;
+    }
     for (let i = 0; i < cards.length; i += 1) {
       const distance = i - position;
       const absolute = Math.abs(distance);
@@ -118,12 +125,24 @@ export function mountGallery(host, images, options = {}) {
       const rotate = distance * FAN.tilt;
       const scale = Math.max(FAN.minScale, 1 - absolute * FAN.shrink);
       /* The centred card is the only one in focus; sharpness falls away with
-         distance so a photo is already soft by the time it reaches the side. */
-      const blur = Math.min(FAN.blurMax, FAN.blur * Math.pow(absolute, 1.15));
+         distance. A little extra blur at the handoff keeps the two overlapping
+         photos soft through the cross-fade, so the change reads as a focus pull
+         rather than a sharp double exposure. */
+      const handoffBlur = Math.exp(-Math.pow((absolute - 0.5) / 0.16, 2));
+      const blur = Math.min(
+        FAN.blurMax,
+        FAN.blur * Math.pow(absolute, 1.15) + 1.4 * handoffBlur,
+      );
       /* Neighbours stay readable much longer and fade out further from the
          centre, so the fan reads as a row of cards rather than a pulse. */
-      const opacity =
+      const faded =
         absolute < 0.55 ? 1 : absolute < 3.6 ? 1 - (absolute - 0.55) / 3.05 : 0;
+      /* The nearest card is on top. Hold both cards at an even blend across
+         the handoff, so swapping which one is on top cannot change a frame;
+         then let the incoming card become opaque again as it settles. */
+      const handoffMix =
+        1 - clamp((Math.abs(absolute - 0.5) - 0.05) / 0.1, 0, 1);
+      const opacity = i === nearest ? 1 - 0.5 * handoffMix : faded;
       const visible = opacity > 0;
       /* Only the cards beside the focused one take a press: a card two places
          out looks like "the next one" but would step further. */
@@ -134,7 +153,8 @@ export function mountGallery(host, images, options = {}) {
       card.style.filter =
         visible && blur > 0.05 ? `blur(${blur.toFixed(2)}px)` : '';
       card.style.opacity = opacity.toFixed(3);
-      card.style.zIndex = String(100 - Math.round(absolute * 10));
+      card.style.zIndex =
+        i === nearest ? '1000' : String(100 - Math.round(absolute * 10));
       card.style.pointerEvents = pressable ? 'auto' : 'none';
       card.disabled = !visible;
     }
