@@ -3110,35 +3110,35 @@
       "flag": "static/flags/gt.svg",
       "images": [
         {
-          "src": "static/images/guatemala/01.svg",
+          "src": "static/images/guatemala/01.webp",
           "alt": "Guatemala, image 1"
         },
         {
-          "src": "static/images/guatemala/02.svg",
+          "src": "static/images/guatemala/02.webp",
           "alt": "Guatemala, image 2"
         },
         {
-          "src": "static/images/guatemala/03.svg",
+          "src": "static/images/guatemala/03.webp",
           "alt": "Guatemala, image 3"
         },
         {
-          "src": "static/images/guatemala/04.svg",
+          "src": "static/images/guatemala/04.webp",
           "alt": "Guatemala, image 4"
         },
         {
-          "src": "static/images/guatemala/05.svg",
+          "src": "static/images/guatemala/05.webp",
           "alt": "Guatemala, image 5"
         },
         {
-          "src": "static/images/guatemala/06.svg",
+          "src": "static/images/guatemala/06.webp",
           "alt": "Guatemala, image 6"
         },
         {
-          "src": "static/images/guatemala/07.svg",
+          "src": "static/images/guatemala/07.webp",
           "alt": "Guatemala, image 7"
         },
         {
-          "src": "static/images/guatemala/08.svg",
+          "src": "static/images/guatemala/08.webp",
           "alt": "Guatemala, image 8"
         }
       ]
