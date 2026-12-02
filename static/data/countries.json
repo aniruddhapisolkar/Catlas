@@ -5727,35 +5727,35 @@
       "flag": "static/flags/ni.svg",
       "images": [
         {
-          "src": "static/images/nicaragua/01.svg",
+          "src": "static/images/nicaragua/01.webp",
           "alt": "Nicaragua, image 1"
         },
         {
-          "src": "static/images/nicaragua/02.svg",
+          "src": "static/images/nicaragua/02.webp",
           "alt": "Nicaragua, image 2"
         },
         {
-          "src": "static/images/nicaragua/03.svg",
+          "src": "static/images/nicaragua/03.webp",
           "alt": "Nicaragua, image 3"
         },
         {
-          "src": "static/images/nicaragua/04.svg",
+          "src": "static/images/nicaragua/04.webp",
           "alt": "Nicaragua, image 4"
         },
         {
-          "src": "static/images/nicaragua/05.svg",
+          "src": "static/images/nicaragua/05.webp",
           "alt": "Nicaragua, image 5"
         },
         {
-          "src": "static/images/nicaragua/06.svg",
+          "src": "static/images/nicaragua/06.webp",
           "alt": "Nicaragua, image 6"
         },
         {
-          "src": "static/images/nicaragua/07.svg",
+          "src": "static/images/nicaragua/07.webp",
           "alt": "Nicaragua, image 7"
         },
         {
-          "src": "static/images/nicaragua/08.svg",
+          "src": "static/images/nicaragua/08.webp",
           "alt": "Nicaragua, image 8"
         }
       ]
