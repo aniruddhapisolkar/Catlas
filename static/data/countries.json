@@ -3345,35 +3345,35 @@
       "flag": "static/flags/hn.svg",
       "images": [
         {
-          "src": "static/images/honduras/01.svg",
+          "src": "static/images/honduras/01.webp",
           "alt": "Honduras, image 1"
         },
         {
-          "src": "static/images/honduras/02.svg",
+          "src": "static/images/honduras/02.webp",
           "alt": "Honduras, image 2"
         },
         {
-          "src": "static/images/honduras/03.svg",
+          "src": "static/images/honduras/03.webp",
           "alt": "Honduras, image 3"
         },
         {
-          "src": "static/images/honduras/04.svg",
+          "src": "static/images/honduras/04.webp",
           "alt": "Honduras, image 4"
         },
         {
-          "src": "static/images/honduras/05.svg",
+          "src": "static/images/honduras/05.webp",
           "alt": "Honduras, image 5"
         },
         {
-          "src": "static/images/honduras/06.svg",
+          "src": "static/images/honduras/06.webp",
           "alt": "Honduras, image 6"
         },
         {
-          "src": "static/images/honduras/07.svg",
+          "src": "static/images/honduras/07.webp",
           "alt": "Honduras, image 7"
         },
         {
-          "src": "static/images/honduras/08.svg",
+          "src": "static/images/honduras/08.webp",
           "alt": "Honduras, image 8"
         }
       ]
