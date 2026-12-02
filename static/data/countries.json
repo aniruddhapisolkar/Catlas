@@ -2408,35 +2408,35 @@
       "flag": "static/flags/sv.svg",
       "images": [
         {
-          "src": "static/images/el-salvador/01.svg",
+          "src": "static/images/el-salvador/01.webp",
           "alt": "El Salvador, image 1"
         },
         {
-          "src": "static/images/el-salvador/02.svg",
+          "src": "static/images/el-salvador/02.webp",
           "alt": "El Salvador, image 2"
         },
         {
-          "src": "static/images/el-salvador/03.svg",
+          "src": "static/images/el-salvador/03.webp",
           "alt": "El Salvador, image 3"
         },
         {
-          "src": "static/images/el-salvador/04.svg",
+          "src": "static/images/el-salvador/04.webp",
           "alt": "El Salvador, image 4"
         },
         {
-          "src": "static/images/el-salvador/05.svg",
+          "src": "static/images/el-salvador/05.webp",
           "alt": "El Salvador, image 5"
         },
         {
-          "src": "static/images/el-salvador/06.svg",
+          "src": "static/images/el-salvador/06.webp",
           "alt": "El Salvador, image 6"
         },
         {
-          "src": "static/images/el-salvador/07.svg",
+          "src": "static/images/el-salvador/07.webp",
           "alt": "El Salvador, image 7"
         },
         {
-          "src": "static/images/el-salvador/08.svg",
+          "src": "static/images/el-salvador/08.webp",
           "alt": "El Salvador, image 8"
         }
       ]
