@@ -3298,35 +3298,35 @@
       "flag": "static/flags/ht.svg",
       "images": [
         {
-          "src": "static/images/haiti/01.svg",
+          "src": "static/images/haiti/01.webp",
           "alt": "Haiti, image 1"
         },
         {
-          "src": "static/images/haiti/02.svg",
+          "src": "static/images/haiti/02.webp",
           "alt": "Haiti, image 2"
         },
         {
-          "src": "static/images/haiti/03.svg",
+          "src": "static/images/haiti/03.webp",
           "alt": "Haiti, image 3"
         },
         {
-          "src": "static/images/haiti/04.svg",
+          "src": "static/images/haiti/04.webp",
           "alt": "Haiti, image 4"
         },
         {
-          "src": "static/images/haiti/05.svg",
+          "src": "static/images/haiti/05.webp",
           "alt": "Haiti, image 5"
         },
         {
-          "src": "static/images/haiti/06.svg",
+          "src": "static/images/haiti/06.webp",
           "alt": "Haiti, image 6"
         },
         {
-          "src": "static/images/haiti/07.svg",
+          "src": "static/images/haiti/07.webp",
           "alt": "Haiti, image 7"
         },
         {
-          "src": "static/images/haiti/08.svg",
+          "src": "static/images/haiti/08.webp",
           "alt": "Haiti, image 8"
         }
       ]
