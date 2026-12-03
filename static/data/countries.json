@@ -6152,35 +6152,35 @@
       "flag": "static/flags/pa.svg",
       "images": [
         {
-          "src": "static/images/panama/01.svg",
+          "src": "static/images/panama/01.webp",
           "alt": "Panama, image 1"
         },
         {
-          "src": "static/images/panama/02.svg",
+          "src": "static/images/panama/02.webp",
           "alt": "Panama, image 2"
         },
         {
-          "src": "static/images/panama/03.svg",
+          "src": "static/images/panama/03.webp",
           "alt": "Panama, image 3"
         },
         {
-          "src": "static/images/panama/04.svg",
+          "src": "static/images/panama/04.webp",
           "alt": "Panama, image 4"
         },
         {
-          "src": "static/images/panama/05.svg",
+          "src": "static/images/panama/05.webp",
           "alt": "Panama, image 5"
         },
         {
-          "src": "static/images/panama/06.svg",
+          "src": "static/images/panama/06.webp",
           "alt": "Panama, image 6"
         },
         {
-          "src": "static/images/panama/07.svg",
+          "src": "static/images/panama/07.webp",
           "alt": "Panama, image 7"
         },
         {
-          "src": "static/images/panama/08.svg",
+          "src": "static/images/panama/08.webp",
           "alt": "Panama, image 8"
         }
       ]
