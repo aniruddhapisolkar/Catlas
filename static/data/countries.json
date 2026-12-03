@@ -1747,35 +1747,35 @@
       "flag": "static/flags/cr.svg",
       "images": [
         {
-          "src": "static/images/costa-rica/01.svg",
+          "src": "static/images/costa-rica/01.webp",
           "alt": "Costa Rica, image 1"
         },
         {
-          "src": "static/images/costa-rica/02.svg",
+          "src": "static/images/costa-rica/02.webp",
           "alt": "Costa Rica, image 2"
         },
         {
-          "src": "static/images/costa-rica/03.svg",
+          "src": "static/images/costa-rica/03.webp",
           "alt": "Costa Rica, image 3"
         },
         {
-          "src": "static/images/costa-rica/04.svg",
+          "src": "static/images/costa-rica/04.webp",
           "alt": "Costa Rica, image 4"
         },
         {
-          "src": "static/images/costa-rica/05.svg",
+          "src": "static/images/costa-rica/05.webp",
           "alt": "Costa Rica, image 5"
         },
         {
-          "src": "static/images/costa-rica/06.svg",
+          "src": "static/images/costa-rica/06.webp",
           "alt": "Costa Rica, image 6"
         },
         {
-          "src": "static/images/costa-rica/07.svg",
+          "src": "static/images/costa-rica/07.webp",
           "alt": "Costa Rica, image 7"
         },
         {
-          "src": "static/images/costa-rica/08.svg",
+          "src": "static/images/costa-rica/08.webp",
           "alt": "Costa Rica, image 8"
         }
       ]
