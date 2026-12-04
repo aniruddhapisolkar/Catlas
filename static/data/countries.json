@@ -2267,35 +2267,35 @@
       "flag": "static/flags/do.svg",
       "images": [
         {
-          "src": "static/images/dominican-republic/01.svg",
+          "src": "static/images/dominican-republic/01.webp",
           "alt": "Dominican Republic, image 1"
         },
         {
-          "src": "static/images/dominican-republic/02.svg",
+          "src": "static/images/dominican-republic/02.webp",
           "alt": "Dominican Republic, image 2"
         },
         {
-          "src": "static/images/dominican-republic/03.svg",
+          "src": "static/images/dominican-republic/03.webp",
           "alt": "Dominican Republic, image 3"
         },
         {
-          "src": "static/images/dominican-republic/04.svg",
+          "src": "static/images/dominican-republic/04.webp",
           "alt": "Dominican Republic, image 4"
         },
         {
-          "src": "static/images/dominican-republic/05.svg",
+          "src": "static/images/dominican-republic/05.webp",
           "alt": "Dominican Republic, image 5"
         },
         {
-          "src": "static/images/dominican-republic/06.svg",
+          "src": "static/images/dominican-republic/06.webp",
           "alt": "Dominican Republic, image 6"
         },
         {
-          "src": "static/images/dominican-republic/07.svg",
+          "src": "static/images/dominican-republic/07.webp",
           "alt": "Dominican Republic, image 7"
         },
         {
-          "src": "static/images/dominican-republic/08.svg",
+          "src": "static/images/dominican-republic/08.webp",
           "alt": "Dominican Republic, image 8"
         }
       ]
