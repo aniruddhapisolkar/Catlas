@@ -1653,35 +1653,35 @@
       "flag": "static/flags/co.svg",
       "images": [
         {
-          "src": "static/images/colombia/01.svg",
+          "src": "static/images/colombia/01.webp",
           "alt": "Colombia, image 1"
         },
         {
-          "src": "static/images/colombia/02.svg",
+          "src": "static/images/colombia/02.webp",
           "alt": "Colombia, image 2"
         },
         {
-          "src": "static/images/colombia/03.svg",
+          "src": "static/images/colombia/03.webp",
           "alt": "Colombia, image 3"
         },
         {
-          "src": "static/images/colombia/04.svg",
+          "src": "static/images/colombia/04.webp",
           "alt": "Colombia, image 4"
         },
         {
-          "src": "static/images/colombia/05.svg",
+          "src": "static/images/colombia/05.webp",
           "alt": "Colombia, image 5"
         },
         {
-          "src": "static/images/colombia/06.svg",
+          "src": "static/images/colombia/06.webp",
           "alt": "Colombia, image 6"
         },
         {
-          "src": "static/images/colombia/07.svg",
+          "src": "static/images/colombia/07.webp",
           "alt": "Colombia, image 7"
         },
         {
-          "src": "static/images/colombia/08.svg",
+          "src": "static/images/colombia/08.webp",
           "alt": "Colombia, image 8"
         }
       ]
