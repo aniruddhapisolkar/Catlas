@@ -9015,35 +9015,35 @@
       "flag": "static/flags/ve.svg",
       "images": [
         {
-          "src": "static/images/venezuela/01.svg",
+          "src": "static/images/venezuela/01.webp",
           "alt": "Venezuela, image 1"
         },
         {
-          "src": "static/images/venezuela/02.svg",
+          "src": "static/images/venezuela/02.webp",
           "alt": "Venezuela, image 2"
         },
         {
-          "src": "static/images/venezuela/03.svg",
+          "src": "static/images/venezuela/03.webp",
           "alt": "Venezuela, image 3"
         },
         {
-          "src": "static/images/venezuela/04.svg",
+          "src": "static/images/venezuela/04.webp",
           "alt": "Venezuela, image 4"
         },
         {
-          "src": "static/images/venezuela/05.svg",
+          "src": "static/images/venezuela/05.webp",
           "alt": "Venezuela, image 5"
         },
         {
-          "src": "static/images/venezuela/06.svg",
+          "src": "static/images/venezuela/06.webp",
           "alt": "Venezuela, image 6"
         },
         {
-          "src": "static/images/venezuela/07.svg",
+          "src": "static/images/venezuela/07.webp",
           "alt": "Venezuela, image 7"
         },
         {
-          "src": "static/images/venezuela/08.svg",
+          "src": "static/images/venezuela/08.webp",
           "alt": "Venezuela, image 8"
         }
       ]
