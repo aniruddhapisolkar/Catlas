@@ -2314,35 +2314,35 @@
       "flag": "static/flags/ec.svg",
       "images": [
         {
-          "src": "static/images/ecuador/01.svg",
+          "src": "static/images/ecuador/01.webp",
           "alt": "Ecuador, image 1"
         },
         {
-          "src": "static/images/ecuador/02.svg",
+          "src": "static/images/ecuador/02.webp",
           "alt": "Ecuador, image 2"
         },
         {
-          "src": "static/images/ecuador/03.svg",
+          "src": "static/images/ecuador/03.webp",
           "alt": "Ecuador, image 3"
         },
         {
-          "src": "static/images/ecuador/04.svg",
+          "src": "static/images/ecuador/04.webp",
           "alt": "Ecuador, image 4"
         },
         {
-          "src": "static/images/ecuador/05.svg",
+          "src": "static/images/ecuador/05.webp",
           "alt": "Ecuador, image 5"
         },
         {
-          "src": "static/images/ecuador/06.svg",
+          "src": "static/images/ecuador/06.webp",
           "alt": "Ecuador, image 6"
         },
         {
-          "src": "static/images/ecuador/07.svg",
+          "src": "static/images/ecuador/07.webp",
           "alt": "Ecuador, image 7"
         },
         {
-          "src": "static/images/ecuador/08.svg",
+          "src": "static/images/ecuador/08.webp",
           "alt": "Ecuador, image 8"
         }
       ]
