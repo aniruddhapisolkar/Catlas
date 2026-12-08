@@ -365,35 +365,40 @@ assert.equal(loads.length, 1);
 assert.match(loads[0], /^static\/images\/france\/0[1-8]\.webp$/);
 assert.equal(preview.getState().state, 'hidden', 'must wait for image load/decode before fading in');
 await resolveLatestLoad();
+flushRaf();
 assert.equal(preview.getState().state, 'visible');
 assert.equal(preview.getState().shownCountry, france);
 assert.ok(preview.getState().card.classList.contains('is-visible'));
 assert.equal(preview.getState().card.style.transform, 'translate3d(420.0px, 318.0px, 0)');
 const firstFranceSrc = loads[0];
 
-// 2. Move to Germany -> France fades out first, Germany loads and fades in after fade-out.
+// 2. Move to Germany -> France blurs out on leaving layer while Germany blooms in fast on top.
+const franceCard = preview.getState().card;
 previewHost.dispatch('pointermove', { clientX: 430, clientY: 310, pointerType: 'mouse' });
 preview.setTarget({ feature: featuresMap.get('germany'), country: germany });
 assert.equal(preview.getState().state, 'fading-out');
-assert.equal(preview.getState().card.classList.contains('is-visible'), false);
+assert.equal(preview.getState().leavingCount, 1);
+assert.equal(franceCard.classList.contains('is-visible'), false);
+assert.ok(franceCard.classList.contains('is-leaving'));
 advance(50);
 assert.equal(loads.length, 2);
 assert.match(loads[1], /^static\/images\/germany\/0[1-8]\.svg$/);
 const germanyImg = await resolveLatestLoad();
 assert.ok(germanyImg.classList.contains('is-placeholder'));
-assert.equal(preview.getState().state, 'fading-out', 'next country must wait until old card finishes fading out');
-preview.getState().card.dispatch('transitionend', { propertyName: 'opacity' });
-assert.equal(preview.getState().state, 'hidden');
 flushRaf();
 assert.equal(preview.getState().state, 'visible');
 assert.equal(preview.getState().shownCountry, germany);
+assert.equal(preview.getState().leavingCount, 1, 'outgoing card continues gentle blur-out in parallel');
 assert.ok(preview.getState().card.classList.contains('is-visible'));
+franceCard.dispatch('transitionend', { propertyName: 'opacity' });
+assert.equal(preview.getState().leavingCount, 0);
+assert.equal(franceCard.removed, true);
 
 // 3. Re-hover France after ocean exit -> avoids repeating the exact previous France image.
 preview.setTarget({ feature: null, country: null });
 advance(40);
 assert.equal(preview.getState().state, 'fading-out');
-advance(205);
+advance(370);
 assert.equal(preview.getState().state, 'hidden');
 previewHost.dispatch('pointermove', { clientX: 410, clientY: 305, pointerType: 'mouse' });
 preview.setTarget({ feature: featuresMap.get('france'), country: france });
@@ -401,6 +406,7 @@ advance(50);
 assert.equal(loads.length, 3);
 assert.notEqual(loads[2], firstFranceSrc, 're-hovering a country should pick a different image');
 await resolveLatestLoad();
+flushRaf();
 assert.equal(preview.getState().state, 'visible');
 
 // 4. Rapidly sweep/jump across many countries -> fades out active card, skips intermediates, shows final only.
@@ -421,11 +427,11 @@ assert.equal(preview.getState().state, 'fading-out');
 assert.equal(loads.length, loadsBeforeSweep, 'rapid jumps must not load intermediate countries');
 advance(125);
 assert.equal(loads.length, loadsBeforeSweep, 'must still wait for calm settle after rapid hops');
-advance(75);
-assert.equal(preview.getState().state, 'hidden');
+advance(25);
 assert.equal(loads.length, loadsBeforeSweep + 1, 'only the settled destination country loads');
 assert.match(loads[loads.length - 1], /^static\/images\/czechia\/0[1-8]\.webp$/);
 await resolveLatestLoad();
+flushRaf();
 assert.equal(preview.getState().state, 'visible');
 assert.equal(preview.getState().shownCountry, czechia);
 
@@ -441,10 +447,10 @@ for (const country of [germany, switzerland, italy]) {
 }
 assert.equal(loads.length, loadsBeforeWheel, 'must not load while rapidly wheeling');
 advance(145);
-assert.equal(preview.getState().state, 'hidden');
 assert.equal(loads.length, loadsBeforeWheel + 1);
 assert.match(loads[loads.length - 1], /^static\/images\/italy\/0[1-8]\.webp$/);
 await resolveLatestLoad();
+flushRaf();
 assert.equal(preview.getState().state, 'visible');
 assert.equal(preview.getState().shownCountry, italy);
 
@@ -457,7 +463,7 @@ assert.equal(preview.getState().state, 'visible', 'brief water gap must not flic
 
 previewHost.dispatch('pointerdown');
 assert.equal(preview.getState().state, 'fading-out');
-advance(205);
+advance(370);
 assert.equal(preview.getState().state, 'hidden');
 
 // Stale load after leaving country must not reveal.
@@ -467,6 +473,7 @@ advance(300);
 assert.equal(loads.length, loadsBeforeWheel + 2);
 preview.setTarget({ feature: null, country: null });
 await resolveLatestLoad();
+flushRaf();
 assert.equal(preview.getState().state, 'hidden');
 
 // Edge flipping near bottom-right corner keeps preview inside viewport bounds.
@@ -474,15 +481,18 @@ previewHost.dispatch('pointermove', { clientX: 1230, clientY: 770, pointerType: 
 preview.setTarget({ feature: featuresMap.get('austria'), country: austria });
 advance(300);
 await resolveLatestLoad();
+flushRaf();
 assert.equal(preview.getState().state, 'visible');
 assert.equal(preview.getState().card.style.transform, 'translate3d(1010.0px, 602.0px, 0)');
 
 // Touch input clears preview.
+const lastCard = preview.getState().card;
 previewHost.dispatch('pointermove', { clientX: 200, clientY: 200, pointerType: 'touch' });
 assert.equal(preview.getState().state, 'fading-out');
-advance(240);
+advance(370);
+assert.equal(lastCard.removed, true);
 
 preview.stop();
 assert.equal(callbacks.size, 0);
-assert.equal(preview.getState().card.removed, true);
-console.log('Hover preview: random image, fade out/in handoff, rapid sweep/wheel suppression, edge clamp and teardown passed.');
+assert.equal(preview.getState().state, 'hidden');
+console.log('Hover preview: random image, cross-dissolve handoff, rapid sweep/wheel suppression, edge clamp and teardown passed.');

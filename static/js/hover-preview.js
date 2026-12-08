@@ -1,12 +1,12 @@
-import { clamp, el, prefersReducedMotion, siteURL } from './util.js';
+import { clamp, prefersReducedMotion, siteURL } from './util.js';
 
 /* Cursor-side country image preview for the main page globe.
 
    Shows one randomly chosen image from the hovered country's 8 gallery images
-   after the cursor settles. Switching countries fades the current card out
-   before the next image fades in; rapid cursor sweeps or wheel scrolls across
-   many countries suppress intermediate previews completely until the cursor
-   comes to rest. */
+   after the cursor settles. Switching countries retires the outgoing card to
+   its own gentle blur-out layer while the incoming country loads and blooms in
+   immediately beside the cursor; rapid sweeps or wheel scrolls suppress
+   intermediate previews completely until the cursor comes to rest. */
 
 const DWELL_MS = 40;
 const RAPID_HOP_MS = 135;
@@ -19,7 +19,8 @@ const FAST_SETTLE_MS = 80;
 const WHEEL_SETTLE_MS = 105;
 const OCEAN_GRACE_MS = 35;
 
-const FADE_OUT_MS = 165;
+const FADE_OUT_MS = 320;
+const MAX_LEAVING_CARDS = 4;
 const FOLLOW_RATE = 22;
 const SNAP_THRESHOLD_PX = 0.25;
 
@@ -78,7 +79,12 @@ export function mountHoverPreview(host, options = {}) {
       setTarget() {},
       hide() {},
       stop() {},
-      getState: () => ({ state: 'hidden', shownCountry: null, desiredCountry: null }),
+      getState: () => ({
+        state: 'hidden',
+        shownCountry: null,
+        desiredCountry: null,
+        leavingCount: 0,
+      }),
     };
   }
 
@@ -92,25 +98,16 @@ export function mountHoverPreview(host, options = {}) {
   const raf = options.requestAnimationFrame || ((cb) => win.requestAnimationFrame(cb));
   const caf = options.cancelAnimationFrame || ((id) => win.cancelAnimationFrame(id));
 
-  const imgHost = el('div', { class: 'ct-hover-preview-frame' });
-  const card = el(
-    'div',
-    { class: 'ct-hover-preview', 'aria-hidden': 'true' },
-    imgHost,
-  );
-  container.append(card);
+  let activeCard = null;
+  const leavingCards = new Set();
 
-  // State: 'hidden' | 'visible' | 'fading-out'
-  let state = 'hidden';
   let desiredFeature = null;
   let desiredCountry = null;
-  let shownCountry = null;
   let readyPreview = null;
   let loadToken = 0;
   let stopped = false;
 
   let settleTimer = 0;
-  let fadeOutTimer = 0;
   let oceanGraceTimer = 0;
   let revealFrame = 0;
 
@@ -138,13 +135,6 @@ export function mountHoverPreview(host, options = {}) {
     }
   }
 
-  function clearFadeOutTimer() {
-    if (fadeOutTimer) {
-      win.clearTimeout(fadeOutTimer);
-      fadeOutTimer = 0;
-    }
-  }
-
   function clearOceanGrace() {
     if (oceanGraceTimer) {
       win.clearTimeout(oceanGraceTimer);
@@ -167,10 +157,22 @@ export function mountHoverPreview(host, options = {}) {
     followLastAt = 0;
   }
 
-  function cardDimensions() {
+  function createCard(img) {
+    const frame = doc.createElement('div');
+    frame.className = 'ct-hover-preview-frame';
+    frame.append(img);
+
+    const node = doc.createElement('div');
+    node.className = 'ct-hover-preview';
+    node.setAttribute('aria-hidden', 'true');
+    node.append(frame);
+    return { node, frame };
+  }
+
+  function cardDimensions(node) {
     return {
-      width: card.offsetWidth || DEFAULT_WIDTH,
-      height: card.offsetHeight || DEFAULT_HEIGHT,
+      width: node?.offsetWidth || DEFAULT_WIDTH,
+      height: node?.offsetHeight || DEFAULT_HEIGHT,
     };
   }
 
@@ -181,8 +183,8 @@ export function mountHoverPreview(host, options = {}) {
     };
   }
 
-  function computeTargetPosition(clientX, clientY, resetSides) {
-    const { width, height } = cardDimensions();
+  function computeTargetPosition(clientX, clientY, node, resetSides) {
+    const { width, height } = cardDimensions(node);
     const { width: vw, height: vh } = viewportSize();
 
     if (resetSides) {
@@ -247,24 +249,24 @@ export function mountHoverPreview(host, options = {}) {
     };
   }
 
-  function applyTransform(x, y) {
-    card.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0)`;
+  function applyTransform(node, x, y) {
+    node.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0)`;
   }
 
-  function snapPosition() {
-    if (!pointerPos) return;
+  function snapPosition(node) {
+    if (!pointerPos || !node) return;
     stopFollow();
-    const pos = computeTargetPosition(pointerPos.x, pointerPos.y, true);
+    const pos = computeTargetPosition(pointerPos.x, pointerPos.y, node, true);
     currentX = pos.x;
     currentY = pos.y;
     targetX = pos.x;
     targetY = pos.y;
-    applyTransform(currentX, currentY);
+    applyTransform(node, currentX, currentY);
   }
 
   function tickFollow(now) {
     followFrame = 0;
-    if (stopped || state !== 'visible') return;
+    if (stopped || !activeCard) return;
     const dt = followLastAt ? Math.min(0.05, Math.max(0.001, (now - followLastAt) / 1000)) : 0.016;
     followLastAt = now;
 
@@ -278,24 +280,24 @@ export function mountHoverPreview(host, options = {}) {
     ) {
       currentX = targetX;
       currentY = targetY;
-      applyTransform(currentX, currentY);
+      applyTransform(activeCard.node, currentX, currentY);
       followLastAt = 0;
       return;
     }
 
-    applyTransform(currentX, currentY);
+    applyTransform(activeCard.node, currentX, currentY);
     followFrame = raf(tickFollow);
   }
 
   function updateFollowTarget() {
-    if (!pointerPos || state !== 'visible') return;
-    const pos = computeTargetPosition(pointerPos.x, pointerPos.y, false);
+    if (!pointerPos || !activeCard) return;
+    const pos = computeTargetPosition(pointerPos.x, pointerPos.y, activeCard.node, false);
     targetX = pos.x;
     targetY = pos.y;
     if (reducedMotionFn()) {
       currentX = targetX;
       currentY = targetY;
-      applyTransform(currentX, currentY);
+      applyTransform(activeCard.node, currentX, currentY);
       return;
     }
     if (!followFrame) {
@@ -337,8 +339,53 @@ export function mountHoverPreview(host, options = {}) {
     return Math.max(0, fastWait, wheelWait);
   }
 
+  function disposeLeavingCard(card) {
+    if (!leavingCards.has(card)) return;
+    leavingCards.delete(card);
+    if (card.fadeOutTimer) {
+      win.clearTimeout(card.fadeOutTimer);
+      card.fadeOutTimer = 0;
+    }
+    if (card.onTransitionEnd) {
+      card.node.removeEventListener('transitionend', card.onTransitionEnd);
+    }
+    card.node.remove();
+  }
+
+  function retireActiveCard() {
+    clearOceanGrace();
+    clearRevealFrame();
+    if (!activeCard) return;
+
+    const card = activeCard;
+    activeCard = null;
+    stopFollow();
+
+    if (!card.revealed || reducedMotionFn()) {
+      card.node.remove();
+      return;
+    }
+
+    while (leavingCards.size >= MAX_LEAVING_CARDS) {
+      const oldest = leavingCards.values().next().value;
+      if (oldest) disposeLeavingCard(oldest);
+      else break;
+    }
+
+    card.node.classList.add('is-leaving');
+    card.node.classList.remove('is-visible');
+    card.onTransitionEnd = (event) => {
+      if (event.target === card.node && event.propertyName === 'opacity') {
+        disposeLeavingCard(card);
+      }
+    };
+    card.node.addEventListener('transitionend', card.onTransitionEnd);
+    card.fadeOutTimer = win.setTimeout(() => disposeLeavingCard(card), FADE_OUT_MS + 40);
+    leavingCards.add(card);
+  }
+
   function revealReady() {
-    if (stopped || state !== 'hidden' || !readyPreview) return;
+    if (stopped || !readyPreview) return;
     const { country, img, token } = readyPreview;
     if (token !== loadToken || country !== desiredCountry || !pointerPos) {
       readyPreview = null;
@@ -349,50 +396,39 @@ export function mountHoverPreview(host, options = {}) {
       scheduleSettle(wait);
       return;
     }
+
     readyPreview = null;
-    clearFadeOutTimer();
+    if (activeCard) retireActiveCard();
     recentHops.length = 0;
-    imgHost.replaceChildren(img);
-    shownCountry = country;
-    state = 'visible';
-    snapPosition();
-    // Commit opacity: 0 and the snapped position before raising .is-visible.
-    void card.offsetWidth;
-    card.classList.add('is-visible');
-  }
 
-  function completeFadeOut() {
-    if (state !== 'fading-out') return;
-    clearFadeOutTimer();
-    stopFollow();
-    state = 'hidden';
-    shownCountry = null;
-    card.classList.remove('is-visible');
-    imgHost.replaceChildren();
-    if (readyPreview && desiredCountry === readyPreview.country) {
-      clearRevealFrame();
-      revealFrame = raf(() => {
-        revealFrame = 0;
-        revealReady();
-      });
-    }
-  }
-
-  function beginFadeOut() {
-    clearOceanGrace();
-    if (state === 'hidden') return;
-    if (state === 'fading-out') return;
-
-    stopFollow();
-    state = 'fading-out';
-    card.classList.remove('is-visible');
-    clearFadeOutTimer();
+    const { node, frame } = createCard(img);
+    const card = {
+      node,
+      frame,
+      country,
+      revealed: false,
+      fadeOutTimer: 0,
+      onTransitionEnd: null,
+    };
+    activeCard = card;
+    container.append(node);
+    snapPosition(node);
 
     if (reducedMotionFn()) {
-      completeFadeOut();
+      card.revealed = true;
+      node.classList.add('is-visible');
       return;
     }
-    fadeOutTimer = win.setTimeout(completeFadeOut, FADE_OUT_MS + 30);
+
+    // Commit initial opacity: 0 and blur before raising .is-visible.
+    void node.offsetWidth;
+    clearRevealFrame();
+    revealFrame = raf(() => {
+      revealFrame = 0;
+      if (stopped || activeCard !== card) return;
+      card.revealed = true;
+      node.classList.add('is-visible');
+    });
   }
 
   function startLoading() {
@@ -419,9 +455,7 @@ export function mountHoverPreview(host, options = {}) {
           return;
         }
         readyPreview = { country: targetCountry, img, token };
-        if (state === 'hidden') {
-          revealReady();
-        }
+        revealReady();
       })
       .catch(() => {
         if (token === loadToken) readyPreview = null;
@@ -440,7 +474,7 @@ export function mountHoverPreview(host, options = {}) {
     settleTimer = win.setTimeout(() => {
       settleTimer = 0;
       if (readyPreview && readyPreview.country === desiredCountry && readyPreview.token === loadToken) {
-        if (state === 'hidden') revealReady();
+        revealReady();
         return;
       }
       startLoading();
@@ -462,7 +496,7 @@ export function mountHoverPreview(host, options = {}) {
     }
 
     if (usableCountry === desiredCountry) {
-      if (usableCountry && usableCountry === shownCountry) {
+      if (usableCountry && activeCard && activeCard.country === usableCountry) {
         clearOceanGrace();
       }
       return;
@@ -475,12 +509,12 @@ export function mountHoverPreview(host, options = {}) {
     clearSettleTimer();
 
     if (!usableCountry) {
-      if (state === 'visible') {
+      if (activeCard) {
         if (!oceanGraceTimer) {
           oceanGraceTimer = win.setTimeout(() => {
             oceanGraceTimer = 0;
-            if (!desiredCountry && state === 'visible') {
-              beginFadeOut();
+            if (!desiredCountry && activeCard) {
+              retireActiveCard();
             }
           }, OCEAN_GRACE_MS);
         }
@@ -490,12 +524,9 @@ export function mountHoverPreview(host, options = {}) {
 
     clearOceanGrace();
 
-    if (state === 'visible') {
-      if (shownCountry !== usableCountry) {
-        beginFadeOut();
-        scheduleSettle();
-      }
-      return;
+    if (activeCard) {
+      if (activeCard.country === usableCountry) return;
+      retireActiveCard();
     }
 
     scheduleSettle();
@@ -510,13 +541,7 @@ export function mountHoverPreview(host, options = {}) {
     clearRevealFrame();
     clearSettleTimer();
     clearOceanGrace();
-    if (state === 'visible') beginFadeOut();
-  }
-
-  function onTransitionEnd(event) {
-    if (event.target === card && event.propertyName === 'opacity' && state === 'fading-out') {
-      completeFadeOut();
-    }
+    if (activeCard) retireActiveCard();
   }
 
   function onPointerMove(event) {
@@ -542,7 +567,7 @@ export function mountHoverPreview(host, options = {}) {
     prevMovePos = { x, y };
     prevMoveAt = now;
 
-    if (state === 'visible') {
+    if (activeCard) {
       updateFollowTarget();
     }
   }
@@ -567,7 +592,7 @@ export function mountHoverPreview(host, options = {}) {
     readyPreview = null;
     loadToken += 1;
     clearRevealFrame();
-    if (state === 'visible') {
+    if (activeCard) {
       updateFollowTarget();
     } else if (desiredCountry) {
       scheduleSettle();
@@ -582,7 +607,6 @@ export function mountHoverPreview(host, options = {}) {
     hide();
   }
 
-  card.addEventListener('transitionend', onTransitionEnd);
   host.addEventListener('pointermove', onPointerMove, { passive: true });
   host.addEventListener('pointerdown', onPointerDown, { passive: true });
   host.addEventListener('pointerleave', onPointerLeave, { passive: true });
@@ -594,7 +618,6 @@ export function mountHoverPreview(host, options = {}) {
     if (stopped) return;
     stopped = true;
     clearSettleTimer();
-    clearFadeOutTimer();
     clearOceanGrace();
     clearRevealFrame();
     stopFollow();
@@ -602,16 +625,26 @@ export function mountHoverPreview(host, options = {}) {
     readyPreview = null;
     desiredCountry = null;
     desiredFeature = null;
-    shownCountry = null;
-    state = 'hidden';
-    card.removeEventListener('transitionend', onTransitionEnd);
+    if (activeCard) {
+      activeCard.node.remove();
+      activeCard = null;
+    }
+    for (const card of [...leavingCards]) {
+      disposeLeavingCard(card);
+    }
     host.removeEventListener('pointermove', onPointerMove);
     host.removeEventListener('pointerdown', onPointerDown);
     host.removeEventListener('pointerleave', onPointerLeave);
     host.removeEventListener('wheel', onWheel);
     doc.removeEventListener('visibilitychange', onVisibilityChange);
     win.removeEventListener('blur', onWindowBlur);
-    card.remove();
+  }
+
+  function currentCardNode() {
+    if (activeCard) return activeCard.node;
+    let last = null;
+    for (const card of leavingCards) last = card.node;
+    return last;
   }
 
   return {
@@ -619,14 +652,20 @@ export function mountHoverPreview(host, options = {}) {
     hide,
     stop,
     getState() {
+      const state = activeCard
+        ? 'visible'
+        : leavingCards.size
+          ? 'fading-out'
+          : 'hidden';
       return {
         state,
-        shownCountry,
+        shownCountry: activeCard ? activeCard.country : null,
         desiredCountry,
+        leavingCount: leavingCards.size,
         pointerPos,
         targetX,
         targetY,
-        card,
+        card: currentCardNode(),
       };
     },
   };
