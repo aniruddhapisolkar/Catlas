@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
 import { LAND_ALTITUDE, LAND_RESOLUTION, buildSurface, collectPolygonParts, countryPicker, pickGlobe, tuneDepth } from '../static/js/globe-mesh.js';
 import { mountField } from '../static/js/field.js';
+import { mountGallery } from '../static/js/gallery.js';
 import { mountHoverPreview } from '../static/js/hover-preview.js';
 import { COUNTRY_DETAIL_ZOOM, DETAIL_SIZE, zoomPercent, microstateFootprints, projectFootprint, canAssist, nearestFootprint, detailSize, detailTransform } from '../static/js/microstates.js';
 
@@ -246,6 +247,12 @@ function fakeClassList() {
   return {
     add: (...names) => names.forEach(n => set.add(n)),
     remove: (...names) => names.forEach(n => set.delete(n)),
+    toggle: (name, force) => {
+      const on = force === undefined ? !set.has(name) : Boolean(force);
+      if (on) set.add(name);
+      else set.delete(name);
+      return on;
+    },
     contains: name => set.has(name),
   };
 }
@@ -262,6 +269,8 @@ function fakeNode(tag = 'div') {
     children: [],
     classList: fakeClassList(),
     setAttribute(key, value) { node[key] = value; },
+    removeAttribute(key) { delete node[key]; },
+    getBoundingClientRect() { return { width: 320, height: 240 }; },
     append(...items) { node.children.push(...items); },
     replaceChildren(...items) { node.children = items; },
     remove() { node.removed = true; },
@@ -496,3 +505,62 @@ preview.stop();
 assert.equal(callbacks.size, 0);
 assert.equal(preview.getState().state, 'hidden');
 console.log('Hover preview: random image, cross-dissolve handoff, rapid sweep/wheel suppression, edge clamp and teardown passed.');
+
+// Exercise the article CoverFlow gallery spring, 3D geometry and drag velocity.
+previewWin.matchMedia = () => ({ matches: false });
+globalThis.window = previewWin;
+globalThis.requestAnimationFrame = previewWin.requestAnimationFrame;
+globalThis.cancelAnimationFrame = previewWin.cancelAnimationFrame;
+
+const galleryHost = fakeNode('div');
+const gallery = mountGallery(galleryHost, france.images);
+const initial = gallery.getState();
+assert.equal(initial.index, 0);
+assert.equal(initial.cards.length, 8);
+assert.match(initial.cards[0].style.transform, /rotateY\(0\.00deg\) scale\(1\.000\)/);
+assert.equal(initial.cards[0].style.opacity, '1.000');
+assert.equal(initial.cards[0].style.filter, undefined);
+assert.match(initial.cards[1].style.transform, /rotateY\(-[0-9.]+deg\) scale\(0\.880\)/);
+assert.equal(initial.cards[1].style.opacity, '0.750');
+assert.equal(initial.cards[2].style.opacity, '0.500');
+assert.equal(initial.cards[4].style.opacity, '0.000');
+assert.equal(initial.cards[4].disabled, true);
+
+gallery.next();
+let maxPos = 0;
+for (let step = 0; step < 60; step += 1) {
+  clock += 16;
+  flushRaf();
+  maxPos = Math.max(maxPos, gallery.getState().position);
+}
+assert.ok(maxPos <= 1.001, 'critically damped CoverFlow spring must not overshoot');
+assert.equal(gallery.getState().animating, false, 'spring should settle promptly');
+assert.equal(gallery.getState().position, 1);
+assert.equal(gallery.getState().shownIndex, 1);
+assert.match(gallery.getState().cards[0].style.transform, /rotateY\([0-9.]+deg\)/);
+
+// Clicking a visible flanking card glides to it; drag velocity carries forward cleanly.
+gallery.getState().cards[3].dispatch('click', { stopPropagation() {} });
+for (let step = 0; step < 65; step += 1) {
+  clock += 16;
+  flushRaf();
+}
+assert.equal(gallery.getState().position, 3);
+assert.equal(gallery.getState().shownIndex, 3);
+
+const stage = galleryHost.children[0];
+stage.dispatch('pointerdown', { button: 0, clientX: 200 });
+clock += 16;
+stage.dispatch('pointermove', { clientX: 140 });
+clock += 16;
+stage.dispatch('pointermove', { clientX: 80 });
+stage.dispatch('pointerup', {});
+for (let step = 0; step < 65; step += 1) {
+  clock += 16;
+  flushRaf();
+}
+assert.ok(gallery.getState().index >= 4, 'swipe velocity should advance cleanly');
+assert.equal(gallery.getState().animating, false);
+gallery.stop();
+assert.equal(rafQueue.size, 0);
+console.log('Gallery: 3D CoverFlow perspective, critically damped spring, click & swipe passed.');

@@ -903,8 +903,9 @@ body:has(.ct-rail) .lp-header {
   position: relative;
   display: grid;
   place-items: center;
-  padding: clamp(12px, 1.8vw, 22px) 0 clamp(26px, 3vw, 40px);
+  padding: clamp(18px, 2.2vw, 26px) 0 clamp(26px, 3vw, 40px);
   overflow: visible;
+  perspective: 1000px;
   touch-action: pan-y;
 }
 
@@ -915,8 +916,6 @@ body:has(.ct-rail) .lp-header {
 
 .ct-gallery-card:focus-visible {
   outline: none;
-  /* A card the keyboard has focused stays readable even off-centre. */
-  filter: none !important;
 }
 
 .ct-gallery-card:focus-visible .ct-gallery-frame {
@@ -926,8 +925,9 @@ body:has(.ct-rail) .lp-header {
 
 .ct-gallery-track {
   position: relative;
-  width: 82%;
+  width: 78%;
   aspect-ratio: 4 / 3;
+  transform-style: preserve-3d;
 }
 
 .ct-gallery-card {
@@ -939,28 +939,33 @@ body:has(.ct-rail) .lp-header {
   padding: 0;
   border: 0;
   background: none;
-  transform-origin: 50% 62%;
-  will-change: transform, opacity, filter;
+  transform-origin: 50% 50%;
+  backface-visibility: hidden;
+  will-change: transform, opacity;
   cursor: pointer;
 }
 
 .ct-gallery-frame {
+  box-sizing: border-box;
   display: block;
   width: 100%;
   height: 100%;
   overflow: hidden;
   border-radius: var(--ct-radius);
+  border: 1px solid var(--ct-line-soft);
   background: var(--ct-paper-sunk);
-  box-shadow: 0 10px 30px -18px rgb(var(--ct-shadow-rgb) / 0.22);
+  box-shadow: 0 12px 32px -16px rgb(var(--ct-shadow-rgb) / 0.26);
   transition:
-    transform 0.55s var(--ct-ease),
-    box-shadow 0.55s var(--ct-ease);
+    transform 0.32s var(--ct-ease),
+    box-shadow 0.32s var(--ct-ease);
 }
 
 .ct-gallery-frame img {
   display: block;
   width: 100%;
+  max-width: none;
   height: 100%;
+  border-radius: 0;
   object-fit: cover;
 }
 
@@ -973,12 +978,12 @@ body:has(.ct-rail) .lp-header {
 }
 
 .ct-gallery-card.is-active .ct-gallery-frame:hover {
-  transform: translateY(-4px);
+  transform: translateY(-3px);
 }
 
 .ct-gallery-card:not(.is-active) .ct-gallery-frame:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 16px 36px -16px rgb(var(--ct-shadow-rgb) / 0.3);
+  transform: translateY(-6px);
+  box-shadow: 0 18px 38px -16px rgb(var(--ct-shadow-rgb) / 0.32);
 }
 
 /* The numbered placeholder cards are SVG; invert only those so they become
@@ -1275,7 +1280,7 @@ body:has(.lp-not-found) .lp-main {
   }
 
   .ct-gallery-track {
-    width: 88%;
+    width: 80%;
   }
 
   /* The fan bleeds past the rail by design; clip it sideways on narrow
