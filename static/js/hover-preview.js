@@ -8,16 +8,16 @@ import { clamp, el, prefersReducedMotion, siteURL } from './util.js';
    many countries suppress intermediate previews completely until the cursor
    comes to rest. */
 
-const DWELL_MS = 50;
-const RAPID_HOP_MS = 170;
-const HOP_WINDOW_MS = 450;
+const DWELL_MS = 40;
+const RAPID_HOP_MS = 135;
+const HOP_WINDOW_MS = 380;
 const RAPID_HOP_COUNT = 2;
 
-const FAST_SPEED_PX_MS = 0.85;
+const FAST_SPEED_PX_MS = 1.1;
 const FAST_MOVE_MIN_PX = 3;
-const FAST_SETTLE_MS = 120;
-const WHEEL_SETTLE_MS = 140;
-const OCEAN_GRACE_MS = 45;
+const FAST_SETTLE_MS = 80;
+const WHEEL_SETTLE_MS = 105;
+const OCEAN_GRACE_MS = 35;
 
 const FADE_OUT_MS = 130;
 const FOLLOW_RATE = 22;
