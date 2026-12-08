@@ -6293,35 +6293,35 @@
       "flag": "static/flags/pe.svg",
       "images": [
         {
-          "src": "static/images/peru/01.svg",
+          "src": "static/images/peru/01.webp",
           "alt": "Peru, image 1"
         },
         {
-          "src": "static/images/peru/02.svg",
+          "src": "static/images/peru/02.webp",
           "alt": "Peru, image 2"
         },
         {
-          "src": "static/images/peru/03.svg",
+          "src": "static/images/peru/03.webp",
           "alt": "Peru, image 3"
         },
         {
-          "src": "static/images/peru/04.svg",
+          "src": "static/images/peru/04.webp",
           "alt": "Peru, image 4"
         },
         {
-          "src": "static/images/peru/05.svg",
+          "src": "static/images/peru/05.webp",
           "alt": "Peru, image 5"
         },
         {
-          "src": "static/images/peru/06.svg",
+          "src": "static/images/peru/06.webp",
           "alt": "Peru, image 6"
         },
         {
-          "src": "static/images/peru/07.svg",
+          "src": "static/images/peru/07.webp",
           "alt": "Peru, image 7"
         },
         {
-          "src": "static/images/peru/08.svg",
+          "src": "static/images/peru/08.webp",
           "alt": "Peru, image 8"
         }
       ]
