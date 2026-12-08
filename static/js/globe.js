@@ -472,13 +472,27 @@ export async function createGlobe(host, options = {}) {
     let down = null;
     let moved = false;
     let pending = null;
+    let wheelPointer = null;
+    let wheelUntil = 0;
     let hoverFrame = 0;
+    function scheduleHover(event) {
+      pending = event;
+      if (!hoverFrame) hoverFrame = window.requestAnimationFrame(() => {
+        hoverFrame = 0;
+        if (!dragging && !down && pending) {
+          if (hover(featureAt(pending))) wake();
+        }
+      });
+    }
     canvas.addEventListener('pointerdown', event => {
       if (down) moved = true;
       else {
         down = { x: event.clientX, y: event.clientY };
         moved = false;
       }
+      pending = null;
+      wheelPointer = null;
+      wheelUntil = 0;
       hover(null);
       wake();
     });
@@ -488,21 +502,36 @@ export async function createGlobe(host, options = {}) {
         return;
       }
       if (event.pointerType === 'touch') return;
-      pending = event;
-      if (!hoverFrame) hoverFrame = window.requestAnimationFrame(() => {
-        hoverFrame = 0;
-        if (!dragging && pending) {
-          if (hover(featureAt(pending))) wake();
-        }
-      });
+      if (wheelPointer) {
+        wheelPointer = { clientX: event.clientX, clientY: event.clientY };
+      }
+      scheduleHover(event);
+    });
+    canvas.addEventListener('wheel', event => {
+      if (down || dragging) return;
+      wheelPointer = { clientX: event.clientX, clientY: event.clientY };
+      wheelUntil = performance.now() + 500;
+      scheduleHover(wheelPointer);
+    }, { passive: true });
+    controls?.addEventListener('change', () => {
+      if (!down && !dragging && wheelPointer && performance.now() < wheelUntil) {
+        scheduleHover(wheelPointer);
+      }
     });
     canvas.addEventListener('pointerleave', () => {
       pending = null;
+      wheelPointer = null;
+      wheelUntil = 0;
       hover(null);
       wake();
     });
     window.addEventListener('pointerup', () => { down = null; });
-    window.addEventListener('pointercancel', () => { down = null; moved = true; });
+    window.addEventListener('pointercancel', () => {
+      down = null;
+      moved = true;
+      wheelPointer = null;
+      wheelUntil = 0;
+    });
     canvas.addEventListener('click', event => {
       if (moved) return;
       const feature = featureAt(event);

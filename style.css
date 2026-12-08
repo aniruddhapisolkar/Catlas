@@ -619,6 +619,57 @@ body:has(.ct-home) .lp-footer {
   letter-spacing: 0.12em;
 }
 
+/* Cursor-side country image preview (home globe only) */
+.ct-hover-preview {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 60;
+  width: clamp(168px, 16vw, 224px);
+  aspect-ratio: 4 / 3;
+  opacity: 0;
+  pointer-events: none;
+  will-change: transform, opacity;
+  transition: opacity 0.2s var(--ct-ease);
+}
+
+.ct-hover-preview.is-visible {
+  opacity: 1;
+  transition-duration: 0.28s;
+}
+
+.ct-hover-preview-frame {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: var(--ct-radius);
+  border: 1px solid var(--ct-line-soft);
+  background: var(--ct-paper-sunk);
+  box-shadow: 0 14px 36px -14px rgb(var(--ct-shadow-rgb) / 0.28),
+    0 2px 10px -4px rgb(var(--ct-shadow-rgb) / 0.12);
+  transform: scale(0.97);
+  transform-origin: center center;
+  transition: transform 0.2s var(--ct-ease);
+}
+
+.ct-hover-preview.is-visible .ct-hover-preview-frame {
+  transform: scale(1);
+  transition-duration: 0.28s;
+}
+
+.ct-hover-preview img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+[data-theme="dark"] .ct-hover-preview img.is-placeholder {
+  filter: invert(1) hue-rotate(180deg) brightness(1.8);
+}
+
 /* Mascot field */
 .ct-field {
   position: relative;

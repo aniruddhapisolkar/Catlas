@@ -4,6 +4,7 @@ import { mountSearch } from './search.js';
 import { mountThemeToggle } from './theme.js';
 import { mountGallery } from './gallery.js';
 import { createGlobe, fillCaption, mountArticleAtlas } from './globe.js';
+import { mountHoverPreview } from './hover-preview.js';
 import { mountField } from './field.js';
 
 /* One entry point for every page: it mounts the parts that are present. */
@@ -28,16 +29,22 @@ async function boot() {
   const globe = document.querySelector('[data-globe="home"]');
   if (globe) {
     const caption = document.querySelector('[data-globe-caption]');
+    const preview = mountHoverPreview(globe);
     createGlobe(globe, {
       countries: index,
       pointOfView: { lat: 24, lng: 10, altitude: 1.72 },
       onHover({ feature, country }) {
         fillCaption(caption, feature, country);
+        preview.setTarget({ feature, country });
       },
       onSelect(country) {
+        preview.hide();
         window.location.assign(siteURL(country.url));
       },
-    }).catch((error) => console.warn('[catlas] globe unavailable', error));
+    }).catch((error) => {
+      preview.stop();
+      console.warn('[catlas] globe unavailable', error);
+    });
   }
 
   const field = document.querySelector('[data-field]');

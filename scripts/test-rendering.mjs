@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
 import { LAND_ALTITUDE, LAND_RESOLUTION, buildSurface, collectPolygonParts, countryPicker, pickGlobe, tuneDepth } from '../static/js/globe-mesh.js';
 import { mountField } from '../static/js/field.js';
+import { mountHoverPreview } from '../static/js/hover-preview.js';
 import { COUNTRY_DETAIL_ZOOM, DETAIL_SIZE, zoomPercent, microstateFootprints, projectFootprint, canAssist, nearestFootprint, detailSize, detailTransform } from '../static/js/microstates.js';
 
 // Exercise the exact tessellator shipped to browsers, without requiring a
@@ -237,3 +238,251 @@ assert.equal(cat.getState().x, bed);
 cat.stop();
 assert.equal(callbacks.size, 0);
 console.log('Cat: sleep → wake → walk → sit → pet → uninterrupted walk home → sleep passed.');
+
+// Exercise the main-page hover preview state machine with deterministic timers,
+// fake DOM nodes and controlled image loading.
+function fakeClassList() {
+  const set = new Set();
+  return {
+    add: (...names) => names.forEach(n => set.add(n)),
+    remove: (...names) => names.forEach(n => set.delete(n)),
+    contains: name => set.has(name),
+  };
+}
+function fakeNode(tag = 'div') {
+  const listeners = new Map();
+  const node = {
+    tagName: tag.toUpperCase(),
+    className: '',
+    textContent: '',
+    style: {},
+    dataset: {},
+    offsetWidth: 200,
+    offsetHeight: 150,
+    children: [],
+    classList: fakeClassList(),
+    setAttribute(key, value) { node[key] = value; },
+    append(...items) { node.children.push(...items); },
+    replaceChildren(...items) { node.children = items; },
+    remove() { node.removed = true; },
+    addEventListener(type, fn) {
+      if (!listeners.has(type)) listeners.set(type, new Set());
+      listeners.get(type).add(fn);
+    },
+    removeEventListener(type, fn) {
+      listeners.get(type)?.delete(fn);
+    },
+    dispatch(type, event = {}) {
+      for (const fn of [...(listeners.get(type) || [])]) {
+        fn({ target: node, ...event });
+      }
+    },
+  };
+  return node;
+}
+
+const rafQueue = new Map();
+let rafId = 0;
+function flushRaf() {
+  const entries = [...rafQueue.entries()];
+  rafQueue.clear();
+  for (const [, fn] of entries) fn(clock);
+}
+async function flushMicrotasks() {
+  for (let i = 0; i < 6; i += 1) await Promise.resolve();
+}
+
+const previewBody = fakeNode('body');
+const previewHost = fakeNode('div');
+const previewDoc = {
+  hidden: false,
+  body: previewBody,
+  createElement: tag => fakeNode(tag),
+  addEventListener: previewBody.addEventListener,
+  removeEventListener: previewBody.removeEventListener,
+};
+const previewWin = {
+  innerWidth: 1280,
+  innerHeight: 800,
+  addEventListener: fakeNode('win').addEventListener,
+  removeEventListener: fakeNode('win').removeEventListener,
+  setTimeout: globalThis.window.setTimeout,
+  clearTimeout: globalThis.window.clearTimeout,
+  requestAnimationFrame(fn) { rafQueue.set(++rafId, fn); return rafId; },
+  cancelAnimationFrame(id) { rafQueue.delete(id); },
+};
+globalThis.document = previewDoc;
+
+const loads = [];
+const pendingLoads = [];
+const mockLoadImage = src => new Promise((resolve, reject) => {
+  loads.push(src);
+  pendingLoads.push({ src, resolve, reject });
+});
+async function resolveLatestLoad() {
+  const job = pendingLoads.pop();
+  assert.ok(job, 'expected pending image load');
+  const img = fakeNode('img');
+  img.src = job.src;
+  if (/\/0[1-8]\.svg$/.test(job.src)) img.classList.add('is-placeholder');
+  job.resolve(img);
+  await flushMicrotasks();
+  return img;
+}
+
+const makeCountry = (slug, ext = 'webp') => ({
+  slug,
+  name: slug,
+  images: Array.from({ length: 8 }, (_, i) => ({
+    src: `static/images/${slug}/0${i + 1}.${ext}`,
+    alt: `${slug} ${i + 1}`,
+  })),
+});
+const countriesList = ['france', 'germany', 'switzerland', 'italy', 'austria', 'czechia']
+  .map(slug => makeCountry(slug, slug === 'germany' ? 'svg' : 'webp'));
+const [france, germany, switzerland, italy, austria, czechia] = countriesList;
+const featuresMap = new Map(countriesList.map(c => [c.slug, { properties: { NAME: c.name } }]));
+let randomSeq = 0;
+const preview = mountHoverPreview(previewHost, {
+  document: previewDoc,
+  window: previewWin,
+  container: previewBody,
+  now: () => clock,
+  random: () => { randomSeq = (randomSeq + 0.37) % 1; return randomSeq; },
+  prefersReducedMotion: () => false,
+  requestAnimationFrame: previewWin.requestAnimationFrame,
+  cancelAnimationFrame: previewWin.cancelAnimationFrame,
+  loadImage: mockLoadImage,
+});
+
+// 1. Settle on France -> loads one random image and fades in next to cursor.
+previewHost.dispatch('pointermove', { clientX: 400, clientY: 300, pointerType: 'mouse' });
+preview.setTarget({ feature: featuresMap.get('france'), country: france });
+advance(120);
+assert.equal(loads.length, 0, 'must wait for dwell before loading');
+advance(60);
+assert.equal(loads.length, 1);
+assert.match(loads[0], /^static\/images\/france\/0[1-8]\.webp$/);
+assert.equal(preview.getState().state, 'hidden', 'must wait for image load/decode before fading in');
+await resolveLatestLoad();
+assert.equal(preview.getState().state, 'visible');
+assert.equal(preview.getState().shownCountry, france);
+assert.ok(preview.getState().card.classList.contains('is-visible'));
+assert.equal(preview.getState().card.style.transform, 'translate3d(420.0px, 318.0px, 0)');
+const firstFranceSrc = loads[0];
+
+// 2. Move to Germany -> France fades out first, Germany loads and fades in after fade-out.
+previewHost.dispatch('pointermove', { clientX: 430, clientY: 310, pointerType: 'mouse' });
+preview.setTarget({ feature: featuresMap.get('germany'), country: germany });
+assert.equal(preview.getState().state, 'fading-out');
+assert.equal(preview.getState().card.classList.contains('is-visible'), false);
+advance(170);
+assert.equal(loads.length, 2);
+assert.match(loads[1], /^static\/images\/germany\/0[1-8]\.svg$/);
+const germanyImg = await resolveLatestLoad();
+assert.ok(germanyImg.classList.contains('is-placeholder'));
+assert.equal(preview.getState().state, 'fading-out', 'next country must wait until old card finishes fading out');
+preview.getState().card.dispatch('transitionend', { propertyName: 'opacity' });
+assert.equal(preview.getState().state, 'hidden');
+flushRaf();
+assert.equal(preview.getState().state, 'visible');
+assert.equal(preview.getState().shownCountry, germany);
+assert.ok(preview.getState().card.classList.contains('is-visible'));
+
+// 3. Re-hover France after ocean exit -> avoids repeating the exact previous France image.
+preview.setTarget({ feature: null, country: null });
+advance(80);
+assert.equal(preview.getState().state, 'fading-out');
+advance(240);
+assert.equal(preview.getState().state, 'hidden');
+previewHost.dispatch('pointermove', { clientX: 410, clientY: 305, pointerType: 'mouse' });
+preview.setTarget({ feature: featuresMap.get('france'), country: france });
+advance(180);
+assert.equal(loads.length, 3);
+assert.notEqual(loads[2], firstFranceSrc, 're-hovering a country should pick a different image');
+await resolveLatestLoad();
+assert.equal(preview.getState().state, 'visible');
+
+// 4. Rapidly sweep/jump across many countries -> fades out active card, skips intermediates, shows final only.
+const loadsBeforeSweep = loads.length;
+const sweep = [
+  [germany, 520, 310],
+  [switzerland, 610, 320],
+  [italy, 700, 330],
+  [austria, 790, 340],
+  [czechia, 860, 345],
+];
+for (const [country, x, y] of sweep) {
+  advance(35);
+  previewHost.dispatch('pointermove', { clientX: x, clientY: y, pointerType: 'mouse' });
+  preview.setTarget({ feature: featuresMap.get(country.slug), country });
+}
+assert.equal(preview.getState().state, 'fading-out');
+assert.equal(loads.length, loadsBeforeSweep, 'rapid jumps must not load intermediate countries');
+advance(240);
+assert.equal(preview.getState().state, 'hidden');
+assert.equal(loads.length, loadsBeforeSweep, 'must still wait for calm settle after rapid hops');
+advance(100);
+assert.equal(loads.length, loadsBeforeSweep + 1, 'only the settled destination country loads');
+assert.match(loads[loads.length - 1], /^static\/images\/czechia\/0[1-8]\.webp$/);
+await resolveLatestLoad();
+assert.equal(preview.getState().state, 'visible');
+assert.equal(preview.getState().shownCountry, czechia);
+
+// 5. Rapid wheel scrolling suppresses preview until scrolling settles on final country.
+previewHost.dispatch('pointermove', { clientX: 500, clientY: 250, pointerType: 'mouse' });
+preview.setTarget({ feature: featuresMap.get('france'), country: france });
+advance(240);
+assert.equal(preview.getState().state, 'hidden');
+const loadsBeforeWheel = loads.length;
+for (const country of [germany, switzerland, italy]) {
+  previewHost.dispatch('wheel', { clientX: 500, clientY: 250 });
+  preview.setTarget({ feature: featuresMap.get(country.slug), country });
+  advance(60);
+}
+assert.equal(loads.length, loadsBeforeWheel, 'must not load while rapidly wheeling');
+advance(240);
+assert.equal(loads.length, loadsBeforeWheel + 1);
+assert.match(loads[loads.length - 1], /^static\/images\/italy\/0[1-8]\.webp$/);
+await resolveLatestLoad();
+assert.equal(preview.getState().state, 'visible');
+assert.equal(preview.getState().shownCountry, italy);
+
+// 6. Brief ocean gap keeps current country steady; real ocean exit or drag hides; stale loads ignored.
+preview.setTarget({ feature: null, country: null });
+advance(30);
+preview.setTarget({ feature: featuresMap.get('italy'), country: italy });
+advance(80);
+assert.equal(preview.getState().state, 'visible', 'brief water gap must not flicker');
+
+previewHost.dispatch('pointerdown');
+assert.equal(preview.getState().state, 'fading-out');
+advance(250);
+assert.equal(preview.getState().state, 'hidden');
+
+// Stale load after leaving country must not reveal.
+previewHost.dispatch('pointermove', { clientX: 1230, clientY: 770, pointerType: 'mouse' });
+preview.setTarget({ feature: featuresMap.get('austria'), country: austria });
+advance(300);
+assert.equal(loads.length, loadsBeforeWheel + 2);
+preview.setTarget({ feature: null, country: null });
+await resolveLatestLoad();
+assert.equal(preview.getState().state, 'hidden');
+
+// Edge flipping near bottom-right corner keeps preview inside viewport bounds.
+previewHost.dispatch('pointermove', { clientX: 1230, clientY: 770, pointerType: 'mouse' });
+preview.setTarget({ feature: featuresMap.get('austria'), country: austria });
+advance(300);
+await resolveLatestLoad();
+assert.equal(preview.getState().state, 'visible');
+assert.equal(preview.getState().card.style.transform, 'translate3d(1010.0px, 602.0px, 0)');
+
+// Touch input clears preview.
+previewHost.dispatch('pointermove', { clientX: 200, clientY: 200, pointerType: 'touch' });
+assert.equal(preview.getState().state, 'fading-out');
+advance(240);
+
+preview.stop();
+assert.equal(callbacks.size, 0);
+assert.equal(preview.getState().card.removed, true);
+console.log('Hover preview: random image, fade out/in handoff, rapid sweep/wheel suppression, edge clamp and teardown passed.');
