@@ -630,12 +630,12 @@ body:has(.ct-home) .lp-footer {
   opacity: 0;
   pointer-events: none;
   will-change: transform, opacity;
-  transition: opacity 0.13s cubic-bezier(0.4, 0, 1, 1);
+  transition: opacity 0.165s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .ct-hover-preview.is-visible {
   opacity: 1;
-  transition: opacity 0.14s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: opacity 0.24s var(--ct-ease);
 }
 
 .ct-hover-preview-frame {
@@ -647,21 +647,21 @@ body:has(.ct-home) .lp-footer {
   background: var(--ct-paper-sunk);
   box-shadow: 0 14px 36px -14px rgb(var(--ct-shadow-rgb) / 0.28),
     0 2px 10px -4px rgb(var(--ct-shadow-rgb) / 0.12);
-  filter: blur(22px);
-  transform: scale(0.92);
+  filter: blur(14px);
+  transform: scale(0.975);
   transform-origin: center center;
   will-change: transform, filter;
   transition:
-    filter 0.11s cubic-bezier(0.16, 1, 0.3, 1),
-    transform 0.13s var(--ct-ease);
+    filter 0.165s var(--ct-ease),
+    transform 0.165s var(--ct-ease);
 }
 
 .ct-hover-preview.is-visible .ct-hover-preview-frame {
   filter: blur(0px);
   transform: scale(1);
   transition:
-    filter 0.23s cubic-bezier(0.35, 0, 0.2, 1),
-    transform 0.21s var(--ct-ease);
+    filter 0.28s cubic-bezier(0.33, 0, 0.2, 1),
+    transform 0.24s var(--ct-ease);
 }
 
 .ct-hover-preview img {

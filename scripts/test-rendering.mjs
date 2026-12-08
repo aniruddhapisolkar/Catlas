@@ -393,7 +393,7 @@ assert.ok(preview.getState().card.classList.contains('is-visible'));
 preview.setTarget({ feature: null, country: null });
 advance(40);
 assert.equal(preview.getState().state, 'fading-out');
-advance(170);
+advance(205);
 assert.equal(preview.getState().state, 'hidden');
 previewHost.dispatch('pointermove', { clientX: 410, clientY: 305, pointerType: 'mouse' });
 preview.setTarget({ feature: featuresMap.get('france'), country: france });
@@ -421,7 +421,7 @@ assert.equal(preview.getState().state, 'fading-out');
 assert.equal(loads.length, loadsBeforeSweep, 'rapid jumps must not load intermediate countries');
 advance(125);
 assert.equal(loads.length, loadsBeforeSweep, 'must still wait for calm settle after rapid hops');
-advance(45);
+advance(75);
 assert.equal(preview.getState().state, 'hidden');
 assert.equal(loads.length, loadsBeforeSweep + 1, 'only the settled destination country loads');
 assert.match(loads[loads.length - 1], /^static\/images\/czechia\/0[1-8]\.webp$/);
@@ -457,7 +457,7 @@ assert.equal(preview.getState().state, 'visible', 'brief water gap must not flic
 
 previewHost.dispatch('pointerdown');
 assert.equal(preview.getState().state, 'fading-out');
-advance(180);
+advance(205);
 assert.equal(preview.getState().state, 'hidden');
 
 // Stale load after leaving country must not reveal.

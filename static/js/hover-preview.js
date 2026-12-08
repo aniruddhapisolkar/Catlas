@@ -19,7 +19,7 @@ const FAST_SETTLE_MS = 80;
 const WHEEL_SETTLE_MS = 105;
 const OCEAN_GRACE_MS = 35;
 
-const FADE_OUT_MS = 130;
+const FADE_OUT_MS = 165;
 const FOLLOW_RATE = 22;
 const SNAP_THRESHOLD_PX = 0.25;
 
