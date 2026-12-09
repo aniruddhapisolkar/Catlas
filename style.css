@@ -955,6 +955,8 @@ body:has(.ct-rail) .lp-header {
   border: 1px solid var(--ct-line-soft);
   background: var(--ct-paper-sunk);
   box-shadow: 0 12px 32px -16px rgb(var(--ct-shadow-rgb) / 0.26);
+  filter: blur(var(--ct-card-blur, 0px));
+  will-change: transform, filter;
   transition:
     transform 0.32s var(--ct-ease),
     box-shadow 0.32s var(--ct-ease);

@@ -17,8 +17,12 @@ const COVERFLOW = {
   tiltSlope: 1.9,
   shrink: 0.12,
   minScale: 0.68,
-  fadeStep: 0.25,
-  fadeTail: 0.75,
+  fadeStep: 0.18,
+  fadeTail: 1.1,
+  /* Depth of field: each step away from the focused card adds blur, so the
+     fan reads as one sharp print among receding soft ones. */
+  blurStep: 2.4,
+  blurMax: 11,
 };
 
 export function mountGallery(host, images, options = {}) {
@@ -122,12 +126,19 @@ export function mountGallery(host, images, options = {}) {
         absolute <= 2
           ? 1 - absolute * COVERFLOW.fadeStep
           : clamp(0.5 * (1 - (absolute - 2) / COVERFLOW.fadeTail), 0, 0.5);
+      /* Defocus grows with distance, easing in softly so neighbours stay
+         legible while the tail melts away. */
+      const blur = Math.min(
+        COVERFLOW.blurMax,
+        Math.pow(absolute, 1.15) * COVERFLOW.blurStep,
+      );
       const visible = opacity > 0.005;
       const pressable = visible && absolute < 2.2;
 
       const card = cards[i];
       card.style.transform = `translate3d(${x.toFixed(2)}px, 0px, ${z.toFixed(2)}px) rotateY(${rotateY.toFixed(2)}deg) scale(${scale.toFixed(3)})`;
       card.style.opacity = opacity.toFixed(3);
+      card.style.setProperty('--ct-card-blur', `${blur.toFixed(2)}px`);
       card.style.zIndex = String(100 - Math.round(absolute * 10));
       card.style.pointerEvents = pressable ? 'auto' : 'none';
       card.disabled = !visible;
