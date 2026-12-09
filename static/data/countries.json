@@ -951,35 +951,35 @@
       "flag": "static/flags/bo.svg",
       "images": [
         {
-          "src": "static/images/bolivia/01.svg",
+          "src": "static/images/bolivia/01.webp",
           "alt": "Bolivia, image 1"
         },
         {
-          "src": "static/images/bolivia/02.svg",
+          "src": "static/images/bolivia/02.webp",
           "alt": "Bolivia, image 2"
         },
         {
-          "src": "static/images/bolivia/03.svg",
+          "src": "static/images/bolivia/03.webp",
           "alt": "Bolivia, image 3"
         },
         {
-          "src": "static/images/bolivia/04.svg",
+          "src": "static/images/bolivia/04.webp",
           "alt": "Bolivia, image 4"
         },
         {
-          "src": "static/images/bolivia/05.svg",
+          "src": "static/images/bolivia/05.webp",
           "alt": "Bolivia, image 5"
         },
         {
-          "src": "static/images/bolivia/06.svg",
+          "src": "static/images/bolivia/06.webp",
           "alt": "Bolivia, image 6"
         },
         {
-          "src": "static/images/bolivia/07.svg",
+          "src": "static/images/bolivia/07.webp",
           "alt": "Bolivia, image 7"
         },
         {
-          "src": "static/images/bolivia/08.svg",
+          "src": "static/images/bolivia/08.webp",
           "alt": "Bolivia, image 8"
         }
       ]
