@@ -364,12 +364,9 @@ const preview = mountHoverPreview(previewHost, {
   loadImage: mockLoadImage,
 });
 
-// 1. Settle on France -> loads one random image and fades in next to cursor.
+// 1. Hover France -> immediately loads one random image and fades in next to cursor.
 previewHost.dispatch('pointermove', { clientX: 400, clientY: 300, pointerType: 'mouse' });
 preview.setTarget({ feature: featuresMap.get('france'), country: france });
-advance(10);
-assert.equal(loads.length, 0, 'must wait for dwell before loading');
-advance(10);
 assert.equal(loads.length, 1);
 assert.match(loads[0], /^static\/images\/france\/0[1-8]\.webp$/);
 assert.equal(preview.getState().state, 'hidden', 'must wait for image load/decode before fading in');
@@ -389,7 +386,6 @@ assert.equal(preview.getState().state, 'fading-out');
 assert.equal(preview.getState().leavingCount, 1);
 assert.equal(franceCard.classList.contains('is-visible'), false);
 assert.ok(franceCard.classList.contains('is-leaving'));
-advance(25);
 assert.equal(loads.length, 2);
 assert.match(loads[1], /^static\/images\/germany\/0[1-8]\.svg$/);
 const germanyImg = await resolveLatestLoad();
@@ -411,14 +407,13 @@ advance(270);
 assert.equal(preview.getState().state, 'hidden');
 previewHost.dispatch('pointermove', { clientX: 410, clientY: 305, pointerType: 'mouse' });
 preview.setTarget({ feature: featuresMap.get('france'), country: france });
-advance(25);
 assert.equal(loads.length, 3);
 assert.notEqual(loads[2], firstFranceSrc, 're-hovering a country should pick a different image');
 await resolveLatestLoad();
 flushRaf();
 assert.equal(preview.getState().state, 'visible');
 
-// 4. Rapidly sweep/jump across many countries -> fades out active card, skips intermediates, shows final only.
+// 4. Rapidly sweep/jump across many countries -> fades out active card and loads final country immediately.
 const loadsBeforeSweep = loads.length;
 const sweep = [
   [germany, 520, 310],
@@ -433,18 +428,13 @@ for (const [country, x, y] of sweep) {
   preview.setTarget({ feature: featuresMap.get(country.slug), country });
 }
 assert.equal(preview.getState().state, 'fading-out');
-assert.equal(loads.length, loadsBeforeSweep, 'rapid jumps must not load intermediate countries');
-advance(60);
-assert.equal(loads.length, loadsBeforeSweep, 'must still wait for calm settle after rapid hops');
-advance(20);
-assert.equal(loads.length, loadsBeforeSweep + 1, 'only the settled destination country loads');
 assert.match(loads[loads.length - 1], /^static\/images\/czechia\/0[1-8]\.webp$/);
 await resolveLatestLoad();
 flushRaf();
 assert.equal(preview.getState().state, 'visible');
 assert.equal(preview.getState().shownCountry, czechia);
 
-// 5. Rapid wheel scrolling suppresses preview until scrolling settles on final country.
+// 5. Wheel scrolling over countries loads the latest hovered country immediately.
 previewHost.dispatch('pointermove', { clientX: 500, clientY: 250, pointerType: 'mouse' });
 preview.setTarget({ feature: featuresMap.get('france'), country: france });
 advance(20);
@@ -454,9 +444,7 @@ for (const country of [germany, switzerland, italy]) {
   preview.setTarget({ feature: featuresMap.get(country.slug), country });
   advance(50);
 }
-assert.equal(loads.length, loadsBeforeWheel, 'must not load while rapidly wheeling');
-advance(40);
-assert.equal(loads.length, loadsBeforeWheel + 1);
+assert.ok(loads.length > loadsBeforeWheel);
 assert.match(loads[loads.length - 1], /^static\/images\/italy\/0[1-8]\.webp$/);
 await resolveLatestLoad();
 flushRaf();
@@ -476,10 +464,11 @@ advance(270);
 assert.equal(preview.getState().state, 'hidden');
 
 // Stale load after leaving country must not reveal.
+const loadsBeforeAustria = loads.length;
 previewHost.dispatch('pointermove', { clientX: 1230, clientY: 770, pointerType: 'mouse' });
 preview.setTarget({ feature: featuresMap.get('austria'), country: austria });
 advance(300);
-assert.equal(loads.length, loadsBeforeWheel + 2);
+assert.equal(loads.length, loadsBeforeAustria + 1);
 preview.setTarget({ feature: null, country: null });
 await resolveLatestLoad();
 flushRaf();

@@ -8,15 +8,15 @@ import { clamp, prefersReducedMotion, siteURL } from './util.js';
    immediately beside the cursor; rapid sweeps or wheel scrolls suppress
    intermediate previews completely until the cursor comes to rest. */
 
-const DWELL_MS = 18;
-const RAPID_HOP_MS = 75;
+const DWELL_MS = 0;
+const RAPID_HOP_MS = 0;
 const HOP_WINDOW_MS = 280;
 const RAPID_HOP_COUNT = 3;
 
 const FAST_SPEED_PX_MS = 1.8;
 const FAST_MOVE_MIN_PX = 3;
-const FAST_SETTLE_MS = 45;
-const WHEEL_SETTLE_MS = 75;
+const FAST_SETTLE_MS = 0;
+const WHEEL_SETTLE_MS = 0;
 const OCEAN_GRACE_MS = 30;
 
 const FADE_OUT_MS = 220;
@@ -471,6 +471,14 @@ export function mountHoverPreview(host, options = {}) {
     const delay = delayOverride != null
       ? Math.max(0, delayOverride)
       : Math.max(dwell, quietRemaining(now));
+    if (delay === 0) {
+      if (readyPreview && readyPreview.country === desiredCountry && readyPreview.token === loadToken) {
+        revealReady();
+      } else {
+        startLoading();
+      }
+      return;
+    }
     settleTimer = win.setTimeout(() => {
       settleTimer = 0;
       if (readyPreview && readyPreview.country === desiredCountry && readyPreview.token === loadToken) {
