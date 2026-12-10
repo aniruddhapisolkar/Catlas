@@ -19,7 +19,7 @@ const FAST_SETTLE_MS = 0;
 const WHEEL_SETTLE_MS = 0;
 const OCEAN_GRACE_MS = 30;
 
-const FADE_OUT_MS = 220;
+const FADE_OUT_MS = 120;
 const MAX_LEAVING_CARDS = 4;
 const FOLLOW_RATE = 24;
 const SNAP_THRESHOLD_PX = 0.25;

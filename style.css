@@ -630,7 +630,7 @@ body:has(.ct-home) .lp-footer {
   opacity: 0;
   pointer-events: none;
   will-change: transform, opacity;
-  transition: opacity 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: opacity 0.12s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .ct-hover-preview.is-leaving {
@@ -639,7 +639,7 @@ body:has(.ct-home) .lp-footer {
 
 .ct-hover-preview.is-visible {
   opacity: 1;
-  transition: opacity 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: opacity 0.12s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .ct-hover-preview-frame {
@@ -651,21 +651,21 @@ body:has(.ct-home) .lp-footer {
   background: var(--ct-paper-sunk);
   box-shadow: 0 14px 36px -14px rgb(var(--ct-shadow-rgb) / 0.28),
     0 2px 10px -4px rgb(var(--ct-shadow-rgb) / 0.12);
-  filter: blur(10px);
-  transform: scale(0.96);
+  filter: blur(4px);
+  transform: scale(0.97);
   transform-origin: center center;
   will-change: transform, filter;
   transition:
-    filter 0.22s cubic-bezier(0.22, 1, 0.36, 1),
-    transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+    filter 0.12s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.12s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .ct-hover-preview.is-visible .ct-hover-preview-frame {
   filter: blur(0px);
   transform: scale(1);
   transition:
-    filter 0.28s cubic-bezier(0.22, 1, 0.36, 1),
-    transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+    filter 0.14s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.14s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .ct-hover-preview img {
