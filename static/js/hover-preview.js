@@ -8,20 +8,20 @@ import { clamp, prefersReducedMotion, siteURL } from './util.js';
    immediately beside the cursor; rapid sweeps or wheel scrolls suppress
    intermediate previews completely until the cursor comes to rest. */
 
-const DWELL_MS = 40;
-const RAPID_HOP_MS = 135;
-const HOP_WINDOW_MS = 380;
-const RAPID_HOP_COUNT = 2;
+const DWELL_MS = 18;
+const RAPID_HOP_MS = 75;
+const HOP_WINDOW_MS = 280;
+const RAPID_HOP_COUNT = 3;
 
-const FAST_SPEED_PX_MS = 1.1;
+const FAST_SPEED_PX_MS = 1.8;
 const FAST_MOVE_MIN_PX = 3;
-const FAST_SETTLE_MS = 80;
-const WHEEL_SETTLE_MS = 105;
-const OCEAN_GRACE_MS = 35;
+const FAST_SETTLE_MS = 45;
+const WHEEL_SETTLE_MS = 75;
+const OCEAN_GRACE_MS = 30;
 
-const FADE_OUT_MS = 320;
+const FADE_OUT_MS = 220;
 const MAX_LEAVING_CARDS = 4;
-const FOLLOW_RATE = 22;
+const FOLLOW_RATE = 24;
 const SNAP_THRESHOLD_PX = 0.25;
 
 const OFFSET_X = 20;

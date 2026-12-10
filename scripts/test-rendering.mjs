@@ -367,9 +367,9 @@ const preview = mountHoverPreview(previewHost, {
 // 1. Settle on France -> loads one random image and fades in next to cursor.
 previewHost.dispatch('pointermove', { clientX: 400, clientY: 300, pointerType: 'mouse' });
 preview.setTarget({ feature: featuresMap.get('france'), country: france });
-advance(25);
+advance(10);
 assert.equal(loads.length, 0, 'must wait for dwell before loading');
-advance(25);
+advance(10);
 assert.equal(loads.length, 1);
 assert.match(loads[0], /^static\/images\/france\/0[1-8]\.webp$/);
 assert.equal(preview.getState().state, 'hidden', 'must wait for image load/decode before fading in');
@@ -389,7 +389,7 @@ assert.equal(preview.getState().state, 'fading-out');
 assert.equal(preview.getState().leavingCount, 1);
 assert.equal(franceCard.classList.contains('is-visible'), false);
 assert.ok(franceCard.classList.contains('is-leaving'));
-advance(50);
+advance(25);
 assert.equal(loads.length, 2);
 assert.match(loads[1], /^static\/images\/germany\/0[1-8]\.svg$/);
 const germanyImg = await resolveLatestLoad();
@@ -405,13 +405,13 @@ assert.equal(franceCard.removed, true);
 
 // 3. Re-hover France after ocean exit -> avoids repeating the exact previous France image.
 preview.setTarget({ feature: null, country: null });
-advance(40);
+advance(35);
 assert.equal(preview.getState().state, 'fading-out');
-advance(370);
+advance(270);
 assert.equal(preview.getState().state, 'hidden');
 previewHost.dispatch('pointermove', { clientX: 410, clientY: 305, pointerType: 'mouse' });
 preview.setTarget({ feature: featuresMap.get('france'), country: france });
-advance(50);
+advance(25);
 assert.equal(loads.length, 3);
 assert.notEqual(loads[2], firstFranceSrc, 're-hovering a country should pick a different image');
 await resolveLatestLoad();
@@ -434,9 +434,9 @@ for (const [country, x, y] of sweep) {
 }
 assert.equal(preview.getState().state, 'fading-out');
 assert.equal(loads.length, loadsBeforeSweep, 'rapid jumps must not load intermediate countries');
-advance(125);
+advance(60);
 assert.equal(loads.length, loadsBeforeSweep, 'must still wait for calm settle after rapid hops');
-advance(25);
+advance(20);
 assert.equal(loads.length, loadsBeforeSweep + 1, 'only the settled destination country loads');
 assert.match(loads[loads.length - 1], /^static\/images\/czechia\/0[1-8]\.webp$/);
 await resolveLatestLoad();
@@ -455,7 +455,7 @@ for (const country of [germany, switzerland, italy]) {
   advance(50);
 }
 assert.equal(loads.length, loadsBeforeWheel, 'must not load while rapidly wheeling');
-advance(145);
+advance(40);
 assert.equal(loads.length, loadsBeforeWheel + 1);
 assert.match(loads[loads.length - 1], /^static\/images\/italy\/0[1-8]\.webp$/);
 await resolveLatestLoad();
@@ -465,14 +465,14 @@ assert.equal(preview.getState().shownCountry, italy);
 
 // 6. Brief ocean gap keeps current country steady; real ocean exit or drag hides; stale loads ignored.
 preview.setTarget({ feature: null, country: null });
-advance(25);
+advance(20);
 preview.setTarget({ feature: featuresMap.get('italy'), country: italy });
-advance(60);
+advance(40);
 assert.equal(preview.getState().state, 'visible', 'brief water gap must not flicker');
 
 previewHost.dispatch('pointerdown');
 assert.equal(preview.getState().state, 'fading-out');
-advance(370);
+advance(270);
 assert.equal(preview.getState().state, 'hidden');
 
 // Stale load after leaving country must not reveal.
@@ -498,7 +498,7 @@ assert.equal(preview.getState().card.style.transform, 'translate3d(1010.0px, 602
 const lastCard = preview.getState().card;
 previewHost.dispatch('pointermove', { clientX: 200, clientY: 200, pointerType: 'touch' });
 assert.equal(preview.getState().state, 'fading-out');
-advance(370);
+advance(270);
 assert.equal(lastCard.removed, true);
 
 preview.stop();
