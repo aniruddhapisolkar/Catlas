@@ -296,35 +296,35 @@
       "flag": "static/flags/ar.svg",
       "images": [
         {
-          "src": "static/images/argentina/01.svg",
+          "src": "static/images/argentina/01.webp",
           "alt": "Argentina, image 1"
         },
         {
-          "src": "static/images/argentina/02.svg",
+          "src": "static/images/argentina/02.webp",
           "alt": "Argentina, image 2"
         },
         {
-          "src": "static/images/argentina/03.svg",
+          "src": "static/images/argentina/03.webp",
           "alt": "Argentina, image 3"
         },
         {
-          "src": "static/images/argentina/04.svg",
+          "src": "static/images/argentina/04.webp",
           "alt": "Argentina, image 4"
         },
         {
-          "src": "static/images/argentina/05.svg",
+          "src": "static/images/argentina/05.webp",
           "alt": "Argentina, image 5"
         },
         {
-          "src": "static/images/argentina/06.svg",
+          "src": "static/images/argentina/06.webp",
           "alt": "Argentina, image 6"
         },
         {
-          "src": "static/images/argentina/07.svg",
+          "src": "static/images/argentina/07.webp",
           "alt": "Argentina, image 7"
         },
         {
-          "src": "static/images/argentina/08.svg",
+          "src": "static/images/argentina/08.webp",
           "alt": "Argentina, image 8"
         }
       ]
