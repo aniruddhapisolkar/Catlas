@@ -1559,35 +1559,35 @@
       "flag": "static/flags/cl.svg",
       "images": [
         {
-          "src": "static/images/chile/01.svg",
+          "src": "static/images/chile/01.webp",
           "alt": "Chile, image 1"
         },
         {
-          "src": "static/images/chile/02.svg",
+          "src": "static/images/chile/02.webp",
           "alt": "Chile, image 2"
         },
         {
-          "src": "static/images/chile/03.svg",
+          "src": "static/images/chile/03.webp",
           "alt": "Chile, image 3"
         },
         {
-          "src": "static/images/chile/04.svg",
+          "src": "static/images/chile/04.webp",
           "alt": "Chile, image 4"
         },
         {
-          "src": "static/images/chile/05.svg",
+          "src": "static/images/chile/05.webp",
           "alt": "Chile, image 5"
         },
         {
-          "src": "static/images/chile/06.svg",
+          "src": "static/images/chile/06.webp",
           "alt": "Chile, image 6"
         },
         {
-          "src": "static/images/chile/07.svg",
+          "src": "static/images/chile/07.webp",
           "alt": "Chile, image 7"
         },
         {
-          "src": "static/images/chile/08.svg",
+          "src": "static/images/chile/08.webp",
           "alt": "Chile, image 8"
         }
       ]
