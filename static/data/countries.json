@@ -1092,35 +1092,35 @@
       "flag": "static/flags/br.svg",
       "images": [
         {
-          "src": "static/images/brazil/01.svg",
+          "src": "static/images/brazil/01.webp",
           "alt": "Brazil, image 1"
         },
         {
-          "src": "static/images/brazil/02.svg",
+          "src": "static/images/brazil/02.webp",
           "alt": "Brazil, image 2"
         },
         {
-          "src": "static/images/brazil/03.svg",
+          "src": "static/images/brazil/03.webp",
           "alt": "Brazil, image 3"
         },
         {
-          "src": "static/images/brazil/04.svg",
+          "src": "static/images/brazil/04.webp",
           "alt": "Brazil, image 4"
         },
         {
-          "src": "static/images/brazil/05.svg",
+          "src": "static/images/brazil/05.webp",
           "alt": "Brazil, image 5"
         },
         {
-          "src": "static/images/brazil/06.svg",
+          "src": "static/images/brazil/06.webp",
           "alt": "Brazil, image 6"
         },
         {
-          "src": "static/images/brazil/07.svg",
+          "src": "static/images/brazil/07.webp",
           "alt": "Brazil, image 7"
         },
         {
-          "src": "static/images/brazil/08.svg",
+          "src": "static/images/brazil/08.webp",
           "alt": "Brazil, image 8"
         }
       ]
