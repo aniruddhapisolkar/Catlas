@@ -6246,35 +6246,35 @@
       "flag": "static/flags/py.svg",
       "images": [
         {
-          "src": "static/images/paraguay/01.svg",
+          "src": "static/images/paraguay/01.webp",
           "alt": "Paraguay, image 1"
         },
         {
-          "src": "static/images/paraguay/02.svg",
+          "src": "static/images/paraguay/02.webp",
           "alt": "Paraguay, image 2"
         },
         {
-          "src": "static/images/paraguay/03.svg",
+          "src": "static/images/paraguay/03.webp",
           "alt": "Paraguay, image 3"
         },
         {
-          "src": "static/images/paraguay/04.svg",
+          "src": "static/images/paraguay/04.webp",
           "alt": "Paraguay, image 4"
         },
         {
-          "src": "static/images/paraguay/05.svg",
+          "src": "static/images/paraguay/05.webp",
           "alt": "Paraguay, image 5"
         },
         {
-          "src": "static/images/paraguay/06.svg",
+          "src": "static/images/paraguay/06.webp",
           "alt": "Paraguay, image 6"
         },
         {
-          "src": "static/images/paraguay/07.svg",
+          "src": "static/images/paraguay/07.webp",
           "alt": "Paraguay, image 7"
         },
         {
-          "src": "static/images/paraguay/08.svg",
+          "src": "static/images/paraguay/08.webp",
           "alt": "Paraguay, image 8"
         }
       ]
