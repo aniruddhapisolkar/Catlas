@@ -8825,35 +8825,35 @@
       "flag": "static/flags/uy.svg",
       "images": [
         {
-          "src": "static/images/uruguay/01.svg",
+          "src": "static/images/uruguay/01.webp",
           "alt": "Uruguay, image 1"
         },
         {
-          "src": "static/images/uruguay/02.svg",
+          "src": "static/images/uruguay/02.webp",
           "alt": "Uruguay, image 2"
         },
         {
-          "src": "static/images/uruguay/03.svg",
+          "src": "static/images/uruguay/03.webp",
           "alt": "Uruguay, image 3"
         },
         {
-          "src": "static/images/uruguay/04.svg",
+          "src": "static/images/uruguay/04.webp",
           "alt": "Uruguay, image 4"
         },
         {
-          "src": "static/images/uruguay/05.svg",
+          "src": "static/images/uruguay/05.webp",
           "alt": "Uruguay, image 5"
         },
         {
-          "src": "static/images/uruguay/06.svg",
+          "src": "static/images/uruguay/06.webp",
           "alt": "Uruguay, image 6"
         },
         {
-          "src": "static/images/uruguay/07.svg",
+          "src": "static/images/uruguay/07.webp",
           "alt": "Uruguay, image 7"
         },
         {
-          "src": "static/images/uruguay/08.svg",
+          "src": "static/images/uruguay/08.webp",
           "alt": "Uruguay, image 8"
         }
       ]
