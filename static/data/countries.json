@@ -8363,35 +8363,35 @@
       "flag": "static/flags/tt.svg",
       "images": [
         {
-          "src": "static/images/trinidad-and-tobago/01.svg",
+          "src": "static/images/trinidad-and-tobago/01.webp",
           "alt": "Trinidad and Tobago, image 1"
         },
         {
-          "src": "static/images/trinidad-and-tobago/02.svg",
+          "src": "static/images/trinidad-and-tobago/02.webp",
           "alt": "Trinidad and Tobago, image 2"
         },
         {
-          "src": "static/images/trinidad-and-tobago/03.svg",
+          "src": "static/images/trinidad-and-tobago/03.webp",
           "alt": "Trinidad and Tobago, image 3"
         },
         {
-          "src": "static/images/trinidad-and-tobago/04.svg",
+          "src": "static/images/trinidad-and-tobago/04.webp",
           "alt": "Trinidad and Tobago, image 4"
         },
         {
-          "src": "static/images/trinidad-and-tobago/05.svg",
+          "src": "static/images/trinidad-and-tobago/05.webp",
           "alt": "Trinidad and Tobago, image 5"
         },
         {
-          "src": "static/images/trinidad-and-tobago/06.svg",
+          "src": "static/images/trinidad-and-tobago/06.webp",
           "alt": "Trinidad and Tobago, image 6"
         },
         {
-          "src": "static/images/trinidad-and-tobago/07.svg",
+          "src": "static/images/trinidad-and-tobago/07.webp",
           "alt": "Trinidad and Tobago, image 7"
         },
         {
-          "src": "static/images/trinidad-and-tobago/08.svg",
+          "src": "static/images/trinidad-and-tobago/08.webp",
           "alt": "Trinidad and Tobago, image 8"
         }
       ]
