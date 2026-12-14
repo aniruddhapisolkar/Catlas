@@ -3063,35 +3063,35 @@
       "flag": "static/flags/gd.svg",
       "images": [
         {
-          "src": "static/images/grenada/01.svg",
+          "src": "static/images/grenada/01.webp",
           "alt": "Grenada, image 1"
         },
         {
-          "src": "static/images/grenada/02.svg",
+          "src": "static/images/grenada/02.webp",
           "alt": "Grenada, image 2"
         },
         {
-          "src": "static/images/grenada/03.svg",
+          "src": "static/images/grenada/03.webp",
           "alt": "Grenada, image 3"
         },
         {
-          "src": "static/images/grenada/04.svg",
+          "src": "static/images/grenada/04.webp",
           "alt": "Grenada, image 4"
         },
         {
-          "src": "static/images/grenada/05.svg",
+          "src": "static/images/grenada/05.webp",
           "alt": "Grenada, image 5"
         },
         {
-          "src": "static/images/grenada/06.svg",
+          "src": "static/images/grenada/06.webp",
           "alt": "Grenada, image 6"
         },
         {
-          "src": "static/images/grenada/07.svg",
+          "src": "static/images/grenada/07.webp",
           "alt": "Grenada, image 7"
         },
         {
-          "src": "static/images/grenada/08.svg",
+          "src": "static/images/grenada/08.webp",
           "alt": "Grenada, image 8"
         }
       ]
