@@ -6856,35 +6856,35 @@
       "flag": "static/flags/lc.svg",
       "images": [
         {
-          "src": "static/images/saint-lucia/01.svg",
+          "src": "static/images/saint-lucia/01.webp",
           "alt": "Saint Lucia, image 1"
         },
         {
-          "src": "static/images/saint-lucia/02.svg",
+          "src": "static/images/saint-lucia/02.webp",
           "alt": "Saint Lucia, image 2"
         },
         {
-          "src": "static/images/saint-lucia/03.svg",
+          "src": "static/images/saint-lucia/03.webp",
           "alt": "Saint Lucia, image 3"
         },
         {
-          "src": "static/images/saint-lucia/04.svg",
+          "src": "static/images/saint-lucia/04.webp",
           "alt": "Saint Lucia, image 4"
         },
         {
-          "src": "static/images/saint-lucia/05.svg",
+          "src": "static/images/saint-lucia/05.webp",
           "alt": "Saint Lucia, image 5"
         },
         {
-          "src": "static/images/saint-lucia/06.svg",
+          "src": "static/images/saint-lucia/06.webp",
           "alt": "Saint Lucia, image 6"
         },
         {
-          "src": "static/images/saint-lucia/07.svg",
+          "src": "static/images/saint-lucia/07.webp",
           "alt": "Saint Lucia, image 7"
         },
         {
-          "src": "static/images/saint-lucia/08.svg",
+          "src": "static/images/saint-lucia/08.webp",
           "alt": "Saint Lucia, image 8"
         }
       ]
