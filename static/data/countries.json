@@ -6809,35 +6809,35 @@
       "flag": "static/flags/kn.svg",
       "images": [
         {
-          "src": "static/images/saint-kitts-and-nevis/01.svg",
+          "src": "static/images/saint-kitts-and-nevis/01.webp",
           "alt": "Saint Kitts and Nevis, image 1"
         },
         {
-          "src": "static/images/saint-kitts-and-nevis/02.svg",
+          "src": "static/images/saint-kitts-and-nevis/02.webp",
           "alt": "Saint Kitts and Nevis, image 2"
         },
         {
-          "src": "static/images/saint-kitts-and-nevis/03.svg",
+          "src": "static/images/saint-kitts-and-nevis/03.webp",
           "alt": "Saint Kitts and Nevis, image 3"
         },
         {
-          "src": "static/images/saint-kitts-and-nevis/04.svg",
+          "src": "static/images/saint-kitts-and-nevis/04.webp",
           "alt": "Saint Kitts and Nevis, image 4"
         },
         {
-          "src": "static/images/saint-kitts-and-nevis/05.svg",
+          "src": "static/images/saint-kitts-and-nevis/05.webp",
           "alt": "Saint Kitts and Nevis, image 5"
         },
         {
-          "src": "static/images/saint-kitts-and-nevis/06.svg",
+          "src": "static/images/saint-kitts-and-nevis/06.webp",
           "alt": "Saint Kitts and Nevis, image 6"
         },
         {
-          "src": "static/images/saint-kitts-and-nevis/07.svg",
+          "src": "static/images/saint-kitts-and-nevis/07.webp",
           "alt": "Saint Kitts and Nevis, image 7"
         },
         {
-          "src": "static/images/saint-kitts-and-nevis/08.svg",
+          "src": "static/images/saint-kitts-and-nevis/08.webp",
           "alt": "Saint Kitts and Nevis, image 8"
         }
       ]
