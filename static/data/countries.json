@@ -6904,35 +6904,35 @@
       "flag": "static/flags/vc.svg",
       "images": [
         {
-          "src": "static/images/saint-vincent-and-the-grenadines/01.svg",
+          "src": "static/images/saint-vincent-and-the-grenadines/01.webp",
           "alt": "Saint Vincent and the Grenadines, image 1"
         },
         {
-          "src": "static/images/saint-vincent-and-the-grenadines/02.svg",
+          "src": "static/images/saint-vincent-and-the-grenadines/02.webp",
           "alt": "Saint Vincent and the Grenadines, image 2"
         },
         {
-          "src": "static/images/saint-vincent-and-the-grenadines/03.svg",
+          "src": "static/images/saint-vincent-and-the-grenadines/03.webp",
           "alt": "Saint Vincent and the Grenadines, image 3"
         },
         {
-          "src": "static/images/saint-vincent-and-the-grenadines/04.svg",
+          "src": "static/images/saint-vincent-and-the-grenadines/04.webp",
           "alt": "Saint Vincent and the Grenadines, image 4"
         },
         {
-          "src": "static/images/saint-vincent-and-the-grenadines/05.svg",
+          "src": "static/images/saint-vincent-and-the-grenadines/05.webp",
           "alt": "Saint Vincent and the Grenadines, image 5"
         },
         {
-          "src": "static/images/saint-vincent-and-the-grenadines/06.svg",
+          "src": "static/images/saint-vincent-and-the-grenadines/06.webp",
           "alt": "Saint Vincent and the Grenadines, image 6"
         },
         {
-          "src": "static/images/saint-vincent-and-the-grenadines/07.svg",
+          "src": "static/images/saint-vincent-and-the-grenadines/07.webp",
           "alt": "Saint Vincent and the Grenadines, image 7"
         },
         {
-          "src": "static/images/saint-vincent-and-the-grenadines/08.svg",
+          "src": "static/images/saint-vincent-and-the-grenadines/08.webp",
           "alt": "Saint Vincent and the Grenadines, image 8"
         }
       ]
