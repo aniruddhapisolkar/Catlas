@@ -671,35 +671,35 @@
       "flag": "static/flags/bb.svg",
       "images": [
         {
-          "src": "static/images/barbados/01.svg",
+          "src": "static/images/barbados/01.webp",
           "alt": "Barbados, image 1"
         },
         {
-          "src": "static/images/barbados/02.svg",
+          "src": "static/images/barbados/02.webp",
           "alt": "Barbados, image 2"
         },
         {
-          "src": "static/images/barbados/03.svg",
+          "src": "static/images/barbados/03.webp",
           "alt": "Barbados, image 3"
         },
         {
-          "src": "static/images/barbados/04.svg",
+          "src": "static/images/barbados/04.webp",
           "alt": "Barbados, image 4"
         },
         {
-          "src": "static/images/barbados/05.svg",
+          "src": "static/images/barbados/05.webp",
           "alt": "Barbados, image 5"
         },
         {
-          "src": "static/images/barbados/06.svg",
+          "src": "static/images/barbados/06.webp",
           "alt": "Barbados, image 6"
         },
         {
-          "src": "static/images/barbados/07.svg",
+          "src": "static/images/barbados/07.webp",
           "alt": "Barbados, image 7"
         },
         {
-          "src": "static/images/barbados/08.svg",
+          "src": "static/images/barbados/08.webp",
           "alt": "Barbados, image 8"
         }
       ]
