@@ -3251,35 +3251,35 @@
       "flag": "static/flags/gy.svg",
       "images": [
         {
-          "src": "static/images/guyana/01.svg",
+          "src": "static/images/guyana/01.webp",
           "alt": "Guyana, image 1"
         },
         {
-          "src": "static/images/guyana/02.svg",
+          "src": "static/images/guyana/02.webp",
           "alt": "Guyana, image 2"
         },
         {
-          "src": "static/images/guyana/03.svg",
+          "src": "static/images/guyana/03.webp",
           "alt": "Guyana, image 3"
         },
         {
-          "src": "static/images/guyana/04.svg",
+          "src": "static/images/guyana/04.webp",
           "alt": "Guyana, image 4"
         },
         {
-          "src": "static/images/guyana/05.svg",
+          "src": "static/images/guyana/05.webp",
           "alt": "Guyana, image 5"
         },
         {
-          "src": "static/images/guyana/06.svg",
+          "src": "static/images/guyana/06.webp",
           "alt": "Guyana, image 6"
         },
         {
-          "src": "static/images/guyana/07.svg",
+          "src": "static/images/guyana/07.webp",
           "alt": "Guyana, image 7"
         },
         {
-          "src": "static/images/guyana/08.svg",
+          "src": "static/images/guyana/08.webp",
           "alt": "Guyana, image 8"
         }
       ]
