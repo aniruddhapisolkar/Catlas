@@ -7799,35 +7799,35 @@
       "flag": "static/flags/sr.svg",
       "images": [
         {
-          "src": "static/images/suriname/01.svg",
+          "src": "static/images/suriname/01.webp",
           "alt": "Suriname, image 1"
         },
         {
-          "src": "static/images/suriname/02.svg",
+          "src": "static/images/suriname/02.webp",
           "alt": "Suriname, image 2"
         },
         {
-          "src": "static/images/suriname/03.svg",
+          "src": "static/images/suriname/03.webp",
           "alt": "Suriname, image 3"
         },
         {
-          "src": "static/images/suriname/04.svg",
+          "src": "static/images/suriname/04.webp",
           "alt": "Suriname, image 4"
         },
         {
-          "src": "static/images/suriname/05.svg",
+          "src": "static/images/suriname/05.webp",
           "alt": "Suriname, image 5"
         },
         {
-          "src": "static/images/suriname/06.svg",
+          "src": "static/images/suriname/06.webp",
           "alt": "Suriname, image 6"
         },
         {
-          "src": "static/images/suriname/07.svg",
+          "src": "static/images/suriname/07.webp",
           "alt": "Suriname, image 7"
         },
         {
-          "src": "static/images/suriname/08.svg",
+          "src": "static/images/suriname/08.webp",
           "alt": "Suriname, image 8"
         }
       ]
