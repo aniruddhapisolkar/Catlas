@@ -249,35 +249,35 @@
       "flag": "static/flags/ag.svg",
       "images": [
         {
-          "src": "static/images/antigua-and-barbuda/01.svg",
+          "src": "static/images/antigua-and-barbuda/01.webp",
           "alt": "Antigua and Barbuda, image 1"
         },
         {
-          "src": "static/images/antigua-and-barbuda/02.svg",
+          "src": "static/images/antigua-and-barbuda/02.webp",
           "alt": "Antigua and Barbuda, image 2"
         },
         {
-          "src": "static/images/antigua-and-barbuda/03.svg",
+          "src": "static/images/antigua-and-barbuda/03.webp",
           "alt": "Antigua and Barbuda, image 3"
         },
         {
-          "src": "static/images/antigua-and-barbuda/04.svg",
+          "src": "static/images/antigua-and-barbuda/04.webp",
           "alt": "Antigua and Barbuda, image 4"
         },
         {
-          "src": "static/images/antigua-and-barbuda/05.svg",
+          "src": "static/images/antigua-and-barbuda/05.webp",
           "alt": "Antigua and Barbuda, image 5"
         },
         {
-          "src": "static/images/antigua-and-barbuda/06.svg",
+          "src": "static/images/antigua-and-barbuda/06.webp",
           "alt": "Antigua and Barbuda, image 6"
         },
         {
-          "src": "static/images/antigua-and-barbuda/07.svg",
+          "src": "static/images/antigua-and-barbuda/07.webp",
           "alt": "Antigua and Barbuda, image 7"
         },
         {
-          "src": "static/images/antigua-and-barbuda/08.svg",
+          "src": "static/images/antigua-and-barbuda/08.webp",
           "alt": "Antigua and Barbuda, image 8"
         }
       ]
