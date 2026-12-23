@@ -2220,35 +2220,35 @@
       "flag": "static/flags/dm.svg",
       "images": [
         {
-          "src": "static/images/dominica/01.svg",
+          "src": "static/images/dominica/01.webp",
           "alt": "Dominica, image 1"
         },
         {
-          "src": "static/images/dominica/02.svg",
+          "src": "static/images/dominica/02.webp",
           "alt": "Dominica, image 2"
         },
         {
-          "src": "static/images/dominica/03.svg",
+          "src": "static/images/dominica/03.webp",
           "alt": "Dominica, image 3"
         },
         {
-          "src": "static/images/dominica/04.svg",
+          "src": "static/images/dominica/04.webp",
           "alt": "Dominica, image 4"
         },
         {
-          "src": "static/images/dominica/05.svg",
+          "src": "static/images/dominica/05.webp",
           "alt": "Dominica, image 5"
         },
         {
-          "src": "static/images/dominica/06.svg",
+          "src": "static/images/dominica/06.webp",
           "alt": "Dominica, image 6"
         },
         {
-          "src": "static/images/dominica/07.svg",
+          "src": "static/images/dominica/07.webp",
           "alt": "Dominica, image 7"
         },
         {
-          "src": "static/images/dominica/08.svg",
+          "src": "static/images/dominica/08.webp",
           "alt": "Dominica, image 8"
         }
       ]
