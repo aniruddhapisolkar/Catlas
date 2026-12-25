@@ -7563,35 +7563,35 @@
       "flag": "static/flags/za.svg",
       "images": [
         {
-          "src": "static/images/south-africa/01.svg",
+          "src": "static/images/south-africa/01.webp",
           "alt": "South Africa, image 1"
         },
         {
-          "src": "static/images/south-africa/02.svg",
+          "src": "static/images/south-africa/02.webp",
           "alt": "South Africa, image 2"
         },
         {
-          "src": "static/images/south-africa/03.svg",
+          "src": "static/images/south-africa/03.webp",
           "alt": "South Africa, image 3"
         },
         {
-          "src": "static/images/south-africa/04.svg",
+          "src": "static/images/south-africa/04.webp",
           "alt": "South Africa, image 4"
         },
         {
-          "src": "static/images/south-africa/05.svg",
+          "src": "static/images/south-africa/05.webp",
           "alt": "South Africa, image 5"
         },
         {
-          "src": "static/images/south-africa/06.svg",
+          "src": "static/images/south-africa/06.webp",
           "alt": "South Africa, image 6"
         },
         {
-          "src": "static/images/south-africa/07.svg",
+          "src": "static/images/south-africa/07.webp",
           "alt": "South Africa, image 7"
         },
         {
-          "src": "static/images/south-africa/08.svg",
+          "src": "static/images/south-africa/08.webp",
           "alt": "South Africa, image 8"
         }
       ]
