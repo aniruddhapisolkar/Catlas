@@ -4044,35 +4044,35 @@
       "flag": "static/flags/sz.svg",
       "images": [
         {
-          "src": "static/images/kingdom-of-eswatini/01.svg",
+          "src": "static/images/kingdom-of-eswatini/01.webp",
           "alt": "Kingdom of eSwatini, image 1"
         },
         {
-          "src": "static/images/kingdom-of-eswatini/02.svg",
+          "src": "static/images/kingdom-of-eswatini/02.webp",
           "alt": "Kingdom of eSwatini, image 2"
         },
         {
-          "src": "static/images/kingdom-of-eswatini/03.svg",
+          "src": "static/images/kingdom-of-eswatini/03.webp",
           "alt": "Kingdom of eSwatini, image 3"
         },
         {
-          "src": "static/images/kingdom-of-eswatini/04.svg",
+          "src": "static/images/kingdom-of-eswatini/04.webp",
           "alt": "Kingdom of eSwatini, image 4"
         },
         {
-          "src": "static/images/kingdom-of-eswatini/05.svg",
+          "src": "static/images/kingdom-of-eswatini/05.webp",
           "alt": "Kingdom of eSwatini, image 5"
         },
         {
-          "src": "static/images/kingdom-of-eswatini/06.svg",
+          "src": "static/images/kingdom-of-eswatini/06.webp",
           "alt": "Kingdom of eSwatini, image 6"
         },
         {
-          "src": "static/images/kingdom-of-eswatini/07.svg",
+          "src": "static/images/kingdom-of-eswatini/07.webp",
           "alt": "Kingdom of eSwatini, image 7"
         },
         {
-          "src": "static/images/kingdom-of-eswatini/08.svg",
+          "src": "static/images/kingdom-of-eswatini/08.webp",
           "alt": "Kingdom of eSwatini, image 8"
         }
       ]
