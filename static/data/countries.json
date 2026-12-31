@@ -4421,35 +4421,35 @@
       "flag": "static/flags/ls.svg",
       "images": [
         {
-          "src": "static/images/lesotho/01.svg",
+          "src": "static/images/lesotho/01.webp",
           "alt": "Lesotho, image 1"
         },
         {
-          "src": "static/images/lesotho/02.svg",
+          "src": "static/images/lesotho/02.webp",
           "alt": "Lesotho, image 2"
         },
         {
-          "src": "static/images/lesotho/03.svg",
+          "src": "static/images/lesotho/03.webp",
           "alt": "Lesotho, image 3"
         },
         {
-          "src": "static/images/lesotho/04.svg",
+          "src": "static/images/lesotho/04.webp",
           "alt": "Lesotho, image 4"
         },
         {
-          "src": "static/images/lesotho/05.svg",
+          "src": "static/images/lesotho/05.webp",
           "alt": "Lesotho, image 5"
         },
         {
-          "src": "static/images/lesotho/06.svg",
+          "src": "static/images/lesotho/06.webp",
           "alt": "Lesotho, image 6"
         },
         {
-          "src": "static/images/lesotho/07.svg",
+          "src": "static/images/lesotho/07.webp",
           "alt": "Lesotho, image 7"
         },
         {
-          "src": "static/images/lesotho/08.svg",
+          "src": "static/images/lesotho/08.webp",
           "alt": "Lesotho, image 8"
         }
       ]
