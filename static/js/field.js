@@ -143,24 +143,69 @@ const SLEEP = sprite([
   '........ooooooooo',
 ]);
 
-// Profile faces right; mirror for leftward travel. Alternating feet give a
-// deliberate little walk rather than sliding a front-facing sitting sprite.
-const WALK = [
-  '...............oo...o',
-  '..............ohpo.opo',
-  '.............ohhhpohho',
-  '...oo........ohhhhhhoo',
-  '..ohko......ohhhhehhho',
-  '.ohkko.oooooohhhhhwwwo',
-  '.okkooohhhhhkkkhwwpwo',
-  '..ooohhkhhhhkkkwwwo',
-  '...ohhhhhkhhkkkwwko',
-  '...okkhhhhhkkkwwko',
-  '....okkkkkkkkkkko',
-];
+// Profile faces right; mirror for leftward travel. A 4-frame walk cycle with
+// four alternating paws, a gently swaying tail, and a steady head bob.
 const WALK_FRAMES = [
-  sprite([...WALK, '.....okko..okko', '....owwwo..owwo', '....oooo...ooo']),
-  sprite([...WALK, '......okko..okko', '......owwo...owwo', '......ooo....ooo']),
+  sprite([
+    '................oo..oo',
+    '...............ohpoopho',
+    '...............ohhhhhho',
+    '.oo............ohhhheho',
+    'okho...........ohhhhwwp',
+    'okho..oooooooooohhhwwwo',
+    '.okooohhhkhhkhhkkhwwko',
+    '..ooohhhhkhhkhhkkhwwko',
+    '....ohhhhhhhhhhhkkwwo',
+    '....okkhhhhhhhkkkkko',
+    '....ohk.okk...okk.oko',
+    '....owo..owo..owo..owo',
+    '....ooo..ooo..ooo..ooo',
+  ]),
+  sprite([
+    '................oo..oo',
+    '...............ohpoopho',
+    '..oo...........ohhhhhho',
+    '.okho..........ohhhheho',
+    '.okho..........ohhhhwwp',
+    '..okoo.ooooooooohhhwwwo',
+    '...ooohhhkhhkhhkkhwwko',
+    '....ohhhhkhhkhhkkhwwko',
+    '....ohhhhhhhhhhhkkwwo',
+    '....okkhhhhhhhkkkkko',
+    '.....okko.okko.okko',
+    '.....owo..owo..owo',
+    '.....ooo..ooo..ooo',
+  ]),
+  sprite([
+    '................oo..oo',
+    '...............ohpoopho',
+    '...............ohhhhhho',
+    '.oo............ohhhheho',
+    'okho...........ohhhhwwp',
+    '.okoo.oooooooooohhhwwwo',
+    '..ooohhhhkhhkhhkkhwwko',
+    '...oohhhhkhhkhhkkhwwko',
+    '....ohhhhhhhhhhhkkwwo',
+    '....okkhhhhhhhkkkkko',
+    '...oko..okk..okk..oko',
+    '...owo..owo..owo..owo',
+    '...ooo..ooo..ooo..ooo',
+  ]),
+  sprite([
+    '................oo..oo',
+    '...............ohpoopho',
+    '...............ohhhhhho',
+    '..oo...........ohhhheho',
+    '.okho..........ohhhhwwp',
+    '.okho.oooooooooohhhwwwo',
+    '..ooohhhhkhhkhhkkhwwko',
+    '....ohhhhkhhkhhkkhwwko',
+    '....ohhhhhhhhhhhkkwwo',
+    '....okkhhhhhhhkkkkko',
+    '.....okko.okko.okko',
+    '.....owo..owo..owo',
+    '.....ooo..ooo..ooo',
+  ]),
 ];
 const CAT_WIDTH = 24;
 
@@ -539,7 +584,7 @@ export function mountField(root) {
     let rows = SIT;
     if (cat.state === 'sleep' || cat.state === 'settle') rows = SLEEP;
     else if (cat.state === 'walk') {
-      rows = WALK_FRAMES[Math.floor(cat.walkT * 8) % 2];
+      rows = WALK_FRAMES[Math.floor(cat.walkT * 8) % WALK_FRAMES.length];
       if (cat.direction < 0) rows = rows.map(row => [...row].reverse().join(''));
     } else if (cat.blink > 0 || cat.state === 'pet') rows = SIT_BLINK;
     // The bed floor is slightly lower than the grass. Blend that difference
