@@ -1045,35 +1045,35 @@
       "flag": "static/flags/bw.svg",
       "images": [
         {
-          "src": "static/images/botswana/01.svg",
+          "src": "static/images/botswana/01.webp",
           "alt": "Botswana, image 1"
         },
         {
-          "src": "static/images/botswana/02.svg",
+          "src": "static/images/botswana/02.webp",
           "alt": "Botswana, image 2"
         },
         {
-          "src": "static/images/botswana/03.svg",
+          "src": "static/images/botswana/03.webp",
           "alt": "Botswana, image 3"
         },
         {
-          "src": "static/images/botswana/04.svg",
+          "src": "static/images/botswana/04.webp",
           "alt": "Botswana, image 4"
         },
         {
-          "src": "static/images/botswana/05.svg",
+          "src": "static/images/botswana/05.webp",
           "alt": "Botswana, image 5"
         },
         {
-          "src": "static/images/botswana/06.svg",
+          "src": "static/images/botswana/06.webp",
           "alt": "Botswana, image 6"
         },
         {
-          "src": "static/images/botswana/07.svg",
+          "src": "static/images/botswana/07.webp",
           "alt": "Botswana, image 7"
         },
         {
-          "src": "static/images/botswana/08.svg",
+          "src": "static/images/botswana/08.webp",
           "alt": "Botswana, image 8"
         }
       ]
